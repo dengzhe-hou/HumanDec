@@ -1,0 +1,38 @@
+{
+  "categories": [
+    "airplane",
+    "bear",
+    "bicycle",
+    "bird",
+    "boat",
+    "bottle",
+    "car",
+    "cat",
+    "chair",
+    "clock",
+    "dog",
+    "elephant",
+    "keyboard",
+    "knife",
+    "oven",
+    "truck"
+  ],
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261102
+  },
+  "calibration": "Source-validation human NLL only; reuse selected source epoch and temperature on external data",
+  "accuracy_aggregation": "Mean of available observer-trial correctness within each image, then equal image mean; approved2026-11-08",
+  "prediction_unit": "trial",
+  "name": "history/uniform-noise",
+  "dataset": "model-vs-human",
+  "source_fold": "uniform-noise",
+  "test_manifest": "history/uniform-noise/test.jsonl.gz",
+  "training_manifest": "history/uniform-noise/train.jsonl.gz",
+  "validation_manifest": "history/uniform-noise/val.jsonl.gz",
+  "resampling_plan": "resampling/history/uniform-noise.npz",
+  "history_k": 4,
+  "histories": "Prior valid trials within the same split; matched other-observer images",
+  "identity_scope": "Dataset-local only; no verified cross-dataset participant identity",
+  "baseline_status": "Formal history training is ongoing; no resource-check score is included"
+}

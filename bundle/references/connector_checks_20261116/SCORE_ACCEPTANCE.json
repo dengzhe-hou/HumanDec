@@ -1,0 +1,22 @@
+{
+  "accepted": true,
+  "job": "47303",
+  "full_members": 8,
+  "full_updates_per_member": 5571,
+  "metrics": [
+    "nll",
+    "kappa",
+    "wrong_label",
+    "accuracy"
+  ],
+  "protocol_groups": 6,
+  "paired_bootstrap_draws": 2000,
+  "selection": "source human validation only",
+  "existing_predictions_reused": true,
+  "all_results_retained": true,
+  "limits": {
+    "cpuset": "15",
+    "cpus": 1,
+    "memory_limit_bytes": 4294967296
+  }
+}

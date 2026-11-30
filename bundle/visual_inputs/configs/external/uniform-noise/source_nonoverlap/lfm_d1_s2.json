@@ -1,0 +1,34 @@
+{
+  "protocol": "external/uniform-noise/source_nonoverlap",
+  "pair": "lfm/d1",
+  "seed": 2,
+  "source_fold": "uniform-noise",
+  "prediction_views": {
+    "original": {
+      "before_base": "predictions/external/uniform-noise/lfm-untrained.npz",
+      "before_decision": "predictions/external/uniform-noise/d1-untrained.npz",
+      "after_base": "predictions/external/uniform-noise/lfm-human-uniform-noise-s2.npz",
+      "after_decision": "predictions/external/uniform-noise/d1-human-uniform-noise-s2.npz",
+      "correct_base": "predictions/common-selection/uniform-noise/lfm_correct-seed2-external.npz",
+      "correct_decision": "predictions/common-selection/uniform-noise/d1_correct-seed2-external.npz"
+    },
+    "same_class_swap": {
+      "before_base": "predictions/visual_inputs/same_class_swap/external/uniform-noise/source_nonoverlap/lfm-untrained-uniform-noise-fixed.npz",
+      "before_decision": "predictions/visual_inputs/same_class_swap/external/uniform-noise/source_nonoverlap/d1-untrained-uniform-noise-fixed.npz",
+      "after_base": "predictions/visual_inputs/same_class_swap/external/uniform-noise/source_nonoverlap/lfm-human-uniform-noise-s2.npz",
+      "after_decision": "predictions/visual_inputs/same_class_swap/external/uniform-noise/source_nonoverlap/d1-human-uniform-noise-s2.npz",
+      "correct_base": "predictions/visual_inputs/same_class_swap/external/uniform-noise/source_nonoverlap/lfm-correct-uniform-noise-s2.npz",
+      "correct_decision": "predictions/visual_inputs/same_class_swap/external/uniform-noise/source_nonoverlap/d1-correct-uniform-noise-s2.npz"
+    },
+    "no_visual": {
+      "before_base": "predictions/visual_inputs/no_visual/external/uniform-noise/source_nonoverlap/lfm-untrained-uniform-noise-fixed.npz",
+      "before_decision": "predictions/visual_inputs/no_visual/external/uniform-noise/source_nonoverlap/d1-untrained-uniform-noise-fixed.npz",
+      "after_base": "predictions/visual_inputs/no_visual/external/uniform-noise/source_nonoverlap/lfm-human-uniform-noise-s2.npz",
+      "after_decision": "predictions/visual_inputs/no_visual/external/uniform-noise/source_nonoverlap/d1-human-uniform-noise-s2.npz",
+      "correct_base": "predictions/visual_inputs/no_visual/external/uniform-noise/source_nonoverlap/lfm-correct-uniform-noise-s2.npz",
+      "correct_decision": "predictions/visual_inputs/no_visual/external/uniform-noise/source_nonoverlap/d1-correct-uniform-noise-s2.npz"
+    }
+  },
+  "selection": "common source human-validation NLL",
+  "source_temperature_fixed": true
+}

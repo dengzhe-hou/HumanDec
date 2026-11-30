@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="HumanDec separates starting performance, human-supervision gains and cross-experiment transfer.">
+<title>HumanDec | Human Visual Decisions</title>
+<link rel="canonical" href="https://dengzhe-hou.github.io/HumanDec/">
+<link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top">Human<span>Dec</span><i></i></a>
+  <nav aria-label="Page sections"><a href="#findings">Findings</a><a href="#protocol">Protocol</a><a href="#results">Results</a><a href="#reproduce">Reproduce</a><a href="#resources">Resources</a></nav>
+</header>
+<main id="top">
+<section class="hero wrap">
+  <p class="eyebrow">HUMAN VISION &amp; DECISION MODELS</p>
+  <h1>HumanDec: Are System One Decision Models<br class="desktop-break"> Better Predictors of<br class="desktop-break"> Human Visual Choices?</h1>
+  <p class="authors">Dengzhe Hou</p><p class="affiliation">Tohoku University</p>
+  <p class="hero-lead">A calibrated head start can change after learning human choices.<br> HumanDec tests <strong>starting performance</strong>, <strong>adaptation</strong> and <strong>transfer</strong> separately.</p>
+  <div class="links"><a class="button dark" href="assets/HumanDec.pdf">Read the paper ↗</a><a class="button" href="https://github.com/dengzhe-hou/HumanDec"><img class="platform-icon" src="assets/icons/github.svg" alt="">GitHub</a><a class="button" href="https://huggingface.co/datasets/dengzhe-hou/HumanDec"><img class="platform-icon" src="assets/icons/huggingface.svg" alt="">Hugging Face</a><a class="button" href="#results">Explore results ↓</a></div>
+  <figure class="teaser"><img src="assets/decision_before_after.png" alt="Decision-minus-base NLL before and after human-choice adaptation, with directly paired changes for both model pairs and every fold and seed."><figcaption>Negative NLL gaps favor the decision checkpoint. Positive change means its relative advantage becomes smaller. The figure retains opposite and zero-containing changes.</figcaption></figure>
+</section>
+<section id="findings" class="band"><div class="wrap section">
+  <p class="eyebrow">WHAT CHANGES AFTER ADAPTATION?</p><h2>A better start does not identify<br>the better model to adapt.</h2>
+  <div class="findings-grid">
+    <article><p class="big-number">6<span>/6</span></p><h3>A calibrated head start</h3><p>Before adaptation, decision checkpoints have lower external human-choice NLL in all six source-calibrated settings.</p></article>
+    <article><p class="big-number">16<span>/18</span></p><h3>The relative advantage shrinks</h3><p>Directly paired changes support a smaller or reversed advantage after human-choice adaptation. One shift goes the other way and one contains zero.</p></article>
+    <article><p class="big-number warm">29<span>/36</span></p><h3>Human-label gains transfer incompletely</h3><p>On source-nonoverlapping external data, these paired NLL intervals favor correct-label training. The other seven contain zero.</p></article>
+  </div>
+  <p class="scope">Counts summarize related configurations, not independent experiments. Starting gaps use source-validation temperature calibration. Per-seed intervals condition on fitted models and temperatures.</p>
+</div></section>
+<section id="protocol" class="wrap section">
+  <div class="section-heading"><p class="eyebrow">ONE PROTOCOL, THREE QUESTIONS</p><h2>Separate initialization, supervision and transfer.</h2><p>Two released checkpoint pairs see matched images and categorical readouts. Each model predicts a distribution over the same 16 object categories.</p></div>
+  <div class="pair-row"><div><span>Qwen3.5-4B</span><b>→</b><strong>Intern-Decision-4B</strong></div><div><span>LFM2.5-VL-3B</span><b>→</b><strong>d1-3B</strong></div></div>
+  <figure class="figure"><img src="assets/framework_overview.png" loading="lazy" alt="Source-separated holdouts, matched human-choice or correct-label fine-tuning and independent ImageNet16H transfer."><figcaption>Released decision post-training and human-choice adaptation are different stages. Source-selected epochs and temperatures stay fixed during direct transfer.</figcaption></figure>
+  <div class="three-col"><div><h3>Which checkpoint?</h3><p>Compare base and decision checkpoints before and after matched adaptation.</p></div><div><h3>Which supervision?</h3><p>Compare human choices with correct labels, class averages, teacher targets and shuffled human targets.</p></div><div><h3>Which experiment?</h3><p>Hold out low-pass, uniform-noise or sketch images, then test transfer to ImageNet16H.</p></div></div>
+</section>
+<section id="results" class="band"><div class="wide-wrap section">
+  <div class="section-heading"><p class="eyebrow">REFERENCE RESULTS</p><h2>Inspect the comparisons.</h2><p>Explore 1,506 cached cases in the original suite and the separate within-ImageNet16H control. The original four metrics are retained. The new control reports NLL, accuracy and wrong-category agreement.</p></div>
+  <div class="table-toolbar">
+    <label>Evaluation protocol<select id="protocol-filter"></select></label>
+    <label>Case group<select id="cohort-filter"><option value="core">Matched human / correct labels</option><option value="all">All cached cases</option></select></label>
+    <label>Model<select id="model-filter"><option value="all">All models</option></select></label>
+    <label>Training seed<select id="seed-filter"><option value="all">All seeds</option><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="none">Shared / unadapted</option></select></label>
+    <label class="search-label">Find a case<input id="case-search" type="search" placeholder="Model, target or case ID"></label>
+  </div>
+  <div class="table-meta"><p id="result-count" role="status">Loading reference cases...</p><button id="download-csv" class="text-button" type="button">Download filtered CSV ↓</button></div>
+  <div class="table-scroll" tabindex="0" aria-label="Scrollable reference results table">
+  <table id="results-table"><thead><tr class="group-head"><th colspan="3" scope="colgroup">Model and adaptation</th><th colspan="4" scope="colgroup">Human-choice prediction</th></tr><tr><th><button data-sort="model">Model ↕</button></th><th><button data-sort="target">Supervision ↕</button></th><th><button data-sort="seed">Seed ↕</button></th><th><button data-sort="nll">NLL ↓</button></th><th><button data-sort="kappa">κ ↑</button></th><th><button data-sort="wrong_label">Wrong (%) ↑</button></th><th><button data-sort="accuracy">Accuracy (%) ↑</button></th></tr></thead><tbody id="results-body"></tbody></table>
+  </div>
+  <p class="table-note">Point estimates are shown here. Paired 95% intervals and direct changes are in the paper and numerical records. NR means not reported for the new control; NA means undefined. Selecting a different protocol changes the task being scored.</p>
+  <button id="show-more" class="button" type="button" hidden>Show more cases</button>
+  <noscript><p>The interactive table requires JavaScript. Full data are in <a href="data/cases.json">cases.json</a>.</p></noscript>
+  <div class="result-explanation"><div class="source"><p class="mini-label">SOURCE HOLDOUTS</p><h3>Image-specific human information.</h3><p>Under common selection, 31 of 36 human-minus-correct-label NLL intervals favor human supervision and five contain zero.</p></div><div class="external"><p class="mini-label">CROSS-EXPERIMENT TRANSFER</p><h3>The same benefit does not reliably carry over.</h3><p>On source-nonoverlapping ImageNet16H, no interval favors human supervision, 29 favor correct labels and seven contain zero.</p></div></div>
+  <figure class="figure"><img src="assets/human_supervision_transfer.png" loading="lazy" alt="All model, fold and seed comparisons of human versus correct-label supervision on source tests and external data."><figcaption>Blue favors human supervision and red favors correct labels. Dots mark paired 95% intervals excluding zero.</figcaption></figure>
+</div></section>
+<section id="within" class="wrap section">
+  <div class="section-heading"><p class="eyebrow">ADDITIONAL WITHIN-EXPERIMENT CONTROL</p><h2>Human labels help within ImageNet16H.</h2><p>Four models, two supervision targets and three training seeds give 24 complete fits. Original sources stay separated across 3,840 training, 480 validation and 480 test images.</p></div>
+  <div class="within-grid"><div class="compact-stat"><strong>10/12</strong><span>NLL intervals favor human supervision; two contain zero.</span></div><div class="compact-stat"><strong>11/12</strong><span>Direct changes reduce the calibrated starting advantage; one contains zero.</span></div><div><p>After human-choice adaptation all six decision-minus-base NLL intervals contain zero. This does not establish equivalence.</p><p>All human-minus-correct-label accuracy and wrong-category-agreement intervals contain zero. κ is not reported for this small-group control.</p></div></div>
+  <p class="scope">Observers may overlap across image splits. This control tests held-out original sources within one experiment. Appendix C gives the full results.</p>
+  <a class="text-link" id="view-within" href="#results">Explore all within-experiment cases →</a>
+</section>
+<section id="reproduce" class="band"><div class="wrap section">
+  <div class="section-heading"><p class="eyebrow">FROM A PREDICTION FILE TO A REPORT</p><h2>Start with a CPU-only replay.</h2><p>Saved-prediction scoring uses Python, NumPy and the original study responses. Follow the <a href="https://github.com/dengzhe-hou/HumanDec/blob/main/DATA_ACCESS.md">upstream data import steps</a> before replaying a comparison.</p></div>
+  <div class="code-layout"><div><h3>1. Install</h3><pre><code>git clone https://github.com/dengzhe-hou/HumanDec.git
+cd HumanDec
+python -m pip install .</code></pre></div><div><h3>2. Replay a matched comparison</h3><pre><code>python -m hudec --bundle bundle baseline \
+  --case common-selection/internal/low-pass/qwen_human-seed0 \
+  --case common-selection/internal/low-pass/qwen_correct-seed0 \
+  --output results/replay.json</code></pre></div></div>
+  <div class="three-col"><div><h3>Fixed source splits</h3><p>The same source image and its variants stay together.</p></div><div><h3>Original uncertainty</h3><p>Paired reports use the recorded 2,000 resampling draws.</p></div><div><h3>Your own model</h3><p>An adapter returns the same 16-category score vector.</p></div></div>
+  <a class="text-link" href="https://github.com/dengzhe-hou/HumanDec/blob/main/examples/NEW_MODEL.md">Read the model integration example →</a>
+</div></section>
+<section id="resources" class="wrap section">
+  <div class="section-heading"><p class="eyebrow">PAPER, CODE AND EVALUATION ASSETS</p><h2>Use the protocol in your own comparison.</h2></div>
+  <div class="resource-grid"><a href="assets/HumanDec.pdf"><span class="resource-kind">PAPER</span><h3>Full manuscript and appendix ↗</h3><p>Matched checkpoint tests, supervision controls and complete results.</p></a><a href="https://github.com/dengzhe-hou/HumanDec"><span class="resource-kind">CODE</span><h3>Evaluation suite ↗</h3><p>12 protocols, 1,506 cached cases and examples for your predictions.</p></a><a href="https://huggingface.co/datasets/dengzhe-hou/HumanDec"><span class="resource-kind">DATA</span><h3>Hugging Face dataset ↗</h3><p>Source-linked evaluation indices, reference predictions and numerical results.</p></a></div>
+  <div class="citation"><div><h3>Cite HumanDec</h3><button id="copy-citation" class="text-button" type="button">Copy BibTeX</button></div><pre><code id="bibtex">@unpublished{hou2026hudec,
+  title = {HumanDec: Are System One Decision Models Better
+           Predictors of Human Visual Choices?},
+  author = {Hou, Dengzhe},
+  year = {2026}
+}</code></pre><p>An arXiv identifier will be added after posting.</p></div>
+</section>
+</main>
+<footer><div class="wrap"><strong>HumanDec</strong><p>Human visual choices, matched comparisons, complete results.</p><p>Layout inspired by <a href="https://s-vco.github.io/">S-VCO</a> and tables from <a href="https://friedrichor.github.io/projects/TUNA/">TUNA</a>, studied through <a href="https://looketal.com/">Look et al.</a></p></div></footer>
+</body></html>

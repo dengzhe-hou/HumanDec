@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "job_id": "39095",
+  "reports": 18,
+  "protocol_views": 54,
+  "bin_views_including_empty": 216,
+  "empty_bin_views": 0,
+  "all_original_four_metrics": true,
+  "bootstrap_draws": 2000,
+  "max_original_aggregate_point_error": 0.0,
+  "max_partition_reconstruction_error": 2.220446049250313e-16,
+  "max_original_scalar_scorer_error": 0.0,
+  "new_gpu_allocations": 0,
+  "new_model_training": 0,
+  "elapsed_seconds": 558.2610568292439,
+  "undefined_policy": "Empty bin or any undefined bootstrap draw is retained as null; no invalid draw discarded",
+  "interpretation": "Fixed bins of observed human accuracy, not exact difficulty matching or causal identification"
+}

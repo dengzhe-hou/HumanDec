@@ -1,0 +1,23 @@
+{
+  "name": "recorded-qwen-intern, replace with your own four prediction files",
+  "protocols": {
+    "internal/low-pass": {
+      "before_base": "bundle/predictions/internal/low-pass/qwen_untrained-frozen.npz",
+      "before_decision": "bundle/predictions/internal/low-pass/intern_untrained-frozen.npz",
+      "after_base": "bundle/predictions/internal/low-pass/qwen_human-s0.npz",
+      "after_decision": "bundle/predictions/internal/low-pass/intern_human-s0.npz"
+    },
+    "external/low-pass/full": {
+      "before_base": "bundle/predictions/external/low-pass/qwen-untrained.npz",
+      "before_decision": "bundle/predictions/external/low-pass/intern-untrained.npz",
+      "after_base": "bundle/predictions/external/low-pass/qwen-human-low-pass-s0.npz",
+      "after_decision": "bundle/predictions/external/low-pass/intern-human-low-pass-s0.npz"
+    },
+    "external/low-pass/source_nonoverlap": {
+      "before_base": "bundle/predictions/external/low-pass/qwen-untrained.npz",
+      "before_decision": "bundle/predictions/external/low-pass/intern-untrained.npz",
+      "after_base": "bundle/predictions/external/low-pass/qwen-human-low-pass-s0.npz",
+      "after_decision": "bundle/predictions/external/low-pass/intern-human-low-pass-s0.npz"
+    }
+  }
+}

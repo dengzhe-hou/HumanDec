@@ -1,0 +1,682 @@
+{
+  "model": "resnet",
+  "temperature": 1.0,
+  "external_or_test_fitting": false,
+  "four_metric_bootstraps": 2000,
+  "raw_probability_adapter": "official subclass mean then16-way renormalization",
+  "datasets": [
+    {
+      "dataset": "colour",
+      "images": 1280,
+      "valid_human_trials": 5094,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          0.7618084996880201,
+          0.6157900692916995,
+          0.9280202952082662
+        ],
+        "kappa": [
+          0.222677763426515,
+          0.1348371250752901,
+          0.3070002402686042
+        ],
+        "wrong_label": [
+          0.47435897435897434,
+          0.28782467532467537,
+          0.6623376623376623
+        ],
+        "accuracy": [
+          0.97578125,
+          0.9671875,
+          0.98359375
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "cr": 0.21689153166806988,
+          "bw": 0.21135098386338053
+        },
+        "all_original_human_trials": 5120,
+        "non16class_human_responses": 26,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.97578125
+      }
+    },
+    {
+      "dataset": "contrast",
+      "images": 1280,
+      "valid_human_trials": 5102,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          2.47889099573561,
+          2.0781202307304367,
+          2.772757495619106
+        ],
+        "kappa": [
+          0.15391977751614339,
+          0.09934229510150802,
+          0.21207352814220362
+        ],
+        "wrong_label": [
+          0.06424792139077853,
+          0.045983542607001854,
+          0.0849010158020438
+        ],
+        "accuracy": [
+          0.68046875,
+          0.66015625,
+          0.7
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "c30": 0.29298305832270677,
+          "c100": 0.10823235737687864,
+          "c01": -0.07819078612801164,
+          "c05": 0.17798514250497938,
+          "c03": 0.07187997750506872,
+          "c50": 0.14246180656136115,
+          "c15": 0.2429838364354063,
+          "c10": 0.2708725279544883
+        },
+        "all_original_human_trials": 5120,
+        "non16class_human_responses": 18,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.68046875
+      }
+    },
+    {
+      "dataset": "cue-conflict",
+      "images": 1280,
+      "valid_human_trials": 12669,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          5.410747691392617,
+          5.182283280677368,
+          5.6403438624839595
+        ],
+        "kappa": [
+          0.06846718553140446,
+          0.045697941541893765,
+          0.09349410765190384
+        ],
+        "wrong_label": [
+          0.11753066877720618,
+          0.08929264410018652,
+          0.15187973272237415
+        ],
+        "accuracy": [
+          0.1828125,
+          0.16326171874999998,
+          0.20234375
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "0": 0.06835650169732434
+        },
+        "all_original_human_trials": 12800,
+        "non16class_human_responses": 131,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.1828125
+      }
+    },
+    {
+      "dataset": "edge",
+      "images": 160,
+      "valid_human_trials": 1566,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          3.560052918139393,
+          3.2740173681824816,
+          3.85268645559242
+        ],
+        "kappa": [
+          0.033991945325279944,
+          0.01409354650155113,
+          0.05846707948237858
+        ],
+        "wrong_label": [
+          0.10119047619047619,
+          0.02564102564102564,
+          0.2155850461239682
+        ],
+        "accuracy": [
+          0.1375,
+          0.0875,
+          0.19375
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "0": 0.03625908550737976
+        },
+        "all_original_human_trials": 1600,
+        "non16class_human_responses": 34,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.1375
+      }
+    },
+    {
+      "dataset": "eidolonI",
+      "images": 1280,
+      "valid_human_trials": 5073,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          2.2114897695561497,
+          1.9848734418422846,
+          2.446831555129092
+        ],
+        "kappa": [
+          0.15470387190231494,
+          0.10336335617474741,
+          0.20109536903520384
+        ],
+        "wrong_label": [
+          0.11161846778285134,
+          0.08769423538214388,
+          0.1369349992702844
+        ],
+        "accuracy": [
+          0.47421875,
+          0.4546875,
+          0.49296875
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "1-10-10": 0.1563864180265344,
+          "16-10-10": 0.07405582400130085,
+          "8-10-10": 0.29630283288157844,
+          "2-10-10": 0.2965237516798912,
+          "128-10-10": 0.047730182274047725,
+          "4-10-10": 0.2534859899752094,
+          "32-10-10": 0.13107166120741773,
+          "64-10-10": -0.038067333644637436
+        },
+        "all_original_human_trials": 5120,
+        "non16class_human_responses": 47,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.47421875
+      }
+    },
+    {
+      "dataset": "eidolonII",
+      "images": 1280,
+      "valid_human_trials": 5087,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          2.550985835719629,
+          2.344222163722194,
+          2.7615839440830903
+        ],
+        "kappa": [
+          0.1709746378182448,
+          0.10192501388310693,
+          0.2474154856085181
+        ],
+        "wrong_label": [
+          0.12386457473162675,
+          0.09134178791353019,
+          0.15623275799374559
+        ],
+        "accuracy": [
+          0.42421875,
+          0.40703125,
+          0.440625
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "64-3-10": 0.051082518169122966,
+          "8-3-10": 0.20553895283352233,
+          "16-3-10": 0.18405571120223108,
+          "32-3-10": 0.06754040848127595,
+          "4-3-10": 0.28648783167923664,
+          "2-3-10": 0.3252021362428988,
+          "1-3-10": 0.2818179469095511,
+          "128-3-10": -0.04358108878848337
+        },
+        "all_original_human_trials": 5120,
+        "non16class_human_responses": 33,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.42421875
+      }
+    },
+    {
+      "dataset": "eidolonIII",
+      "images": 1280,
+      "valid_human_trials": 5089,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          2.968700134952121,
+          2.616132108360341,
+          3.2685887914230918
+        ],
+        "kappa": [
+          0.12230914098443615,
+          0.0672034644947514,
+          0.17557885592402814
+        ],
+        "wrong_label": [
+          0.1049808429118774,
+          0.07077346505227246,
+          0.1456611636938936
+        ],
+        "accuracy": [
+          0.37109375,
+          0.353125,
+          0.3875
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "16-0-10": 0.1442206749860849,
+          "4-0-10": 0.14036577408720557,
+          "8-0-10": 0.14867701238256442,
+          "32-0-10": -0.03297450015965702,
+          "64-0-10": -0.02557395617395808,
+          "2-0-10": 0.18512455230121022,
+          "128-0-10": -0.034547298593163404,
+          "1-0-10": 0.44498129639648926
+        },
+        "all_original_human_trials": 5120,
+        "non16class_human_responses": 31,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.37109375
+      }
+    },
+    {
+      "dataset": "false-colour",
+      "images": 1120,
+      "valid_human_trials": 4465,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          0.7681541385001859,
+          0.5891441346333102,
+          0.9998475559045414
+        ],
+        "kappa": [
+          0.2572255746233723,
+          0.17147071929000807,
+          0.33949573203735506
+        ],
+        "wrong_label": [
+          0.46078431372549017,
+          0.3018867924528302,
+          0.6292238868081564
+        ],
+        "accuracy": [
+          0.9607142857142857,
+          0.9491071428571428,
+          0.9714285714285714
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "true": 0.21224627188671255,
+          "false": 0.2943053248759542
+        },
+        "all_original_human_trials": 4480,
+        "non16class_human_responses": 15,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.9607142857142857
+      }
+    },
+    {
+      "dataset": "high-pass",
+      "images": 1280,
+      "valid_human_trials": 5076,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          3.6669777816937983,
+          3.5617054080636756,
+          3.769930446170087
+        ],
+        "kappa": [
+          0.11220210544778335,
+          0.06474568172414742,
+          0.15990182544421638
+        ],
+        "wrong_label": [
+          0.06458421274799493,
+          0.03424258384276286,
+          0.0987651685938986
+        ],
+        "accuracy": [
+          0.32578125,
+          0.30625,
+          0.3453125
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "0.7": 0.14243994232508106,
+          "0.45": 0.01410901511009043,
+          "1.5": 0.1981723406122317,
+          "0.4": -0.06736028199442826,
+          "inf": 0.08722140534136838,
+          "0.55": 0.05614110318678345,
+          "3": 0.3211327386852747,
+          "1": 0.15958308739166868
+        },
+        "all_original_human_trials": 5120,
+        "non16class_human_responses": 44,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.32578125
+      }
+    },
+    {
+      "dataset": "low-pass",
+      "images": 1280,
+      "valid_human_trials": 5096,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          2.6755389685404825,
+          2.5661979977839344,
+          2.7854460480566225
+        ],
+        "kappa": [
+          0.12079513790610265,
+          0.0707875844235216,
+          0.17029841304054022
+        ],
+        "wrong_label": [
+          0.05642633228840126,
+          0.04014944412594632,
+          0.07312676903691288
+        ],
+        "accuracy": [
+          0.4125,
+          0.39296875,
+          0.43125
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "40": -0.06518026177468961,
+          "5": 0.1744424233613742,
+          "1": 0.205917180115784,
+          "3": 0.2861694251836771,
+          "7": 0.1309596506049301,
+          "10": 0.039552071238681534,
+          "15": 0.04028787637396906,
+          "0": 0.15859812440718402
+        },
+        "all_original_human_trials": 5120,
+        "non16class_human_responses": 24,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.4125
+      }
+    },
+    {
+      "dataset": "phase-scrambling",
+      "images": 1120,
+      "valid_human_trials": 4443,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          2.102867498742335,
+          2.004472853083975,
+          2.2059288519389963
+        ],
+        "kappa": [
+          0.19502700716214263,
+          0.13524779734333475,
+          0.24928828350978893
+        ],
+        "wrong_label": [
+          0.09669369931378664,
+          0.0738417788053926,
+          0.11952284659247907
+        ],
+        "accuracy": [
+          0.5089285714285714,
+          0.4875,
+          0.5294642857142857
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "30": 0.34148943720433467,
+          "0": 0.26538605188102693,
+          "120": 0.1805440147782331,
+          "60": 0.26141166395175836,
+          "180": -0.043728540247823605,
+          "150": 0.04712920830927267,
+          "90": 0.2917069296498156
+        },
+        "all_original_human_trials": 4480,
+        "non16class_human_responses": 37,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.5089285714285714
+      }
+    },
+    {
+      "dataset": "power-equalisation",
+      "images": 1120,
+      "valid_human_trials": 4463,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          1.059832708085836,
+          0.9061599949261677,
+          1.2237266050938882
+        ],
+        "kappa": [
+          0.25525182635344645,
+          0.17844010237310115,
+          0.3303298800537206
+        ],
+        "wrong_label": [
+          0.32786885245901637,
+          0.23561886275405342,
+          0.42815358544199983
+        ],
+        "accuracy": [
+          0.8455357142857143,
+          0.825,
+          0.8651785714285715
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "0": 0.22217819269131286,
+          "pow": 0.29293438875068695
+        },
+        "all_original_human_trials": 4480,
+        "non16class_human_responses": 17,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.8455357142857143
+      }
+    },
+    {
+      "dataset": "rotation",
+      "images": 1280,
+      "valid_human_trials": 5092,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          1.3692815285951532,
+          1.2185853645332263,
+          1.504705810651451
+        ],
+        "kappa": [
+          0.18548255398401337,
+          0.1275903605668672,
+          0.23910595867414544
+        ],
+        "wrong_label": [
+          0.20298507462686566,
+          0.13333333333333333,
+          0.27779209621993123
+        ],
+        "accuracy": [
+          0.75546875,
+          0.7328125,
+          0.778125
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "0": 0.2544412617663448,
+          "180": 0.2847304801551224,
+          "270": 0.1275134369109145,
+          "90": 0.08181162875562488
+        },
+        "all_original_human_trials": 5120,
+        "non16class_human_responses": 28,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.75546875
+      }
+    },
+    {
+      "dataset": "silhouette",
+      "images": 160,
+      "valid_human_trials": 1578,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          2.1063721016785943,
+          1.7667496898176593,
+          2.4731458662866372
+        ],
+        "kappa": [
+          0.42770889417882013,
+          0.3298409823424239,
+          0.5249384833900304
+        ],
+        "wrong_label": [
+          0.23939393939393938,
+          0.14320710696338837,
+          0.3427912867274569
+        ],
+        "accuracy": [
+          0.54375,
+          0.46875,
+          0.6189062499999992
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "0": 0.4280508710640706
+        },
+        "all_original_human_trials": 1600,
+        "non16class_human_responses": 22,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.54375
+      }
+    },
+    {
+      "dataset": "sketch",
+      "images": 800,
+      "valid_human_trials": 5560,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          1.6433803523669568,
+          1.4823731333751071,
+          1.8210076985686234
+        ],
+        "kappa": [
+          0.10514856123515262,
+          0.061733172011394076,
+          0.15124034066715233
+        ],
+        "wrong_label": [
+          0.25675675675675674,
+          0.15318681837495868,
+          0.38082618672578394
+        ],
+        "accuracy": [
+          0.59625,
+          0.56246875,
+          0.6325
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "0": 0.10536763304626211
+        },
+        "all_original_human_trials": 5600,
+        "non16class_human_responses": 40,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.59625
+      }
+    },
+    {
+      "dataset": "stylized",
+      "images": 800,
+      "valid_human_trials": 3988,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          3.0508031440878227,
+          2.872770915272409,
+          3.224760561333082
+        ],
+        "kappa": [
+          0.2541397649468041,
+          0.19501845796644415,
+          0.31074331101923064
+        ],
+        "wrong_label": [
+          0.11712285168682368,
+          0.08790522660631964,
+          0.14840620844474312
+        ],
+        "accuracy": [
+          0.37125,
+          0.33871875,
+          0.405
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "0": 0.2543042750188937
+        },
+        "all_original_human_trials": 4000,
+        "non16class_human_responses": 12,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.37125
+      }
+    },
+    {
+      "dataset": "uniform-noise",
+      "images": 1280,
+      "valid_human_trials": 5082,
+      "four_metrics_valid16_responses": {
+        "nll": [
+          2.895551930510449,
+          2.7869274916082394,
+          3.0164741478623194
+        ],
+        "kappa": [
+          0.15531374718397778,
+          0.11418861476711913,
+          0.1979835397197291
+        ],
+        "wrong_label": [
+          0.055379746835443035,
+          0.03855975951754224,
+          0.07385214303308969
+        ],
+        "accuracy": [
+          0.40546875,
+          0.3859375,
+          0.42421875
+        ]
+      },
+      "official_protocol": {
+        "kappa_by_condition": {
+          "0.03": 0.32163860131033195,
+          "0.90": -0.010779505206584146,
+          "0.00": 0.259072897109674,
+          "0.10": 0.26186308640672257,
+          "0.60": 0.0025870891375447402,
+          "0.20": 0.02838072450439526,
+          "0.35": -0.015060712706387445,
+          "0.05": 0.39512071850565034
+        },
+        "all_original_human_trials": 5120,
+        "non16class_human_responses": 38,
+        "aggregation": "publisher observer mean within each condition; no cross-dataset pooled ranking",
+        "accuracy": 0.40546875
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the HumanDec manuscript when using this evaluation suite."
+type: software
+title: "HumanDec human visual-choice evaluation suite"
+version: 0.4.4
+authors:
+  - family-names: Hou
+    given-names: Dengzhe
+preferred-citation:
+  type: unpublished
+  title: "HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?"
+  authors:
+    - family-names: Hou
+      given-names: Dengzhe
+  year: 2026

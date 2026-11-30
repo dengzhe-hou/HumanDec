@@ -1,0 +1,240 @@
+{
+  "group_structure": {
+    "within16h_test": {
+      "conditions": 4,
+      "observers": 145,
+      "trials": 2904,
+      "active_groups": 576,
+      "median": 5.0,
+      "p10": 2.0,
+      "p90": 8.0,
+      "share_groups_le3": 0.2638888888888889
+    },
+    "paper_lowpass_external_full": {
+      "conditions": 4,
+      "observers": 145,
+      "trials": 28997,
+      "active_groups": 580,
+      "median": 50.0,
+      "p10": 42.0,
+      "p90": 57.0,
+      "share_groups_le3": 0.0
+    }
+  },
+  "contrasts": {
+    "within16h-qwen-human-s0__minus__within16h-qwen-correct-s0": {
+      "point": 0.06323681781973628,
+      "draw_mean": 0.05185818430922265,
+      "ci95": [
+        0.01103193777203596,
+        0.09351363975250111
+      ],
+      "share_draws_above_point": 0.2865
+    },
+    "within16h-lfm-human-s1__minus__within16h-lfm-correct-s1": {
+      "point": 0.014145647488543633,
+      "draw_mean": 0.010128417069687813,
+      "ci95": [
+        -0.027961331010131797,
+        0.04823671350398214
+      ],
+      "share_draws_above_point": 0.424
+    },
+    "intern-unadapted__minus__qwen-unadapted": {
+      "point": 0.0164651848741888,
+      "draw_mean": 0.013890442957173047,
+      "ci95": [
+        -0.013439706660996352,
+        0.04217202116177696
+      ],
+      "share_draws_above_point": 0.4285
+    },
+    "within16h-intern-human-s0__minus__within16h-qwen-human-s0": {
+      "point": 0.013916420308284105,
+      "draw_mean": 0.009656280004724616,
+      "ci95": [
+        -0.015339681062470864,
+        0.03510776039507201
+      ],
+      "share_draws_above_point": 0.3675
+    }
+  },
+  "within16h-qwen-human-s0": {
+    "paired_bootstrap": {
+      "kappa": {
+        "point": 0.5208324385671034,
+        "draw_mean": 0.6027059482173786,
+        "ci95": [
+          0.538646830443241,
+          0.6667786305530875
+        ],
+        "share_draws_above_point": 0.9945
+      },
+      "degenerate_share": {
+        "point": 0.4375,
+        "draw_mean": 0.5695608241114377,
+        "ci95": [
+          0.50792057698992,
+          0.6375084459459459
+        ],
+        "share_draws_above_point": 1.0
+      },
+      "kappa_nondegenerate": {
+        "point": 0.14814655745262806,
+        "draw_mean": 0.07695939827767542,
+        "ci95": [
+          0.025855276076278248,
+          0.12743651702810152
+        ],
+        "share_draws_above_point": 0.0015
+      }
+    },
+    "observer_resampling_only": {
+      "kappa": {
+        "point": 0.5208324385671034,
+        "draw_mean": 0.5203786202860804,
+        "ci95": [
+          0.48224112962524623,
+          0.557896383148267
+        ],
+        "share_draws_above_point": 0.494
+      },
+      "degenerate_share": {
+        "point": 0.4375,
+        "draw_mean": 0.4373118216801156,
+        "ci95": [
+          0.3989547038327526,
+          0.4748700173310225
+        ],
+        "share_draws_above_point": 0.4995
+      },
+      "kappa_nondegenerate": {
+        "point": 0.14814655745262806,
+        "draw_mean": 0.14769333840779195,
+        "ci95": [
+          0.11843324763887982,
+          0.17511653238097158
+        ],
+        "share_draws_above_point": 0.502
+      }
+    },
+    "stimulus_resampling_only": {
+      "kappa": {
+        "point": 0.5208324385671034,
+        "draw_mean": 0.6028854562531151,
+        "ci95": [
+          0.5566549883452672,
+          0.6551371731507938
+        ],
+        "share_draws_above_point": 1.0
+      },
+      "degenerate_share": {
+        "point": 0.4375,
+        "draw_mean": 0.56958181779972,
+        "ci95": [
+          0.5215034562211981,
+          0.6243196627371278
+        ],
+        "share_draws_above_point": 1.0
+      },
+      "kappa_nondegenerate": {
+        "point": 0.14814655745262806,
+        "draw_mean": 0.0772633910308448,
+        "ci95": [
+          0.03821003252261854,
+          0.11692527228747869
+        ],
+        "share_draws_above_point": 0.0
+      }
+    }
+  },
+  "qwen-unadapted": {
+    "paired_bootstrap": {
+      "kappa": {
+        "point": 0.47021593240211484,
+        "draw_mean": 0.5539985957277067,
+        "ci95": [
+          0.49273687714579195,
+          0.6215720560923312
+        ],
+        "share_draws_above_point": 0.996
+      },
+      "degenerate_share": {
+        "point": 0.3767361111111111,
+        "draw_mean": 0.514888183283021,
+        "ci95": [
+          0.4495458567980692,
+          0.5844185041577128
+        ],
+        "share_draws_above_point": 1.0
+      },
+      "kappa_nondegenerate": {
+        "point": 0.14998433722456297,
+        "draw_mean": 0.080535038731562,
+        "ci95": [
+          0.03276734267163098,
+          0.12787906008674102
+        ],
+        "share_draws_above_point": 0.002
+      }
+    },
+    "observer_resampling_only": {
+      "kappa": {
+        "point": 0.47021593240211484,
+        "draw_mean": 0.47022840443337965,
+        "ci95": [
+          0.43123889810371063,
+          0.5094973808325736
+        ],
+        "share_draws_above_point": 0.4905
+      },
+      "degenerate_share": {
+        "point": 0.3767361111111111,
+        "draw_mean": 0.3772201168824597,
+        "ci95": [
+          0.3385416666666667,
+          0.4169730829430354
+        ],
+        "share_draws_above_point": 0.4965
+      },
+      "kappa_nondegenerate": {
+        "point": 0.14998433722456297,
+        "draw_mean": 0.14935497382693846,
+        "ci95": [
+          0.12007849112476965,
+          0.17885706951751737
+        ],
+        "share_draws_above_point": 0.479
+      }
+    },
+    "stimulus_resampling_only": {
+      "kappa": {
+        "point": 0.47021593240211484,
+        "draw_mean": 0.5541829414003828,
+        "ci95": [
+          0.5066330469298976,
+          0.6081931750263241
+        ],
+        "share_draws_above_point": 1.0
+      },
+      "degenerate_share": {
+        "point": 0.3767361111111111,
+        "draw_mean": 0.5146923713113936,
+        "ci95": [
+          0.46440321052766326,
+          0.5724703557312253
+        ],
+        "share_draws_above_point": 1.0
+      },
+      "kappa_nondegenerate": {
+        "point": 0.14998433722456297,
+        "draw_mean": 0.0812878650177855,
+        "ci95": [
+          0.045789289736091275,
+          0.11632485705694767
+        ],
+        "share_draws_above_point": 0.0
+      }
+    }
+  }
+}

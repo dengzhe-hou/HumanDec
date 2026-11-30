@@ -1,0 +1,4 @@
+{
+  "model_path": "/path/to/Qwen3.5-4B",
+  "device": "cuda:0"
+}

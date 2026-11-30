@@ -1,0 +1,3365 @@
+{
+  "internal/low-pass/qwen": {
+    "protocol": "internal/low-pass",
+    "accuracy_aggregation": "Equal weight per image",
+    "arms": {
+      "qwen/untrained": {
+        "nll": {
+          "point": 1.6898439878267433,
+          "ci95": [
+            1.639052841137216,
+            1.7426296416676674
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.25544996340461923,
+          "ci95": [
+            0.19355832250258503,
+            0.31812667035647374
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.1257378984651712,
+          "ci95": [
+            0.10296945355551047,
+            0.15040599559023063
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.5734375,
+          "ci95": [
+            0.55390625,
+            0.59296875
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "intern/untrained": {
+        "nll": {
+          "point": 1.6282935923073598,
+          "ci95": [
+            1.5754331933154009,
+            1.6833189513522486
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.2678068591139323,
+          "ci95": [
+            0.20619051759535761,
+            0.3206240954836394
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.1599756690997567,
+          "ci95": [
+            0.12282722878125871,
+            0.20191231353421538
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.590625,
+          "ci95": [
+            0.5703125,
+            0.6101757812499998
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/qwen/human": {
+        "nll": {
+          "point": 1.4799514753068541,
+          "ci95": [
+            1.4204224967176795,
+            1.5397774030850961
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3416457637818681,
+          "ci95": [
+            0.27048085674511263,
+            0.40225130349002436
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.22056186491332935,
+          "ci95": [
+            0.17560720971205196,
+            0.275002444589309
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.59296875,
+          "ci95": [
+            0.5734375,
+            0.6133007812499999
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/qwen/correct": {
+        "nll": {
+          "point": 1.5994963857931563,
+          "ci95": [
+            1.5302563464420633,
+            1.669138290553216
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.2038188018035118,
+          "ci95": [
+            0.15033004199014854,
+            0.2542042511775675
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.14683053040103494,
+          "ci95": [
+            0.12226475684893827,
+            0.17228200845377692
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.62578125,
+          "ci95": [
+            0.6078125,
+            0.64453125
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/qwen/human": {
+        "nll": {
+          "point": 1.5038385354742712,
+          "ci95": [
+            1.4466791597876207,
+            1.561744732134375
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3342319253649504,
+          "ci95": [
+            0.2675166655491665,
+            0.38816457711392605
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.21752085816448152,
+          "ci95": [
+            0.17760621557828482,
+            0.26213161986645933
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.590625,
+          "ci95": [
+            0.5703125,
+            0.6125195312499999
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/qwen/correct": {
+        "nll": {
+          "point": 1.59065555186951,
+          "ci95": [
+            1.5284792563180756,
+            1.6533339981225659
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.19900799946279749,
+          "ci95": [
+            0.14792751355098158,
+            0.24566379979939817
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.14460154241645246,
+          "ci95": [
+            0.11904682750759878,
+            0.17013055007819405
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.62109375,
+          "ci95": [
+            0.60234375,
+            0.63984375
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/intern/human": {
+        "nll": {
+          "point": 1.4875982795992582,
+          "ci95": [
+            1.431160219536463,
+            1.5459014930613029
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3493542252760883,
+          "ci95": [
+            0.28090231669623095,
+            0.4091209389735302
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.22188995215311005,
+          "ci95": [
+            0.1798195245180088,
+            0.2746735121626796
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.59609375,
+          "ci95": [
+            0.57654296875,
+            0.615625
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/intern/correct": {
+        "nll": {
+          "point": 1.5996801261519618,
+          "ci95": [
+            1.537539407065629,
+            1.6637006088656363
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.20518448215659033,
+          "ci95": [
+            0.15059941785897732,
+            0.25870178657615145
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.14322414900449582,
+          "ci95": [
+            0.11798795122320326,
+            0.16797067701702736
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.62265625,
+          "ci95": [
+            0.603125,
+            0.6421875
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/intern/human": {
+        "nll": {
+          "point": 1.4984467870422773,
+          "ci95": [
+            1.439235327497309,
+            1.559372327303852
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3144143112151715,
+          "ci95": [
+            0.23831146510334006,
+            0.38451143940970434
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.19542994588093807,
+          "ci95": [
+            0.16622007774878714,
+            0.2271934460887949
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.58671875,
+          "ci95": [
+            0.56716796875,
+            0.6070507812499999
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/intern/correct": {
+        "nll": {
+          "point": 1.5894373797020602,
+          "ci95": [
+            1.5237828837259773,
+            1.654533157154455
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.21696301726270592,
+          "ci95": [
+            0.16221957879465226,
+            0.26818056806300433
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.16122840690978887,
+          "ci95": [
+            0.13479299895506794,
+            0.18967080956044843
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.61875,
+          "ci95": [
+            0.6,
+            0.6375
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      }
+    },
+    "contrasts": {
+      "frozen_start_difference": {
+        "nll": {
+          "point": -0.06155039551938346,
+          "ci95": [
+            -0.07534258559099023,
+            -0.048137225418594255
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.012356895709313087,
+          "ci95": [
+            -0.035754806048653526,
+            0.058770981041176416
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.034237770634585496,
+          "ci95": [
+            0.0014882510107859924,
+            0.07359114798643497
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.01718749999999991,
+          "ci95": [
+            0.0015624999999999112,
+            0.03359374999999998
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/human/decision_minus_base": {
+        "nll": {
+          "point": 0.0076468042924040525,
+          "ci95": [
+            0.0008124412217597855,
+            0.014211916663409188
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.007708461494220165,
+          "ci95": [
+            -0.024056680998834016,
+            0.041406474647988106
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.0013280872397807009,
+          "ci95": [
+            -0.016201998209680473,
+            0.01974238625449293
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.0031249999999999334,
+          "ci95": [
+            -0.007031250000000044,
+            0.012500000000000067
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/human/J": {
+        "nll": {
+          "point": 0.06919719981178751,
+          "ci95": [
+            0.053157528337409304,
+            0.0850514071491548
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.0046484342150929225,
+          "ci95": [
+            -0.05954955933964907,
+            0.05366156809598749
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.032909683394804795,
+          "ci95": [
+            -0.07595271486521944,
+            0.007877342086968152
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.014062499999999978,
+          "ci95": [
+            -0.03359375000000009,
+            0.004687499999999956
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/correct/decision_minus_base": {
+        "nll": {
+          "point": 0.00018374035880541761,
+          "ci95": [
+            -0.008726211540884831,
+            0.009899956697553657
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.0013656803530785189,
+          "ci95": [
+            -0.017240755312179553,
+            0.020840361213548254
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.0036063813965391267,
+          "ci95": [
+            -0.02058061552082653,
+            0.012032957762161733
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.0031249999999999334,
+          "ci95": [
+            -0.012500000000000067,
+            0.006249999999999978
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/correct/J": {
+        "nll": {
+          "point": 0.06173413587818888,
+          "ci95": [
+            0.04307788161320374,
+            0.08038403454449818
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.010991215356234596,
+          "ci95": [
+            -0.06249632082254985,
+            0.04010143765808459
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.03784415203112462,
+          "ci95": [
+            -0.0777654849687013,
+            -0.004194693771205268
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.020312499999999845,
+          "ci95": [
+            -0.0390625,
+            -0.0007812500000000666
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/qwen/human_minus_correct": {
+        "nll": {
+          "point": -0.11954491048630222,
+          "ci95": [
+            -0.14626664340765383,
+            -0.09424298185795152
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.1378269619783563,
+          "ci95": [
+            0.06342833063955618,
+            0.2044797607895368
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.07373133451229441,
+          "ci95": [
+            0.022211546463029367,
+            0.13625326643113983
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.03281249999999991,
+          "ci95": [
+            -0.05312499999999998,
+            -0.011699218750000108
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/intern/human_minus_correct": {
+        "nll": {
+          "point": -0.11208184655270359,
+          "ci95": [
+            -0.1369199203854276,
+            -0.08823111761530976
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.14416974311949796,
+          "ci95": [
+            0.06399479546909878,
+            0.21622484637490053
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.07866580314861424,
+          "ci95": [
+            0.033212884698819375,
+            0.13360057783339413
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.026562500000000044,
+          "ci95": [
+            -0.046875,
+            -0.005468750000000022
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/target_interaction": {
+        "nll": {
+          "point": 0.007463063933598635,
+          "ci95": [
+            -0.0031561872019004234,
+            0.0178390354073992
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.006342781141141646,
+          "ci95": [
+            -0.030868907810826438,
+            0.048344501741977054
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.004934468636319828,
+          "ci95": [
+            -0.01891565968541728,
+            0.02936404372826477
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.006249999999999867,
+          "ci95": [
+            -0.007812500000000003,
+            0.01955078125
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/human/decision_minus_base": {
+        "nll": {
+          "point": -0.005391748431993859,
+          "ci95": [
+            -0.018388153093249038,
+            0.007623290547029612
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.019817614149778895,
+          "ci95": [
+            -0.07562067710594966,
+            0.037432945081168956
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.022090912283543457,
+          "ci95": [
+            -0.05804492835504837,
+            0.013362142005865496
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.00390625,
+          "ci95": [
+            -0.01953125,
+            0.010937500000000044
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/human/J": {
+        "nll": {
+          "point": 0.0561586470873896,
+          "ci95": [
+            0.038083092814298516,
+            0.07549852057204968
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.03217450985909198,
+          "ci95": [
+            -0.10767581628095846,
+            0.04478105194939314
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.05632868291812895,
+          "ci95": [
+            -0.11815606002120332,
+            0.0005094076238765561
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.02109374999999991,
+          "ci95": [
+            -0.04296875,
+            0.0007812499999999584
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/correct/decision_minus_base": {
+        "nll": {
+          "point": -0.0012181721674497936,
+          "ci95": [
+            -0.013795443401887287,
+            0.010812586385175451
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.017955017799908435,
+          "ci95": [
+            -0.016059960163851493,
+            0.058972192784954774
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.01662686449333642,
+          "ci95": [
+            -0.0017489216454145656,
+            0.035951963580558924
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.002343749999999978,
+          "ci95": [
+            -0.014843750000000044,
+            0.009375000000000022
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/correct/J": {
+        "nll": {
+          "point": 0.06033222335193367,
+          "ci95": [
+            0.04377579435689871,
+            0.07641686122660554
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.005598122090595348,
+          "ci95": [
+            -0.05409890737991694,
+            0.06719846522747978
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.017610906141249077,
+          "ci95": [
+            -0.060184229546698186,
+            0.021604027333182153
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.01953124999999989,
+          "ci95": [
+            -0.03906249999999989,
+            0.0007812499999999556
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/qwen/human_minus_correct": {
+        "nll": {
+          "point": -0.08681701639523887,
+          "ci95": [
+            -0.11140270325901121,
+            -0.061612638045353926
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.1352239259021529,
+          "ci95": [
+            0.05979833223314665,
+            0.20113708808141267
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.07291931574802907,
+          "ci95": [
+            0.033569330914432496,
+            0.11869662462808912
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.030468750000000044,
+          "ci95": [
+            -0.051562499999999956,
+            -0.010156249999999978
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/intern/human_minus_correct": {
+        "nll": {
+          "point": -0.09099059265978293,
+          "ci95": [
+            -0.11979785033662282,
+            -0.062128783804832215
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.09745129395246557,
+          "ci95": [
+            0.0274030224466301,
+            0.16611440770774408
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.03420153897114919,
+          "ci95": [
+            0.00350324919058924,
+            0.06658640690634107
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.03203125000000007,
+          "ci95": [
+            -0.05234375000000002,
+            -0.01171875
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/target_interaction": {
+        "nll": {
+          "point": -0.0041735762645440655,
+          "ci95": [
+            -0.01917922809733246,
+            0.011619164600928825
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.03777263194968733,
+          "ci95": [
+            -0.10873882178374192,
+            0.03132833310582589
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.038717776776879875,
+          "ci95": [
+            -0.07723125997600384,
+            -0.0005968193127233435
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.0015625000000000222,
+          "ci95": [
+            -0.021093750000000022,
+            0.017207031250000022
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen/human/10_minus_3": {
+        "nll": {
+          "point": -0.013038552724397912,
+          "ci95": [
+            -0.026976655699200207,
+            0.00036592759805220823
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.02752607564399906,
+          "ci95": [
+            -0.1026304607303023,
+            0.04925464455523069
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.023418999523324158,
+          "ci95": [
+            -0.062451799745074775,
+            0.01319538835056536
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.007031249999999933,
+          "ci95": [
+            -0.024238281250000063,
+            0.010937500000000044
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen/correct/10_minus_3": {
+        "nll": {
+          "point": -0.0014019125262552112,
+          "ci95": [
+            -0.02005122132841361,
+            0.015602996513968558
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.016589337446829916,
+          "ci95": [
+            -0.02201720977248563,
+            0.05800108686398667
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.020233245889875545,
+          "ci95": [
+            -0.001697838915277723,
+            0.04246474559192728
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.0007812499999999556,
+          "ci95": [
+            -0.013281250000000022,
+            0.014843750000000048
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      }
+    },
+    "linear_definitions": {
+      "frozen_start_difference": {
+        "intern/untrained": 1,
+        "qwen/untrained": -1
+      },
+      "frozen_3/human/decision_minus_base": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/qwen/human": -1
+      },
+      "frozen_3/human/J": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/qwen/human": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_3/correct/decision_minus_base": {
+        "frozen_3/intern/correct": 1,
+        "frozen_3/qwen/correct": -1
+      },
+      "frozen_3/correct/J": {
+        "frozen_3/intern/correct": 1,
+        "frozen_3/qwen/correct": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_3/qwen/human_minus_correct": {
+        "frozen_3/qwen/human": 1,
+        "frozen_3/qwen/correct": -1
+      },
+      "frozen_3/intern/human_minus_correct": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/intern/correct": -1
+      },
+      "frozen_3/target_interaction": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/intern/correct": -1,
+        "frozen_3/qwen/human": -1,
+        "frozen_3/qwen/correct": 1
+      },
+      "frozen_10/human/decision_minus_base": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/qwen/human": -1
+      },
+      "frozen_10/human/J": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/qwen/human": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_10/correct/decision_minus_base": {
+        "frozen_10/intern/correct": 1,
+        "frozen_10/qwen/correct": -1
+      },
+      "frozen_10/correct/J": {
+        "frozen_10/intern/correct": 1,
+        "frozen_10/qwen/correct": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_10/qwen/human_minus_correct": {
+        "frozen_10/qwen/human": 1,
+        "frozen_10/qwen/correct": -1
+      },
+      "frozen_10/intern/human_minus_correct": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/intern/correct": -1
+      },
+      "frozen_10/target_interaction": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/intern/correct": -1,
+        "frozen_10/qwen/human": -1,
+        "frozen_10/qwen/correct": 1
+      },
+      "frozen/human/10_minus_3": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/qwen/human": -1,
+        "frozen_3/intern/human": -1,
+        "frozen_3/qwen/human": 1
+      },
+      "frozen/correct/10_minus_3": {
+        "frozen_10/intern/correct": 1,
+        "frozen_10/qwen/correct": -1,
+        "frozen_3/intern/correct": -1,
+        "frozen_3/qwen/correct": 1
+      }
+    },
+    "same_paired_draws_for_all_arms": true
+  },
+  "external/low-pass/full/qwen": {
+    "protocol": "external/low-pass/full",
+    "accuracy_aggregation": "Equal weight per image",
+    "arms": {
+      "qwen/untrained": {
+        "nll": {
+          "point": 1.2643914298751904,
+          "ci95": [
+            1.2109997449712393,
+            1.3184425674682765
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3671892514397852,
+          "ci95": [
+            0.3259243376750385,
+            0.39224967636736563
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.18432250839865622,
+          "ci95": [
+            0.15714501791744143,
+            0.21094449506816557
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.693125,
+          "ci95": [
+            0.6760364583333334,
+            0.7106302083333332
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "intern/untrained": {
+        "nll": {
+          "point": 1.2243691220636486,
+          "ci95": [
+            1.1716221899714658,
+            1.277519720027637
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3669001617413681,
+          "ci95": [
+            0.32531911235632555,
+            0.3932193294766037
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.1893687707641196,
+          "ci95": [
+            0.1620179825066978,
+            0.21761956521739131
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.718125,
+          "ci95": [
+            0.7010364583333334,
+            0.7352083333333334
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/qwen/human": {
+        "nll": {
+          "point": 1.1281241439803205,
+          "ci95": [
+            1.073191702081958,
+            1.1852214954972762
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3259967657133532,
+          "ci95": [
+            0.2831159352749446,
+            0.35242892181764585
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.2078503688092729,
+          "ci95": [
+            0.17977769657301532,
+            0.23934888203391602
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.738125,
+          "ci95": [
+            0.7204114583333334,
+            0.756671875
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/qwen/correct": {
+        "nll": {
+          "point": 1.1135293937376516,
+          "ci95": [
+            1.060148783904587,
+            1.1673647015040602
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3203597465411451,
+          "ci95": [
+            0.27748438925769503,
+            0.3469984045170044
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.20204081632653062,
+          "ci95": [
+            0.1731737023377705,
+            0.23230934948583665
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7745833333333333,
+          "ci95": [
+            0.7575,
+            0.7910416666666666
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/qwen/human": {
+        "nll": {
+          "point": 1.1617248458081526,
+          "ci95": [
+            1.1072212912674708,
+            1.2196646334818602
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3217179485925044,
+          "ci95": [
+            0.27875319970578555,
+            0.34643340988033144
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.20518029456576942,
+          "ci95": [
+            0.17707132049562294,
+            0.23523525986616536
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.720625,
+          "ci95": [
+            0.7025,
+            0.7389583333333334
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/qwen/correct": {
+        "nll": {
+          "point": 1.1586291064442193,
+          "ci95": [
+            1.1099768106315429,
+            1.209416730834743
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.31547901501490766,
+          "ci95": [
+            0.27096641029775526,
+            0.34154154154169114
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.20437956204379562,
+          "ci95": [
+            0.17274896051545738,
+            0.23553549818637265
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.77375,
+          "ci95": [
+            0.7572916666666667,
+            0.7904166666666667
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/intern/human": {
+        "nll": {
+          "point": 1.135587682561652,
+          "ci95": [
+            1.0809650707272545,
+            1.1914245373251395
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.32799185465059416,
+          "ci95": [
+            0.2858450917555686,
+            0.3535970618693264
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.21744724652599073,
+          "ci95": [
+            0.1895479002320371,
+            0.24889953748614188
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7291666666666666,
+          "ci95": [
+            0.71125,
+            0.7475104166666666
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/intern/correct": {
+        "nll": {
+          "point": 1.122679385104319,
+          "ci95": [
+            1.0701453429036685,
+            1.175040031021218
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.31649816002905445,
+          "ci95": [
+            0.27227240926873314,
+            0.34490899482329357
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.2077652637818613,
+          "ci95": [
+            0.17661895526572352,
+            0.23849269745914375
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7791666666666667,
+          "ci95": [
+            0.7622916666666667,
+            0.7950052083333333
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/intern/human": {
+        "nll": {
+          "point": 1.17784636054248,
+          "ci95": [
+            1.1231429181478234,
+            1.2339818220867498
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3193838410069001,
+          "ci95": [
+            0.27854974796396137,
+            0.34421032614465785
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.22654462242562928,
+          "ci95": [
+            0.19853101340510268,
+            0.2562002462747722
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7139583333333334,
+          "ci95": [
+            0.6954166666666667,
+            0.732921875
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/intern/correct": {
+        "nll": {
+          "point": 1.1445389866220477,
+          "ci95": [
+            1.092134074527206,
+            1.1968704609397725
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3097950170861387,
+          "ci95": [
+            0.2664973540866687,
+            0.33619882128952044
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.19425287356321838,
+          "ci95": [
+            0.16589557531491478,
+            0.22383444902487298
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7639583333333333,
+          "ci95": [
+            0.7464583333333333,
+            0.7804218749999999
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      }
+    },
+    "contrasts": {
+      "frozen_start_difference": {
+        "nll": {
+          "point": -0.04002230781154181,
+          "ci95": [
+            -0.04819267850550617,
+            -0.032102952385337336
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.00028908969841712207,
+          "ci95": [
+            -0.016459656941614054,
+            0.017063032436069967
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.005046262365463378,
+          "ci95": [
+            -0.014152265087504667,
+            0.023798942484436952
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.025000000000000022,
+          "ci95": [
+            0.018333333333333424,
+            0.03187499999999999
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/human/decision_minus_base": {
+        "nll": {
+          "point": 0.00746353858133153,
+          "ci95": [
+            0.003037997264818071,
+            0.011828354014662446
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.0019950889372409852,
+          "ci95": [
+            -0.009327085298141174,
+            0.014328009126377491
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.009596877716717828,
+          "ci95": [
+            -0.003725217166778679,
+            0.0234193696016726
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.008958333333333401,
+          "ci95": [
+            -0.01416666666666666,
+            -0.003958333333333286
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/human/J": {
+        "nll": {
+          "point": 0.04748584639287334,
+          "ci95": [
+            0.038103839694828626,
+            0.05717893298497489
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.0022841786356581073,
+          "ci95": [
+            -0.01978119028891058,
+            0.023291646336097115
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.00455061535125445,
+          "ci95": [
+            -0.018872340571772943,
+            0.027634611330644536
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.033958333333333424,
+          "ci95": [
+            -0.04270833333333335,
+            -0.02562500000000001
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/correct/decision_minus_base": {
+        "nll": {
+          "point": 0.009149991366667498,
+          "ci95": [
+            0.0047953232146563714,
+            0.013728588272682918
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.00386158651209062,
+          "ci95": [
+            -0.018309382467921513,
+            0.010325618285499697
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.0057244474553306834,
+          "ci95": [
+            -0.012045523867103681,
+            0.02344547150821393
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.004583333333333384,
+          "ci95": [
+            -0.0010416666666667185,
+            0.01041666666666674
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/correct/J": {
+        "nll": {
+          "point": 0.04917229917820931,
+          "ci95": [
+            0.039816541236639066,
+            0.05936097465137856
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.003572496813673498,
+          "ci95": [
+            -0.026764796143755,
+            0.019552880281151194
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.0006781850898673059,
+          "ci95": [
+            -0.02528961881481901,
+            0.0270068425757741
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.02041666666666664,
+          "ci95": [
+            -0.030000000000000027,
+            -0.010833333333333467
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/qwen/human_minus_correct": {
+        "nll": {
+          "point": 0.014594750242668875,
+          "ci95": [
+            -0.004305012888936782,
+            0.03362647214754847
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.005637019172208102,
+          "ci95": [
+            -0.02534227053759977,
+            0.036028612206869856
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.005809552482742286,
+          "ci95": [
+            -0.02429461662676461,
+            0.035722520209350926
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.03645833333333326,
+          "ci95": [
+            -0.04916666666666658,
+            -0.024161458333333368
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/intern/human_minus_correct": {
+        "nll": {
+          "point": 0.012908297457332907,
+          "ci95": [
+            -0.00550312802365327,
+            0.0324278976559931
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.011493694621539707,
+          "ci95": [
+            -0.01949572326293548,
+            0.04031575800192186
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.00968198274412943,
+          "ci95": [
+            -0.020172646187670496,
+            0.04191080652409037
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.050000000000000044,
+          "ci95": [
+            -0.06291666666666662,
+            -0.03729166666666661
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/target_interaction": {
+        "nll": {
+          "point": -0.0016864527853359679,
+          "ci95": [
+            -0.007834106509095162,
+            0.00408474339904707
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.005856675449331605,
+          "ci95": [
+            -0.012284947179776134,
+            0.025080454506450547
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.003872430261387144,
+          "ci95": [
+            -0.01819766172074622,
+            0.02709053914752188
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.013541666666666785,
+          "ci95": [
+            -0.02124999999999999,
+            -0.005833333333333357
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/human/decision_minus_base": {
+        "nll": {
+          "point": 0.016121514734327436,
+          "ci95": [
+            0.004371800463122566,
+            0.028473929868343364
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.002334107585604317,
+          "ci95": [
+            -0.021665698752158118,
+            0.017321285850888525
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.021364327859859866,
+          "ci95": [
+            -0.00015632243799398567,
+            0.04324698873760501
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.006666666666666599,
+          "ci95": [
+            -0.016041666666666732,
+            0.0027083333333334236
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/human/J": {
+        "nll": {
+          "point": 0.05614382254586925,
+          "ci95": [
+            0.041415289847133344,
+            0.07129795483717512
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.002045017887187195,
+          "ci95": [
+            -0.027684328958728976,
+            0.023749484162104408
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.01631806549439649,
+          "ci95": [
+            -0.012094492612196023,
+            0.04414107663287152
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.03166666666666662,
+          "ci95": [
+            -0.042916666666666714,
+            -0.02041666666666664
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/correct/decision_minus_base": {
+        "nll": {
+          "point": -0.014090119822171676,
+          "ci95": [
+            -0.02059129081138204,
+            -0.007403235922686691
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.005683997928768947,
+          "ci95": [
+            -0.02225534621147134,
+            0.010208132404465671
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.01012668848057724,
+          "ci95": [
+            -0.03341385156685988,
+            0.01099533909252853
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.009791666666666754,
+          "ci95": [
+            -0.016875000000000084,
+            -0.0025000000000000577
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/correct/J": {
+        "nll": {
+          "point": 0.025932187989370137,
+          "ci95": [
+            0.01646771614301713,
+            0.03576491676879967
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.005394908230351825,
+          "ci95": [
+            -0.029833653669296373,
+            0.01611070841893683
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.015172950846040617,
+          "ci95": [
+            -0.046416731040717286,
+            0.015351210949982987
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.034791666666666776,
+          "ci95": [
+            -0.04458333333333331,
+            -0.025208333333333388
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/qwen/human_minus_correct": {
+        "nll": {
+          "point": 0.0030957393639332587,
+          "ci95": [
+            -0.015480347721837151,
+            0.022449982988092393
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.00623893357759675,
+          "ci95": [
+            -0.02447994893198294,
+            0.03563628658162908
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.000800732521973796,
+          "ci95": [
+            -0.03169151133413835,
+            0.03290707818187557
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.05312500000000009,
+          "ci95": [
+            -0.06604166666666667,
+            -0.03979166666666667
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/intern/human_minus_correct": {
+        "nll": {
+          "point": 0.03330737392043237,
+          "ci95": [
+            0.012151318612482998,
+            0.05489616443580719
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.00958882392076138,
+          "ci95": [
+            -0.023038419638038838,
+            0.04219411325667063
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.0322917488624109,
+          "ci95": [
+            -0.0004510219059697333,
+            0.06626820536662378
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.04999999999999993,
+          "ci95": [
+            -0.06479166666666669,
+            -0.03416666666666668
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/target_interaction": {
+        "nll": {
+          "point": 0.030211634556499112,
+          "ci95": [
+            0.016809228793142512,
+            0.044365576561707074
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.00334989034316463,
+          "ci95": [
+            -0.020609680635126935,
+            0.030357613160504122
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.031491016340437106,
+          "ci95": [
+            0.0004623927681008564,
+            0.06197405057188763
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.0031250000000001554,
+          "ci95": [
+            -0.008750000000000036,
+            0.015833333333333366
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen/human/10_minus_3": {
+        "nll": {
+          "point": 0.008657976152995905,
+          "ci95": [
+            -0.0036813850884501176,
+            0.021352907727322016
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.004329196522845302,
+          "ci95": [
+            -0.02557622313946027,
+            0.017787279564312947
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.011767450143142039,
+          "ci95": [
+            -0.014019769914303499,
+            0.03724167579382423
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.002291666666666803,
+          "ci95": [
+            -0.008338541666666742,
+            0.0133333333333332
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen/correct/10_minus_3": {
+        "nll": {
+          "point": -0.023240111188839174,
+          "ci95": [
+            -0.03085389327285093,
+            -0.01541924578270068
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.0018224114166783267,
+          "ci95": [
+            -0.025277489567943637,
+            0.021178945697345773
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.015851135935907923,
+          "ci95": [
+            -0.047023888171177516,
+            0.014641581587659241
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.014375000000000138,
+          "ci95": [
+            -0.023958333333333304,
+            -0.0052031249999999595
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      }
+    },
+    "linear_definitions": {
+      "frozen_start_difference": {
+        "intern/untrained": 1,
+        "qwen/untrained": -1
+      },
+      "frozen_3/human/decision_minus_base": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/qwen/human": -1
+      },
+      "frozen_3/human/J": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/qwen/human": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_3/correct/decision_minus_base": {
+        "frozen_3/intern/correct": 1,
+        "frozen_3/qwen/correct": -1
+      },
+      "frozen_3/correct/J": {
+        "frozen_3/intern/correct": 1,
+        "frozen_3/qwen/correct": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_3/qwen/human_minus_correct": {
+        "frozen_3/qwen/human": 1,
+        "frozen_3/qwen/correct": -1
+      },
+      "frozen_3/intern/human_minus_correct": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/intern/correct": -1
+      },
+      "frozen_3/target_interaction": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/intern/correct": -1,
+        "frozen_3/qwen/human": -1,
+        "frozen_3/qwen/correct": 1
+      },
+      "frozen_10/human/decision_minus_base": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/qwen/human": -1
+      },
+      "frozen_10/human/J": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/qwen/human": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_10/correct/decision_minus_base": {
+        "frozen_10/intern/correct": 1,
+        "frozen_10/qwen/correct": -1
+      },
+      "frozen_10/correct/J": {
+        "frozen_10/intern/correct": 1,
+        "frozen_10/qwen/correct": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_10/qwen/human_minus_correct": {
+        "frozen_10/qwen/human": 1,
+        "frozen_10/qwen/correct": -1
+      },
+      "frozen_10/intern/human_minus_correct": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/intern/correct": -1
+      },
+      "frozen_10/target_interaction": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/intern/correct": -1,
+        "frozen_10/qwen/human": -1,
+        "frozen_10/qwen/correct": 1
+      },
+      "frozen/human/10_minus_3": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/qwen/human": -1,
+        "frozen_3/intern/human": -1,
+        "frozen_3/qwen/human": 1
+      },
+      "frozen/correct/10_minus_3": {
+        "frozen_10/intern/correct": 1,
+        "frozen_10/qwen/correct": -1,
+        "frozen_3/intern/correct": -1,
+        "frozen_3/qwen/correct": 1
+      }
+    },
+    "same_paired_draws_for_all_arms": true
+  },
+  "external/low-pass/source_nonoverlap/qwen": {
+    "protocol": "external/low-pass/source_nonoverlap",
+    "accuracy_aggregation": "Equal weight per image",
+    "arms": {
+      "qwen/untrained": {
+        "nll": {
+          "point": 1.2776455447193753,
+          "ci95": [
+            1.2131662320477556,
+            1.3449103582497628
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.37010287521600493,
+          "ci95": [
+            0.325828490824132,
+            0.40191513762046327
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.16548223350253807,
+          "ci95": [
+            0.1353218124079248,
+            0.19743220899470892
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.6927016645326505,
+          "ci95": [
+            0.6702944942381562,
+            0.7154289372599232
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "intern/untrained": {
+        "nll": {
+          "point": 1.2305367563223868,
+          "ci95": [
+            1.1647696863662371,
+            1.2949501573746625
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.373700170677492,
+          "ci95": [
+            0.32827801028408266,
+            0.4070553830151691
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.1762192951228195,
+          "ci95": [
+            0.14641898893107597,
+            0.20706571606639831
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7154289372599232,
+          "ci95": [
+            0.6939820742637645,
+            0.7371959026888605
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/qwen/human": {
+        "nll": {
+          "point": 1.146187315986917,
+          "ci95": [
+            1.0752427665579354,
+            1.2138400613015723
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3166444986159108,
+          "ci95": [
+            0.2698835155239984,
+            0.3493977778255176
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.20160965794768612,
+          "ci95": [
+            0.167970414753469,
+            0.23686626103133804
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7365556978233034,
+          "ci95": [
+            0.7147887323943662,
+            0.7586427656850192
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/qwen/correct": {
+        "nll": {
+          "point": 1.1316853827076154,
+          "ci95": [
+            1.0682162210716102,
+            1.1970964623489766
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.33289155122475333,
+          "ci95": [
+            0.2865319004535014,
+            0.3684976922801673
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.17513882956001708,
+          "ci95": [
+            0.14217188233393097,
+            0.2108346817402486
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7660051216389244,
+          "ci95": [
+            0.7439100512163892,
+            0.7871318822023048
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/qwen/human": {
+        "nll": {
+          "point": 1.173524929730877,
+          "ci95": [
+            1.1031102446702667,
+            1.240950942198146
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3101926035473274,
+          "ci95": [
+            0.26465964379976653,
+            0.3467449718088487
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.20224719101123595,
+          "ci95": [
+            0.1676046055103938,
+            0.23681083634948766
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7199103713188221,
+          "ci95": [
+            0.6975032010243278,
+            0.7420054417413572
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/qwen/correct": {
+        "nll": {
+          "point": 1.177334961961628,
+          "ci95": [
+            1.1164494094967765,
+            1.2384829054906847
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.32585114571474755,
+          "ci95": [
+            0.28115728342826185,
+            0.3638849079100493
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.18123393316195371,
+          "ci95": [
+            0.14726348178784793,
+            0.21592537399508843
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7666453265044815,
+          "ci95": [
+            0.7448783610755442,
+            0.7861795774647887
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/intern/human": {
+        "nll": {
+          "point": 1.1535277289634778,
+          "ci95": [
+            1.0847852073263646,
+            1.2200455966211707
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.31850168921003874,
+          "ci95": [
+            0.2734254143229293,
+            0.35446039070210733
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.21188428459734168,
+          "ci95": [
+            0.17800814889136288,
+            0.24621384155105153
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7275928297055058,
+          "ci95": [
+            0.7051856594110115,
+            0.75
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/intern/correct": {
+        "nll": {
+          "point": 1.1425290742314658,
+          "ci95": [
+            1.0789558350982003,
+            1.2069549402922377
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3335451122731344,
+          "ci95": [
+            0.28806686622962624,
+            0.3701227236314053
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.17817083692838653,
+          "ci95": [
+            0.14537677656369655,
+            0.21333611849601214
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.7714468629961587,
+          "ci95": [
+            0.7506402048655569,
+            0.7925736235595391
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/intern/human": {
+        "nll": {
+          "point": 1.2085070282446533,
+          "ci95": [
+            1.139385556266706,
+            1.2772201779811148
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.31452438194799115,
+          "ci95": [
+            0.266438862729051,
+            0.34458029320505335
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.21822995461422087,
+          "ci95": [
+            0.18703926948231903,
+            0.25175829819182405
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.704225352112676,
+          "ci95": [
+            0.6811779769526248,
+            0.7279209346991037
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/intern/correct": {
+        "nll": {
+          "point": 1.1604201070353155,
+          "ci95": [
+            1.0978243970651467,
+            1.2235953149694423
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.3194832514697087,
+          "ci95": [
+            0.27447294021183294,
+            0.3538730742706813
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.17438338381652965,
+          "ci95": [
+            0.14298460667855736,
+            0.2100717107085076
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.764404609475032,
+          "ci95": [
+            0.7429497439180538,
+            0.7855393725992318
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      }
+    },
+    "contrasts": {
+      "frozen_start_difference": {
+        "nll": {
+          "point": -0.04710878839698851,
+          "ci95": [
+            -0.05733231562038821,
+            -0.03682690921682979
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.003597295461487071,
+          "ci95": [
+            -0.013793149643704263,
+            0.023434348843199473
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.01073706162028143,
+          "ci95": [
+            -0.011242456177230496,
+            0.03283424903068399
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.022727272727272707,
+          "ci95": [
+            0.015044814340589015,
+            0.03008962868117793
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/human/decision_minus_base": {
+        "nll": {
+          "point": 0.007340412976560851,
+          "ci95": [
+            0.0021869453076464483,
+            0.01223590671845384
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.001857190594127922,
+          "ci95": [
+            -0.0117368041637819,
+            0.018035725768128175
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.01027462664965556,
+          "ci95": [
+            -0.007000142321531586,
+            0.02828357208657975
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.008962868117797673,
+          "ci95": [
+            -0.015364916773367487,
+            -0.00256081946222797
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/human/J": {
+        "nll": {
+          "point": 0.05444920137354936,
+          "ci95": [
+            0.04240069553174762,
+            0.0665041682636153
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.001740104867359149,
+          "ci95": [
+            -0.027361400007401417,
+            0.023534833522435735
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.000462434970625869,
+          "ci95": [
+            -0.02953151907365944,
+            0.02876777455316851
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.03169014084507038,
+          "ci95": [
+            -0.04193341869398204,
+            -0.021438860435339307
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/correct/decision_minus_base": {
+        "nll": {
+          "point": 0.01084369152385034,
+          "ci95": [
+            0.005096046563973033,
+            0.01681174836634293
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.0006535610483810461,
+          "ci95": [
+            -0.014580724800445435,
+            0.017940164434437023
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.0030320073683694493,
+          "ci95": [
+            -0.017424649980238356,
+            0.022791888706213143
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": 0.005441741357234298,
+          "ci95": [
+            -0.0012804097311138768,
+            0.012804097311139517
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/correct/J": {
+        "nll": {
+          "point": 0.05795247992083885,
+          "ci95": [
+            0.046083321371436774,
+            0.07039029498460332
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.002943734413106025,
+          "ci95": [
+            -0.02966328477361355,
+            0.022938024627422872
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.00770505425191198,
+          "ci95": [
+            -0.038743930042200544,
+            0.020938306295238573
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.01728553137003841,
+          "ci95": [
+            -0.027848911651728647,
+            -0.006081946222791343
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/qwen/human_minus_correct": {
+        "nll": {
+          "point": 0.014501933279301493,
+          "ci95": [
+            -0.009735013013323118,
+            0.03670866338456772
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.016247052608842516,
+          "ci95": [
+            -0.05200005565644957,
+            0.017731417216439095
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.026470828387669038,
+          "ci95": [
+            -0.010276514231145032,
+            0.06378914471935065
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.02944942381562099,
+          "ci95": [
+            -0.04481434058898848,
+            -0.014084507042253502
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/intern/human_minus_correct": {
+        "nll": {
+          "point": 0.010998654732012003,
+          "ci95": [
+            -0.012844380287630098,
+            0.034348993518159426
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.01504342306309564,
+          "ci95": [
+            -0.050244758817942235,
+            0.021140053726157227
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.03371344766895515,
+          "ci95": [
+            -0.003029214950784669,
+            0.07124649754900299
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.04385403329065296,
+          "ci95": [
+            -0.05890685019206144,
+            -0.028801216389244523
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_3/target_interaction": {
+        "nll": {
+          "point": -0.00350327854728949,
+          "ci95": [
+            -0.011229840014894766,
+            0.0039783406161091476
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.001203629545746876,
+          "ci95": [
+            -0.020061487184880746,
+            0.02419772636238434
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.007242619281286111,
+          "ci95": [
+            -0.018430585626181786,
+            0.03348808439486932
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.01440460947503197,
+          "ci95": [
+            -0.02432778489116516,
+            -0.005441741357234295
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/human/decision_minus_base": {
+        "nll": {
+          "point": 0.034982098513776316,
+          "ci95": [
+            0.020263770475796212,
+            0.048843318989252066
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.004331778400663733,
+          "ci95": [
+            -0.022998094873735875,
+            0.026274449770175113
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.015982763602984923,
+          "ci95": [
+            -0.011374792812523835,
+            0.044608491475441714
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.015685019206146067,
+          "ci95": [
+            -0.027528809218950068,
+            -0.0035211267605633756
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/human/J": {
+        "nll": {
+          "point": 0.08209088691076483,
+          "ci95": [
+            0.06439661808665045,
+            0.09964575569082525
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.0007344829391766616,
+          "ci95": [
+            -0.03467847293850137,
+            0.02791107253040146
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.005245701982703493,
+          "ci95": [
+            -0.029464522674103343,
+            0.040569948346106735
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.038412291933418774,
+          "ci95": [
+            -0.052816901408450745,
+            -0.02400768245838669
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/correct/decision_minus_base": {
+        "nll": {
+          "point": -0.016914854926312506,
+          "ci95": [
+            -0.024057970571307218,
+            -0.00957315739937932
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.006367894245038863,
+          "ci95": [
+            -0.02713308796391022,
+            0.009746785869851976
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.006850549345424062,
+          "ci95": [
+            -0.0327603230722949,
+            0.01689297095363573
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.0022407170294495016,
+          "ci95": [
+            -0.010563380281690127,
+            0.007042253521126751
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/correct/J": {
+        "nll": {
+          "point": 0.030193933470676004,
+          "ci95": [
+            0.018032527858667696,
+            0.042476614826250224
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.009965189706525934,
+          "ci95": [
+            -0.03805294030329042,
+            0.010649916696238439
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.01758761096570549,
+          "ci95": [
+            -0.051479931479575705,
+            0.01621278158617314
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.02496798975672221,
+          "ci95": [
+            -0.03617157490396927,
+            -0.013444302176696565
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/qwen/human_minus_correct": {
+        "nll": {
+          "point": -0.003810032230751048,
+          "ci95": [
+            -0.027974479551176722,
+            0.019301242240400293
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.01565854216742013,
+          "ci95": [
+            -0.05045416443916391,
+            0.016994274283007912
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.021013257849282235,
+          "ci95": [
+            -0.017623140990192458,
+            0.05874695941627679
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.0467349551856594,
+          "ci95": [
+            -0.06209987195902689,
+            -0.03201024327784896
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/intern/human_minus_correct": {
+        "nll": {
+          "point": 0.048086921209337774,
+          "ci95": [
+            0.021409779938108005,
+            0.07371205791163472
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.004958869521717535,
+          "ci95": [
+            -0.04556867428014639,
+            0.03219105836891902
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.04384657079769122,
+          "ci95": [
+            0.008151460967135826,
+            0.08300098437883693
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.060179257362355965,
+          "ci95": [
+            -0.07842509603072978,
+            -0.04128521126760568
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen_10/target_interaction": {
+        "nll": {
+          "point": 0.05189695344008882,
+          "ci95": [
+            0.03557786877775014,
+            0.0678140758897128
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.010699672645702596,
+          "ci95": [
+            -0.020361365166062153,
+            0.04007262373606426
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.022833312948408985,
+          "ci95": [
+            -0.013770018572437703,
+            0.06452145099285087
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.013444302176696565,
+          "ci95": [
+            -0.027848911651728647,
+            0.0016005121638923453
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen/human/10_minus_3": {
+        "nll": {
+          "point": 0.027641685537215466,
+          "ci95": [
+            0.013076087913838163,
+            0.04185650366736553
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": 0.0024745878065358107,
+          "ci95": [
+            -0.03014459323179531,
+            0.026195647758137548
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": 0.0057081369533293624,
+          "ci95": [
+            -0.027295601649940004,
+            0.03890868998733476
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.006722151088348394,
+          "ci95": [
+            -0.018894046094750323,
+            0.006081946222791346
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      },
+      "frozen/correct/10_minus_3": {
+        "nll": {
+          "point": -0.027758546450162846,
+          "ci95": [
+            -0.037306947643976233,
+            -0.01796728782099399
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "kappa": {
+          "point": -0.007021455293419909,
+          "ci95": [
+            -0.0359541833382526,
+            0.015348434821451365
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "wrong_label": {
+          "point": -0.009882556713793511,
+          "ci95": [
+            -0.04514506337404369,
+            0.02355083575058826
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        },
+        "accuracy": {
+          "point": -0.007682458386683799,
+          "ci95": [
+            -0.01952624839948791,
+            0.003841229193341955
+          ],
+          "bootstrap_draws": 2000,
+          "undefined_draws": 0
+        }
+      }
+    },
+    "linear_definitions": {
+      "frozen_start_difference": {
+        "intern/untrained": 1,
+        "qwen/untrained": -1
+      },
+      "frozen_3/human/decision_minus_base": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/qwen/human": -1
+      },
+      "frozen_3/human/J": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/qwen/human": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_3/correct/decision_minus_base": {
+        "frozen_3/intern/correct": 1,
+        "frozen_3/qwen/correct": -1
+      },
+      "frozen_3/correct/J": {
+        "frozen_3/intern/correct": 1,
+        "frozen_3/qwen/correct": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_3/qwen/human_minus_correct": {
+        "frozen_3/qwen/human": 1,
+        "frozen_3/qwen/correct": -1
+      },
+      "frozen_3/intern/human_minus_correct": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/intern/correct": -1
+      },
+      "frozen_3/target_interaction": {
+        "frozen_3/intern/human": 1,
+        "frozen_3/intern/correct": -1,
+        "frozen_3/qwen/human": -1,
+        "frozen_3/qwen/correct": 1
+      },
+      "frozen_10/human/decision_minus_base": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/qwen/human": -1
+      },
+      "frozen_10/human/J": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/qwen/human": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_10/correct/decision_minus_base": {
+        "frozen_10/intern/correct": 1,
+        "frozen_10/qwen/correct": -1
+      },
+      "frozen_10/correct/J": {
+        "frozen_10/intern/correct": 1,
+        "frozen_10/qwen/correct": -1,
+        "intern/untrained": -1,
+        "qwen/untrained": 1
+      },
+      "frozen_10/qwen/human_minus_correct": {
+        "frozen_10/qwen/human": 1,
+        "frozen_10/qwen/correct": -1
+      },
+      "frozen_10/intern/human_minus_correct": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/intern/correct": -1
+      },
+      "frozen_10/target_interaction": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/intern/correct": -1,
+        "frozen_10/qwen/human": -1,
+        "frozen_10/qwen/correct": 1
+      },
+      "frozen/human/10_minus_3": {
+        "frozen_10/intern/human": 1,
+        "frozen_10/qwen/human": -1,
+        "frozen_3/intern/human": -1,
+        "frozen_3/qwen/human": 1
+      },
+      "frozen/correct/10_minus_3": {
+        "frozen_10/intern/correct": 1,
+        "frozen_10/qwen/correct": -1,
+        "frozen_3/intern/correct": -1,
+        "frozen_3/qwen/correct": 1
+      }
+    },
+    "same_paired_draws_for_all_arms": true
+  }
+}

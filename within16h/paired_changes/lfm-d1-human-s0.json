@@ -1,0 +1,405 @@
+{
+  "protocol": "test",
+  "stimuli": 480,
+  "trials": 2904,
+  "observers": 145,
+  "bootstrap": {
+    "draws": 2000,
+    "stimulus_unit": "original source, all phase variants together",
+    "observer_unit": "observer",
+    "seed": 20261117
+  },
+  "formula": "(after_decision - after_base) - (before_decision - before_base)",
+  "accuracy_aggregation": "Equal weight per image",
+  "coverage": {
+    "before_base": {
+      "metadata": {
+        "unadapted_weights": true,
+        "calibration": "candidate within-dataset validation only",
+        "temperature": 2.5198421478271484,
+        "new_model_inference": false
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "before_decision": {
+      "metadata": {
+        "unadapted_weights": true,
+        "calibration": "candidate within-dataset validation only",
+        "temperature": 1.1224620342254639,
+        "new_model_inference": false
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "after_base": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "after_decision": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    }
+  },
+  "arms": {
+    "before_base": {
+      "nll": {
+        "point": 1.0731820765338818,
+        "ci95": [
+          0.8991649054614066,
+          1.2484405927485869
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5392538558267126,
+        "ci95": [
+          0.5535916649317302,
+          0.6791205181247582
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.17297297297297298,
+        "ci95": [
+          0.10810575383746115,
+          0.2364594251126716
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.7708333333333334,
+        "ci95": [
+          0.7145833333333333,
+          0.825
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "before_decision": {
+      "nll": {
+        "point": 1.024689389521015,
+        "ci95": [
+          0.8553573246954133,
+          1.1955345103332766
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.520700403039257,
+        "ci95": [
+          0.5319632045282546,
+          0.6606430970194249
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.19437340153452684,
+        "ci95": [
+          0.11814909752768088,
+          0.2838217245808821
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.7458333333333333,
+        "ci95": [
+          0.6875,
+          0.8
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "after_base": {
+      "nll": {
+        "point": 0.8876413650625994,
+        "ci95": [
+          0.7358576564579872,
+          1.0434344381358422
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5862346707228847,
+        "ci95": [
+          0.5983948566722304,
+          0.7078853756252864
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.2302839116719243,
+        "ci95": [
+          0.13418988075121904,
+          0.3324825479930191
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.825,
+        "ci95": [
+          0.775,
+          0.8708333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "after_decision": {
+      "nll": {
+        "point": 0.8913894602028299,
+        "ci95": [
+          0.7376857470162683,
+          1.0491879792881187
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5482569730336266,
+        "ci95": [
+          0.5676693135017713,
+          0.6887167141598093
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.24213836477987422,
+        "ci95": [
+          0.1365976238370631,
+          0.3601022434521253
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8145833333333333,
+        "ci95": [
+          0.7604166666666666,
+          0.8645833333333334
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    }
+  },
+  "pre_gap": {
+    "nll": {
+      "point": -0.0484926870128668,
+      "ci95": [
+        -0.08570363216410032,
+        -0.010937550537166028
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "kappa": {
+      "point": -0.01855345278745557,
+      "ci95": [
+        -0.05631311067913925,
+        0.01706388073174435
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "wrong_label": {
+      "point": 0.021400428561553858,
+      "ci95": [
+        -0.048019700581795347,
+        0.11105533751026787
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "accuracy": {
+      "point": -0.025000000000000022,
+      "ci95": [
+        -0.04583333333333339,
+        -0.004166666666666652
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    }
+  },
+  "post_gap": {
+    "nll": {
+      "point": 0.0037480951402305562,
+      "ci95": [
+        -0.011287042594986288,
+        0.019374879413225132
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "kappa": {
+      "point": -0.03797769768925807,
+      "ci95": [
+        -0.055218943867555784,
+        0.0008105787773425619
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "wrong_label": {
+      "point": 0.011854453107949914,
+      "ci95": [
+        -0.041024929258092736,
+        0.06744534049176248
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "accuracy": {
+      "point": -0.01041666666666663,
+      "ci95": [
+        -0.03125,
+        0.008333333333333415
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    }
+  },
+  "adaptation_change": {
+    "nll": {
+      "point": 0.052240782153097354,
+      "ci95": [
+        0.013334410293642823,
+        0.08904296179559786
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "kappa": {
+      "point": -0.0194242449018025,
+      "ci95": [
+        -0.04715437454230469,
+        0.03363999447606534
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "wrong_label": {
+      "point": -0.009545975453603944,
+      "ci95": [
+        -0.09889228731136632,
+        0.07615547161448685
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "accuracy": {
+      "point": 0.014583333333333393,
+      "ci95": [
+        -0.01041666666666674,
+        0.039583333333333415
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    }
+  },
+  "base_adaptation": {
+    "nll": {
+      "point": -0.18554071147128237,
+      "ci95": [
+        -0.24537353851818708,
+        -0.12468251378551004
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "kappa": {
+      "point": 0.04698081489617212,
+      "ci95": [
+        -0.007203911654728151,
+        0.08459987995818546
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "wrong_label": {
+      "point": 0.05731093869895132,
+      "ci95": [
+        -0.04299465392081895,
+        0.16991772762121596
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "accuracy": {
+      "point": 0.054166666666666585,
+      "ci95": [
+        0.018750000000000044,
+        0.08958333333333335
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    }
+  },
+  "decision_adaptation": {
+    "nll": {
+      "point": -0.13329992931818502,
+      "ci95": [
+        -0.18722061738534834,
+        -0.08043138565185495
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "kappa": {
+      "point": 0.027556569994369617,
+      "ci95": [
+        -0.018705393125990507,
+        0.07934644747820443
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "wrong_label": {
+      "point": 0.047764963245347375,
+      "ci95": [
+        -0.04179433623024197,
+        0.14894448355890724
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    },
+    "accuracy": {
+      "point": 0.06874999999999998,
+      "ci95": [
+        0.03541666666666665,
+        0.10624999999999996
+      ],
+      "bootstrap_draws": 2000,
+      "undefined_draws": 0
+    }
+  },
+  "calibration": "Input probabilities must follow their fixed source-validation readout; no fitting is done here",
+  "interpretation": "Positive NLL change reduces the decision-minus-base relative advantage; for other metrics the direction reverses",
+  "scope": "A standard paired contrast, not a new training method or causal identification of a post-training mechanism"
+}

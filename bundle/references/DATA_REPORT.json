@@ -1,0 +1,127 @@
+{
+  "status": "PASS",
+  "created_jst": "2026-11-07T22:34:15.364945",
+  "job_id": "34964",
+  "history_length": 4,
+  "history_policy": "preceding four valid trials within the same original data split and participant/session",
+  "original_fold_split_unchanged": true,
+  "global_person_identity_claim": false,
+  "folds": {
+    "low-pass": {
+      "train": {
+        "valid_trials_before_history": 70475,
+        "target_rows": 70131,
+        "excluded_history_warmup": 344,
+        "excluded_missing_matched_donor": 0,
+        "unique_target_images": 14849,
+        "participant_records": 86,
+        "last_history_trial_gap_min": 1,
+        "last_history_trial_gap_max": 7,
+        "all_arms_share_exact_target_rows": true,
+        "all_input_image_sources_in_this_split": true
+      },
+      "val": {
+        "valid_trials_before_history": 7798,
+        "target_rows": 7454,
+        "excluded_history_warmup": 344,
+        "excluded_missing_matched_donor": 0,
+        "unique_target_images": 1662,
+        "participant_records": 86,
+        "last_history_trial_gap_min": 1,
+        "last_history_trial_gap_max": 85,
+        "all_arms_share_exact_target_rows": true,
+        "all_input_image_sources_in_this_split": true
+      },
+      "test": {
+        "valid_trials_before_history": 5096,
+        "target_rows": 5078,
+        "excluded_history_warmup": 16,
+        "excluded_missing_matched_donor": 2,
+        "unique_target_images": 1280,
+        "participant_records": 4,
+        "last_history_trial_gap_min": 1,
+        "last_history_trial_gap_max": 3,
+        "all_arms_share_exact_target_rows": true,
+        "all_input_image_sources_in_this_split": true
+      }
+    },
+    "uniform-noise": {
+      "train": {
+        "valid_trials_before_history": 69947,
+        "target_rows": 69601,
+        "excluded_history_warmup": 344,
+        "excluded_missing_matched_donor": 2,
+        "unique_target_images": 14709,
+        "participant_records": 86,
+        "last_history_trial_gap_min": 1,
+        "last_history_trial_gap_max": 7,
+        "all_arms_share_exact_target_rows": true,
+        "all_input_image_sources_in_this_split": true
+      },
+      "val": {
+        "valid_trials_before_history": 7768,
+        "target_rows": 7424,
+        "excluded_history_warmup": 344,
+        "excluded_missing_matched_donor": 0,
+        "unique_target_images": 1656,
+        "participant_records": 86,
+        "last_history_trial_gap_min": 1,
+        "last_history_trial_gap_max": 82,
+        "all_arms_share_exact_target_rows": true,
+        "all_input_image_sources_in_this_split": true
+      },
+      "test": {
+        "valid_trials_before_history": 5082,
+        "target_rows": 5066,
+        "excluded_history_warmup": 16,
+        "excluded_missing_matched_donor": 0,
+        "unique_target_images": 1280,
+        "participant_records": 4,
+        "last_history_trial_gap_min": 1,
+        "last_history_trial_gap_max": 2,
+        "all_arms_share_exact_target_rows": true,
+        "all_input_image_sources_in_this_split": true
+      }
+    },
+    "sketch": {
+      "train": {
+        "valid_trials_before_history": 71141,
+        "target_rows": 70808,
+        "excluded_history_warmup": 332,
+        "excluded_missing_matched_donor": 1,
+        "unique_target_images": 15551,
+        "participant_records": 83,
+        "last_history_trial_gap_min": 1,
+        "last_history_trial_gap_max": 5,
+        "all_arms_share_exact_target_rows": true,
+        "all_input_image_sources_in_this_split": true
+      },
+      "val": {
+        "valid_trials_before_history": 7822,
+        "target_rows": 7490,
+        "excluded_history_warmup": 332,
+        "excluded_missing_matched_donor": 0,
+        "unique_target_images": 1729,
+        "participant_records": 83,
+        "last_history_trial_gap_min": 1,
+        "last_history_trial_gap_max": 79,
+        "all_arms_share_exact_target_rows": true,
+        "all_input_image_sources_in_this_split": true
+      },
+      "test": {
+        "valid_trials_before_history": 5560,
+        "target_rows": 5532,
+        "excluded_history_warmup": 28,
+        "excluded_missing_matched_donor": 0,
+        "unique_target_images": 800,
+        "participant_records": 7,
+        "last_history_trial_gap_min": 1,
+        "last_history_trial_gap_max": 3,
+        "all_arms_share_exact_target_rows": true,
+        "all_input_image_sources_in_this_split": true
+      }
+    }
+  },
+  "elapsed_seconds": 20.82401706906967,
+  "maxrss_kib": 361828
+}

@@ -1,0 +1,152 @@
+{
+  "completed_jst": "2026-11-07T17:39:18.074814",
+  "counts": {
+    "training_fits": 126,
+    "external_weight_configurations": 132,
+    "official_model_dataset_cells": 102,
+    "frozen_prompt_cells": 24,
+    "accepted_reports": 37,
+    "claims_or_submission_auto_decided": false,
+    "native_accounting_scope": "this lab batch only; reused42 MDX fits separately counted; step RSS retained"
+  },
+  "metric": "nll",
+  "comparison": "human minus correct; lower is better",
+  "internal": {
+    "qwen": {
+      "cells": 9,
+      "point_lower": 9,
+      "ci_lower": 9,
+      "ci_higher": 0,
+      "ci_includes_zero": 0
+    },
+    "intern": {
+      "cells": 9,
+      "point_lower": 9,
+      "ci_lower": 9,
+      "ci_higher": 0,
+      "ci_includes_zero": 0
+    },
+    "lfm": {
+      "cells": 9,
+      "point_lower": 9,
+      "ci_lower": 6,
+      "ci_higher": 0,
+      "ci_includes_zero": 3
+    },
+    "d1": {
+      "cells": 9,
+      "point_lower": 9,
+      "ci_lower": 8,
+      "ci_higher": 0,
+      "ci_includes_zero": 1
+    }
+  },
+  "controls_Qwen_Intern": {
+    "class_average": {
+      "cells": 18,
+      "point_lower": 18,
+      "ci_lower": 17,
+      "ci_higher": 0,
+      "ci_includes_zero": 1
+    },
+    "distillation": {
+      "cells": 18,
+      "point_lower": 18,
+      "ci_lower": 18,
+      "ci_higher": 0,
+      "ci_includes_zero": 0
+    },
+    "conditional_shuffle": {
+      "cells": 18,
+      "point_lower": 18,
+      "ci_lower": 18,
+      "ci_higher": 0,
+      "ci_includes_zero": 0
+    }
+  },
+  "external": {
+    "full": {
+      "qwen": {
+        "cells": 9,
+        "point_lower": 2,
+        "ci_lower": 0,
+        "ci_higher": 6,
+        "ci_includes_zero": 3
+      },
+      "intern": {
+        "cells": 9,
+        "point_lower": 3,
+        "ci_lower": 0,
+        "ci_higher": 4,
+        "ci_includes_zero": 5
+      },
+      "lfm": {
+        "cells": 9,
+        "point_lower": 0,
+        "ci_lower": 0,
+        "ci_higher": 9,
+        "ci_includes_zero": 0
+      },
+      "d1": {
+        "cells": 9,
+        "point_lower": 0,
+        "ci_lower": 0,
+        "ci_higher": 9,
+        "ci_includes_zero": 0
+      }
+    },
+    "source_nonoverlap": {
+      "qwen": {
+        "cells": 9,
+        "point_lower": 1,
+        "ci_lower": 0,
+        "ci_higher": 6,
+        "ci_includes_zero": 3
+      },
+      "intern": {
+        "cells": 9,
+        "point_lower": 2,
+        "ci_lower": 0,
+        "ci_higher": 3,
+        "ci_includes_zero": 6
+      },
+      "lfm": {
+        "cells": 9,
+        "point_lower": 0,
+        "ci_lower": 0,
+        "ci_higher": 9,
+        "ci_includes_zero": 0
+      },
+      "d1": {
+        "cells": 9,
+        "point_lower": 0,
+        "ci_lower": 0,
+        "ci_higher": 9,
+        "ci_includes_zero": 0
+      }
+    }
+  },
+  "sources": [
+    "FULL_RESULTS.json",
+    "external_lfm_low-pass_seed0.json",
+    "external_lfm_low-pass_seed1.json",
+    "external_lfm_low-pass_seed2.json",
+    "external_lfm_sketch_seed0.json",
+    "external_lfm_sketch_seed1.json",
+    "external_lfm_sketch_seed2.json",
+    "external_lfm_uniform-noise_seed0.json",
+    "external_lfm_uniform-noise_seed1.json",
+    "external_lfm_uniform-noise_seed2.json",
+    "external_qwen_low-pass_seed0.json",
+    "external_qwen_low-pass_seed1.json",
+    "external_qwen_low-pass_seed2.json",
+    "external_qwen_sketch_seed0.json",
+    "external_qwen_sketch_seed1.json",
+    "external_qwen_sketch_seed2.json",
+    "external_qwen_uniform-noise_seed0.json",
+    "external_qwen_uniform-noise_seed1.json",
+    "external_qwen_uniform-noise_seed2.json"
+  ],
+  "training_seeds_reported_separately": true,
+  "scientific_scope_or_claim_changed": false
+}

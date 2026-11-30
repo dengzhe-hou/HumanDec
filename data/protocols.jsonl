@@ -1,0 +1,12 @@
+{"protocol": "internal/low-pass", "dataset": "model-vs-human", "prediction_unit": "stimulus", "test_ids_count": 1280}
+{"protocol": "history/low-pass", "dataset": "model-vs-human", "prediction_unit": "trial", "test_ids_count": null}
+{"protocol": "external/low-pass/full", "dataset": "imagenet16h", "prediction_unit": "stimulus", "test_ids_count": 4800}
+{"protocol": "external/low-pass/source_nonoverlap", "dataset": "imagenet16h", "prediction_unit": "stimulus", "test_ids_count": 3124}
+{"protocol": "internal/uniform-noise", "dataset": "model-vs-human", "prediction_unit": "stimulus", "test_ids_count": 1280}
+{"protocol": "history/uniform-noise", "dataset": "model-vs-human", "prediction_unit": "trial", "test_ids_count": null}
+{"protocol": "external/uniform-noise/full", "dataset": "imagenet16h", "prediction_unit": "stimulus", "test_ids_count": 4800}
+{"protocol": "external/uniform-noise/source_nonoverlap", "dataset": "imagenet16h", "prediction_unit": "stimulus", "test_ids_count": 3160}
+{"protocol": "internal/sketch", "dataset": "model-vs-human", "prediction_unit": "stimulus", "test_ids_count": 800}
+{"protocol": "history/sketch", "dataset": "model-vs-human", "prediction_unit": "trial", "test_ids_count": null}
+{"protocol": "external/sketch/full", "dataset": "imagenet16h", "prediction_unit": "stimulus", "test_ids_count": 4800}
+{"protocol": "external/sketch/source_nonoverlap", "dataset": "imagenet16h", "prediction_unit": "stimulus", "test_ids_count": 2940}

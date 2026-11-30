@@ -1,0 +1,34 @@
+{
+  "protocol": "external/sketch/full",
+  "pair": "qwen/intern",
+  "seed": 0,
+  "source_fold": "sketch",
+  "prediction_views": {
+    "original": {
+      "before_base": "predictions/external/sketch/qwen-untrained.npz",
+      "before_decision": "predictions/external/sketch/intern-untrained.npz",
+      "after_base": "predictions/external/sketch/qwen-human-sketch-s0.npz",
+      "after_decision": "predictions/external/sketch/intern-human-sketch-s0.npz",
+      "correct_base": "predictions/common-selection/sketch/qwen_correct-seed0-external.npz",
+      "correct_decision": "predictions/common-selection/sketch/intern_correct-seed0-external.npz"
+    },
+    "same_class_swap": {
+      "before_base": "predictions/visual_inputs/same_class_swap/external/sketch/full/qwen-untrained-sketch-fixed.npz",
+      "before_decision": "predictions/visual_inputs/same_class_swap/external/sketch/full/intern-untrained-sketch-fixed.npz",
+      "after_base": "predictions/visual_inputs/same_class_swap/external/sketch/full/qwen-human-sketch-s0.npz",
+      "after_decision": "predictions/visual_inputs/same_class_swap/external/sketch/full/intern-human-sketch-s0.npz",
+      "correct_base": "predictions/visual_inputs/same_class_swap/external/sketch/full/qwen-correct-sketch-s0.npz",
+      "correct_decision": "predictions/visual_inputs/same_class_swap/external/sketch/full/intern-correct-sketch-s0.npz"
+    },
+    "no_visual": {
+      "before_base": "predictions/visual_inputs/no_visual/external/sketch/full/qwen-untrained-sketch-fixed.npz",
+      "before_decision": "predictions/visual_inputs/no_visual/external/sketch/full/intern-untrained-sketch-fixed.npz",
+      "after_base": "predictions/visual_inputs/no_visual/external/sketch/full/qwen-human-sketch-s0.npz",
+      "after_decision": "predictions/visual_inputs/no_visual/external/sketch/full/intern-human-sketch-s0.npz",
+      "correct_base": "predictions/visual_inputs/no_visual/external/sketch/full/qwen-correct-sketch-s0.npz",
+      "correct_decision": "predictions/visual_inputs/no_visual/external/sketch/full/intern-correct-sketch-s0.npz"
+    }
+  },
+  "selection": "common source human-validation NLL",
+  "source_temperature_fixed": true
+}

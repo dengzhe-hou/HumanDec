@@ -1,0 +1,34 @@
+{
+  "protocol": "external/sketch/source_nonoverlap",
+  "pair": "qwen/intern",
+  "seed": 1,
+  "source_fold": "sketch",
+  "prediction_views": {
+    "original": {
+      "before_base": "predictions/external/sketch/qwen-untrained.npz",
+      "before_decision": "predictions/external/sketch/intern-untrained.npz",
+      "after_base": "predictions/external/sketch/qwen-human-sketch-s1.npz",
+      "after_decision": "predictions/external/sketch/intern-human-sketch-s1.npz",
+      "correct_base": "predictions/common-selection/sketch/qwen_correct-seed1-external.npz",
+      "correct_decision": "predictions/common-selection/sketch/intern_correct-seed1-external.npz"
+    },
+    "same_class_swap": {
+      "before_base": "predictions/visual_inputs/same_class_swap/external/sketch/source_nonoverlap/qwen-untrained-sketch-fixed.npz",
+      "before_decision": "predictions/visual_inputs/same_class_swap/external/sketch/source_nonoverlap/intern-untrained-sketch-fixed.npz",
+      "after_base": "predictions/visual_inputs/same_class_swap/external/sketch/source_nonoverlap/qwen-human-sketch-s1.npz",
+      "after_decision": "predictions/visual_inputs/same_class_swap/external/sketch/source_nonoverlap/intern-human-sketch-s1.npz",
+      "correct_base": "predictions/visual_inputs/same_class_swap/external/sketch/source_nonoverlap/qwen-correct-sketch-s1.npz",
+      "correct_decision": "predictions/visual_inputs/same_class_swap/external/sketch/source_nonoverlap/intern-correct-sketch-s1.npz"
+    },
+    "no_visual": {
+      "before_base": "predictions/visual_inputs/no_visual/external/sketch/source_nonoverlap/qwen-untrained-sketch-fixed.npz",
+      "before_decision": "predictions/visual_inputs/no_visual/external/sketch/source_nonoverlap/intern-untrained-sketch-fixed.npz",
+      "after_base": "predictions/visual_inputs/no_visual/external/sketch/source_nonoverlap/qwen-human-sketch-s1.npz",
+      "after_decision": "predictions/visual_inputs/no_visual/external/sketch/source_nonoverlap/intern-human-sketch-s1.npz",
+      "correct_base": "predictions/visual_inputs/no_visual/external/sketch/source_nonoverlap/qwen-correct-sketch-s1.npz",
+      "correct_decision": "predictions/visual_inputs/no_visual/external/sketch/source_nonoverlap/intern-correct-sketch-s1.npz"
+    }
+  },
+  "selection": "common source human-validation NLL",
+  "source_temperature_fixed": true
+}

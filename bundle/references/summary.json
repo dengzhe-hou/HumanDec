@@ -1,0 +1,28 @@
+{
+ "images": 18080,
+ "trials_with_valid_response": 84523,
+ "missing_stimulus_files": {},
+ "folds": {
+  "low-pass": {
+   "train": 14849,
+   "val": 1662,
+   "test": 1280,
+   "train_trials": 70475,
+   "dropped_shared_source": 289
+  },
+  "uniform-noise": {
+   "train": 14709,
+   "val": 1656,
+   "test": 1280,
+   "train_trials": 69947,
+   "dropped_shared_source": 435
+  },
+  "sketch": {
+   "train": 15551,
+   "val": 1729,
+   "test": 800,
+   "train_trials": 71141,
+   "dropped_shared_source": 0
+  }
+ }
+}

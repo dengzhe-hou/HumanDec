@@ -1,0 +1,3269 @@
+{
+  "protocol": "test",
+  "prediction_unit": "stimulus",
+  "trials": 2904,
+  "stimuli": 480,
+  "observers": 145,
+  "bootstrap": {
+    "draws": 2000,
+    "stimulus_unit": "original source, all phase variants together",
+    "observer_unit": "observer",
+    "seed": 20261117
+  },
+  "accuracy_aggregation": "Equal weight per image",
+  "coverage": {
+    "within16h-qwen-human-s0": {
+      "metadata": {
+        "selected_epoch": 3,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-qwen-human-s1": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-qwen-human-s2": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 0.9438742995262146,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-qwen-correct-s0": {
+      "metadata": {
+        "selected_epoch": 1,
+        "validation_temperature": 1.7817974090576172,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-qwen-correct-s1": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 2.0,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-qwen-correct-s2": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.6817928552627563,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-intern-human-s0": {
+      "metadata": {
+        "selected_epoch": 3,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-intern-human-s1": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-intern-human-s2": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 0.9438742995262146,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-intern-correct-s0": {
+      "metadata": {
+        "selected_epoch": 1,
+        "validation_temperature": 1.7817974090576172,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-intern-correct-s1": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 2.0,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-intern-correct-s2": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.7817974090576172,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-lfm-human-s0": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-lfm-human-s1": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-lfm-human-s2": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-lfm-correct-s0": {
+      "metadata": {
+        "selected_epoch": 1,
+        "validation_temperature": 1.4142135381698608,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-lfm-correct-s1": {
+      "metadata": {
+        "selected_epoch": 1,
+        "validation_temperature": 1.4142135381698608,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-lfm-correct-s2": {
+      "metadata": {
+        "selected_epoch": 1,
+        "validation_temperature": 1.4983071088790894,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-d1-human-s0": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-d1-human-s1": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0594631433486938,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-d1-human-s2": {
+      "metadata": {
+        "selected_epoch": 2,
+        "validation_temperature": 1.0,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-d1-correct-s0": {
+      "metadata": {
+        "selected_epoch": 1,
+        "validation_temperature": 1.4142135381698608,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-d1-correct-s1": {
+      "metadata": {
+        "selected_epoch": 1,
+        "validation_temperature": 1.4983071088790894,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "within16h-d1-correct-s2": {
+      "metadata": {
+        "selected_epoch": 1,
+        "validation_temperature": 1.4142135381698608,
+        "within_dataset": true
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "qwen-unadapted": {
+      "metadata": {
+        "unadapted_weights": true,
+        "calibration": "candidate within-dataset validation only",
+        "temperature": 1.4142135381698608,
+        "new_model_inference": false
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "intern-unadapted": {
+      "metadata": {
+        "unadapted_weights": true,
+        "calibration": "candidate within-dataset validation only",
+        "temperature": 1.7817974090576172,
+        "new_model_inference": false
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "lfm-unadapted": {
+      "metadata": {
+        "unadapted_weights": true,
+        "calibration": "candidate within-dataset validation only",
+        "temperature": 2.5198421478271484,
+        "new_model_inference": false
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    },
+    "d1-unadapted": {
+      "metadata": {
+        "unadapted_weights": true,
+        "calibration": "candidate within-dataset validation only",
+        "temperature": 1.1224620342254639,
+        "new_model_inference": false
+      },
+      "supplied_rows": 480,
+      "scored_rows": 480,
+      "unused_rows": 0
+    }
+  },
+  "arms": {
+    "within16h-qwen-human-s0": {
+      "nll": {
+        "point": 0.9037841104340455,
+        "ci95": [
+          0.7545437418631045,
+          1.0556833506470604
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5208324385671034,
+        "ci95": [
+          0.538646830443241,
+          0.6667786305530875
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.21172638436482086,
+        "ci95": [
+          0.1360504971219257,
+          0.30374050080976694
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8125,
+        "ci95": [
+          0.7625,
+          0.8604166666666667
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-human-s1": {
+      "nll": {
+        "point": 0.9066258538360438,
+        "ci95": [
+          0.7592273474190482,
+          1.0628398988283616
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5296673246941977,
+        "ci95": [
+          0.546522418797307,
+          0.6700768436321172
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.22653721682847897,
+        "ci95": [
+          0.13071845759580428,
+          0.33808906743882755
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8125,
+        "ci95": [
+          0.7645833333333333,
+          0.8604166666666667
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-human-s2": {
+      "nll": {
+        "point": 0.9102684400318903,
+        "ci95": [
+          0.7608019499887514,
+          1.0643695219022904
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5255356590692747,
+        "ci95": [
+          0.5471593455197036,
+          0.6724289032573183
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.1892744479495268,
+        "ci95": [
+          0.11210480602200347,
+          0.2750048449612403
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8104166666666667,
+        "ci95": [
+          0.7604166666666666,
+          0.8625
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-correct-s0": {
+      "nll": {
+        "point": 0.9878039328950988,
+        "ci95": [
+          0.8283855242139408,
+          1.139659033499287
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.4575956207473671,
+        "ci95": [
+          0.48728915948755386,
+          0.620415430108634
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.20437956204379562,
+        "ci95": [
+          0.12193641960691451,
+          0.2984578842881451
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8104166666666667,
+        "ci95": [
+          0.7604166666666666,
+          0.8583333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-correct-s1": {
+      "nll": {
+        "point": 0.9787846134344408,
+        "ci95": [
+          0.8283922641829372,
+          1.1375974035211462
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.47978729041168044,
+        "ci95": [
+          0.5049705291204701,
+          0.6400346222768343
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.25732899022801303,
+        "ci95": [
+          0.1433325978228891,
+          0.39370705560503866
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.7979166666666667,
+        "ci95": [
+          0.7479166666666667,
+          0.8479166666666667
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-correct-s2": {
+      "nll": {
+        "point": 0.9721846073434866,
+        "ci95": [
+          0.8227458741907743,
+          1.1243695028787999
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.46433680925962456,
+        "ci95": [
+          0.4886393905666715,
+          0.6256393243982188
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.1853146853146853,
+        "ci95": [
+          0.10507211131788191,
+          0.2908626040344195
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8020833333333334,
+        "ci95": [
+          0.7541666666666667,
+          0.85
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s0": {
+      "nll": {
+        "point": 0.9047252426011175,
+        "ci95": [
+          0.7520492793614758,
+          1.0606568528367895
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5347488588753875,
+        "ci95": [
+          0.5491734967849634,
+          0.6760440292668517
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.2435064935064935,
+        "ci95": [
+          0.1547466120835686,
+          0.3406053689863935
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8145833333333333,
+        "ci95": [
+          0.7625,
+          0.8645833333333334
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s1": {
+      "nll": {
+        "point": 0.9091961728024088,
+        "ci95": [
+          0.7617654514974269,
+          1.0644081809595582
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.511068070662515,
+        "ci95": [
+          0.5330506882840105,
+          0.6589326327982665
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.22333333333333333,
+        "ci95": [
+          0.14192483262325015,
+          0.3161627831819797
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8104166666666667,
+        "ci95": [
+          0.7625,
+          0.85625
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s2": {
+      "nll": {
+        "point": 0.9107804690223423,
+        "ci95": [
+          0.7621046748552628,
+          1.067222223231571
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5228598323427435,
+        "ci95": [
+          0.5450182350235462,
+          0.6707700094052818
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.19936708860759494,
+        "ci95": [
+          0.12099512906916932,
+          0.2852678571428571
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8104166666666667,
+        "ci95": [
+          0.7604166666666666,
+          0.8604166666666667
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-correct-s0": {
+      "nll": {
+        "point": 0.9949963949210223,
+        "ci95": [
+          0.8315658111163913,
+          1.1538375254079545
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.4534841488375581,
+        "ci95": [
+          0.4850154243106137,
+          0.616225091468448
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.16556291390728478,
+        "ci95": [
+          0.09028837622005323,
+          0.2482020766365631
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.7895833333333333,
+        "ci95": [
+          0.7395833333333334,
+          0.8354687499999998
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-correct-s1": {
+      "nll": {
+        "point": 0.984229480719435,
+        "ci95": [
+          0.8313280601629661,
+          1.1453212687740915
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.45071158819848495,
+        "ci95": [
+          0.47943628914228265,
+          0.6181705054826521
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.18518518518518517,
+        "ci95": [
+          0.09881024123079105,
+          0.2857142857142857
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8125,
+        "ci95": [
+          0.7625,
+          0.8604166666666667
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-correct-s2": {
+      "nll": {
+        "point": 0.9710584848647111,
+        "ci95": [
+          0.8209033527260816,
+          1.122990488827245
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.46216123154565963,
+        "ci95": [
+          0.488794493512718,
+          0.6248754075093609
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.1863799283154122,
+        "ci95": [
+          0.10256410256410256,
+          0.29452360567514674
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8083333333333333,
+        "ci95": [
+          0.7625,
+          0.8542187499999997
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-human-s0": {
+      "nll": {
+        "point": 0.8876413650625994,
+        "ci95": [
+          0.7358576564579872,
+          1.0434344381358422
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5862346707228847,
+        "ci95": [
+          0.5983948566722304,
+          0.7078853756252864
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.2302839116719243,
+        "ci95": [
+          0.13418988075121904,
+          0.3324825479930191
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.825,
+        "ci95": [
+          0.775,
+          0.8708333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-human-s1": {
+      "nll": {
+        "point": 0.8887734187679678,
+        "ci95": [
+          0.7363208675667182,
+          1.040759669707911
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5502038242846083,
+        "ci95": [
+          0.5644900113536561,
+          0.6852982063856078
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.22535211267605634,
+        "ci95": [
+          0.13839901713121194,
+          0.32195715027059085
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8375,
+        "ci95": [
+          0.7895833333333333,
+          0.88125
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-human-s2": {
+      "nll": {
+        "point": 0.8925714798210082,
+        "ci95": [
+          0.7374121066867299,
+          1.0460902313533318
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5611015003860153,
+        "ci95": [
+          0.5758336473801585,
+          0.6950879652644043
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.2226027397260274,
+        "ci95": [
+          0.12981815002622835,
+          0.3314333455747337
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8354166666666667,
+        "ci95": [
+          0.7875,
+          0.88125
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-correct-s0": {
+      "nll": {
+        "point": 0.9227922410901749,
+        "ci95": [
+          0.7692757352795255,
+          1.0749916294472277
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5462209982880669,
+        "ci95": [
+          0.5629386891617543,
+          0.6792861790424305
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.21835443037974683,
+        "ci95": [
+          0.12024683544303798,
+          0.32964360587002084
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8104166666666667,
+        "ci95": [
+          0.7625,
+          0.8583333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-correct-s1": {
+      "nll": {
+        "point": 0.9147688117155359,
+        "ci95": [
+          0.7671615548257713,
+          1.0636480840241491
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5360581767960647,
+        "ci95": [
+          0.5545539921959539,
+          0.6736951655493567
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.19,
+        "ci95": [
+          0.11788020086083215,
+          0.26997763363900684
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8208333333333333,
+        "ci95": [
+          0.7729166666666667,
+          0.8666666666666667
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-correct-s2": {
+      "nll": {
+        "point": 0.9167637111254796,
+        "ci95": [
+          0.7647560780506109,
+          1.0694579629536125
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5274500628293267,
+        "ci95": [
+          0.5474210083365371,
+          0.6687271308689937
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.2,
+        "ci95": [
+          0.12442217234545498,
+          0.2889858915349209
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8333333333333334,
+        "ci95": [
+          0.7875,
+          0.8770833333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s0": {
+      "nll": {
+        "point": 0.8913894602028299,
+        "ci95": [
+          0.7376857470162683,
+          1.0491879792881187
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5482569730336266,
+        "ci95": [
+          0.5676693135017713,
+          0.6887167141598093
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.24213836477987422,
+        "ci95": [
+          0.1365976238370631,
+          0.3601022434521253
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8145833333333333,
+        "ci95": [
+          0.7604166666666666,
+          0.8645833333333334
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s1": {
+      "nll": {
+        "point": 0.8888793977967799,
+        "ci95": [
+          0.7394347700345261,
+          1.041015081678675
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5544482479585341,
+        "ci95": [
+          0.5696942558554505,
+          0.6904127606200041
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.25573770491803277,
+        "ci95": [
+          0.14964971063052088,
+          0.386381964809384
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8229166666666666,
+        "ci95": [
+          0.7749479166666667,
+          0.86875
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s2": {
+      "nll": {
+        "point": 0.8989172405345217,
+        "ci95": [
+          0.7429609430304025,
+          1.0564287865589719
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5458869466806339,
+        "ci95": [
+          0.5614651269857924,
+          0.6826297977236693
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.23934426229508196,
+        "ci95": [
+          0.1297687924852058,
+          0.3616419586702605
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8208333333333333,
+        "ci95": [
+          0.7708333333333334,
+          0.8708333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-correct-s0": {
+      "nll": {
+        "point": 0.9429081578536302,
+        "ci95": [
+          0.7858390170542857,
+          1.0988934988749863
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5235680581198081,
+        "ci95": [
+          0.5499580197949203,
+          0.6642949233997983
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.2159468438538206,
+        "ci95": [
+          0.10631016270551155,
+          0.3472641941391939
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8145833333333333,
+        "ci95": [
+          0.7645833333333333,
+          0.8625
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-correct-s1": {
+      "nll": {
+        "point": 0.9292665369623949,
+        "ci95": [
+          0.7773043318289495,
+          1.0821695693559086
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5145432659472797,
+        "ci95": [
+          0.5374578879368664,
+          0.6561962337713615
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.24398625429553264,
+        "ci95": [
+          0.1351304591789021,
+          0.37847368421052624
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8145833333333333,
+        "ci95": [
+          0.76875,
+          0.8625
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-correct-s2": {
+      "nll": {
+        "point": 0.9273297024824074,
+        "ci95": [
+          0.7736326921884531,
+          1.0821143325825686
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5288012090559437,
+        "ci95": [
+          0.5508523160084963,
+          0.6684425037189955
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.23722627737226276,
+        "ci95": [
+          0.1229749465196643,
+          0.3741441745932111
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.8333333333333334,
+        "ci95": [
+          0.7854166666666667,
+          0.8771354166666664
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "qwen-unadapted": {
+      "nll": {
+        "point": 1.168193654241887,
+        "ci95": [
+          0.9985678344016308,
+          1.3453203278041448
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.47021593240211484,
+        "ci95": [
+          0.49273687714579195,
+          0.6215720560923312
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.16584158415841585,
+        "ci95": [
+          0.1052525466893039,
+          0.23837254301965585
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.7125,
+        "ci95": [
+          0.6583333333333333,
+          0.76875
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "intern-unadapted": {
+      "nll": {
+        "point": 1.1318471651452469,
+        "ci95": [
+          0.9637306015393993,
+          1.306696016372067
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.48668111727630364,
+        "ci95": [
+          0.5064421121406675,
+          0.6325611222427333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.15632754342431762,
+        "ci95": [
+          0.08925945378151261,
+          0.24038765822784808
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.7229166666666667,
+        "ci95": [
+          0.66875,
+          0.7791666666666667
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "lfm-unadapted": {
+      "nll": {
+        "point": 1.0731820765338818,
+        "ci95": [
+          0.8991649054614066,
+          1.2484405927485869
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.5392538558267126,
+        "ci95": [
+          0.5535916649317302,
+          0.6791205181247582
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.17297297297297298,
+        "ci95": [
+          0.10810575383746115,
+          0.2364594251126716
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.7708333333333334,
+        "ci95": [
+          0.7145833333333333,
+          0.825
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "d1-unadapted": {
+      "nll": {
+        "point": 1.024689389521015,
+        "ci95": [
+          0.8553573246954133,
+          1.1955345103332766
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.520700403039257,
+        "ci95": [
+          0.5319632045282546,
+          0.6606430970194249
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.19437340153452684,
+        "ci95": [
+          0.11814909752768088,
+          0.2838217245808821
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.7458333333333333,
+        "ci95": [
+          0.6875,
+          0.8
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    }
+  },
+  "contrasts": {
+    "within16h-qwen-human-s0__minus__within16h-qwen-correct-s0": {
+      "nll": {
+        "point": -0.08401982246105333,
+        "ci95": [
+          -0.1224233063295039,
+          -0.04517500197579337
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.06323681781973628,
+        "ci95": [
+          0.01103193777203596,
+          0.09351363975250111
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.007346822321025237,
+        "ci95": [
+          -0.09496292775665398,
+          0.11672794893835199
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.002083333333333326,
+        "ci95": [
+          -0.029166666666666567,
+          0.03125
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-human-s0__minus__qwen-unadapted": {
+      "nll": {
+        "point": -0.26440954380784143,
+        "ci95": [
+          -0.34645340250571083,
+          -0.19151281563752834
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.05061650616498853,
+        "ci95": [
+          -0.00868272073985993,
+          0.10742154379505746
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.04588480020640501,
+        "ci95": [
+          -0.04002224409800146,
+          0.134055592486228
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.09999999999999998,
+        "ci95": [
+          0.060416666666666674,
+          0.13958333333333328
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-correct-s0__minus__qwen-unadapted": {
+      "nll": {
+        "point": -0.1803897213467881,
+        "ci95": [
+          -0.2566072695055218,
+          -0.10991125255323726
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.012620311654747751,
+        "ci95": [
+          -0.05955500029940962,
+          0.0507023248202926
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.03853797788537977,
+        "ci95": [
+          -0.07382559010838184,
+          0.15464980641194276
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.09791666666666665,
+        "ci95": [
+          0.05625000000000002,
+          0.1395833333333334
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-human-s1__minus__within16h-qwen-correct-s1": {
+      "nll": {
+        "point": -0.07215875959839702,
+        "ci95": [
+          -0.10766669701940838,
+          -0.037418590307992966
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.049880034282517305,
+        "ci95": [
+          -0.0048379275561995,
+          0.08227993717800945
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": -0.030791773399534067,
+        "ci95": [
+          -0.11473261777646958,
+          0.04186771424547846
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.014583333333333282,
+        "ci95": [
+          -0.014583333333333393,
+          0.04583333333333328
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-human-s1__minus__qwen-unadapted": {
+      "nll": {
+        "point": -0.26156780040584315,
+        "ci95": [
+          -0.3461161222458738,
+          -0.18447002835971088
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.059451392292082905,
+        "ci95": [
+          -0.0023231959222370533,
+          0.10887273803434622
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.060695632670063115,
+        "ci95": [
+          -0.03720965914370459,
+          0.16520322967693787
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.09999999999999998,
+        "ci95": [
+          0.060416666666666674,
+          0.13963541666666643
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-correct-s1__minus__qwen-unadapted": {
+      "nll": {
+        "point": -0.18940904080744614,
+        "ci95": [
+          -0.2694410281002134,
+          -0.11484045481913445
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.0095713580095656,
+        "ci95": [
+          -0.043607567303893896,
+          0.07241207101850262
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.09148740606959718,
+        "ci95": [
+          -0.016156434766281355,
+          0.22051050172022343
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.0854166666666667,
+        "ci95": [
+          0.039583333333333415,
+          0.12708333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-human-s2__minus__within16h-qwen-correct-s2": {
+      "nll": {
+        "point": -0.061916167311596215,
+        "ci95": [
+          -0.09744714675287615,
+          -0.027583007308151056
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.061198849809650124,
+        "ci95": [
+          0.013673205780107334,
+          0.0967004809315265
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.0039597626348414905,
+        "ci95": [
+          -0.09596046857032249,
+          0.08767589147600802
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.008333333333333304,
+        "ci95": [
+          -0.02083333333333337,
+          0.039583333333333304
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-human-s2__minus__qwen-unadapted": {
+      "nll": {
+        "point": -0.2579252142099966,
+        "ci95": [
+          -0.33622688410163387,
+          -0.1846075002098118
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.05531972666715984,
+        "ci95": [
+          0.0010117188569101349,
+          0.10826973387888439
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.023432863791110953,
+        "ci95": [
+          -0.05692987186507622,
+          0.10624959053230432
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.09791666666666665,
+        "ci95": [
+          0.060416666666666674,
+          0.13749999999999996
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-qwen-correct-s2__minus__qwen-unadapted": {
+      "nll": {
+        "point": -0.19600904689840037,
+        "ci95": [
+          -0.27851378444777836,
+          -0.11801581124947831
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.0058791231424902834,
+        "ci95": [
+          -0.0526694299666942,
+          0.05788546266561323
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.019473101156269462,
+        "ci95": [
+          -0.0782054197592048,
+          0.12931053515849933
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.08958333333333335,
+        "ci95": [
+          0.04791666666666661,
+          0.1333333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s0__minus__within16h-intern-correct-s0": {
+      "nll": {
+        "point": -0.09027115231990479,
+        "ci95": [
+          -0.1332534649719682,
+          -0.04812165137892628
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.08126471003782937,
+        "ci95": [
+          0.020489822242170552,
+          0.1105545950867206
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.07794357959920872,
+        "ci95": [
+          -0.005609448273968257,
+          0.1645334751099956
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.025000000000000022,
+        "ci95": [
+          -0.008333333333333304,
+          0.06041666666666656
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s0__minus__intern-unadapted": {
+      "nll": {
+        "point": -0.22712192254412933,
+        "ci95": [
+          -0.3036324312221802,
+          -0.1564882874975681
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.048067741599083835,
+        "ci95": [
+          -0.008033804329463184,
+          0.0958833865996325
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.08717895008217588,
+        "ci95": [
+          0.002001883097478364,
+          0.17549803647340878
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.09166666666666667,
+        "ci95": [
+          0.05625000000000002,
+          0.12708333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-correct-s0__minus__intern-unadapted": {
+      "nll": {
+        "point": -0.13685077022422454,
+        "ci95": [
+          -0.21028285783192702,
+          -0.06488024603034577
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.03319696843874553,
+        "ci95": [
+          -0.07389437324736046,
+          0.03519183458028711
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.009235370482967159,
+        "ci95": [
+          -0.06820238584944467,
+          0.09138823552874778
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.06666666666666665,
+        "ci95": [
+          0.03125,
+          0.10416666666666663
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s1__minus__within16h-intern-correct-s1": {
+      "nll": {
+        "point": -0.07503330791702612,
+        "ci95": [
+          -0.11161996089188715,
+          -0.0376727703442987
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.06035648246403008,
+        "ci95": [
+          0.009190179653792955,
+          0.08330987998293234
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.03814814814814815,
+        "ci95": [
+          -0.03649046011972205,
+          0.11622550117098994
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.002083333333333326,
+        "ci95": [
+          -0.029166666666666674,
+          0.025000000000000022
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s1__minus__intern-unadapted": {
+      "nll": {
+        "point": -0.22265099234283803,
+        "ci95": [
+          -0.3028952006356979,
+          -0.1483399459662952
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.024386953386211385,
+        "ci95": [
+          -0.0275253216067632,
+          0.0781948405339729
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.0670057899090157,
+        "ci95": [
+          -0.013956403492543828,
+          0.1567244075477691
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.08750000000000002,
+        "ci95": [
+          0.054166666666666696,
+          0.12291666666666667
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-correct-s1__minus__intern-unadapted": {
+      "nll": {
+        "point": -0.1476176844258119,
+        "ci95": [
+          -0.22020936936464922,
+          -0.08014210831505682
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.035969529077818696,
+        "ci95": [
+          -0.07369339186083554,
+          0.0352096984050296
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.028857641760867553,
+        "ci95": [
+          -0.046443980256011444,
+          0.11831673869910554
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.08958333333333335,
+        "ci95": [
+          0.05208333333333337,
+          0.12708333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s2__minus__within16h-intern-correct-s2": {
+      "nll": {
+        "point": -0.060278015842368804,
+        "ci95": [
+          -0.09571285666755094,
+          -0.02398283013522408
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.060698600797083835,
+        "ci95": [
+          0.0050242803475089555,
+          0.09664856765332086
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.012987160292182748,
+        "ci95": [
+          -0.09021111965913124,
+          0.10191285827429084
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.002083333333333326,
+        "ci95": [
+          -0.03125,
+          0.033333333333333326
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s2__minus__intern-unadapted": {
+      "nll": {
+        "point": -0.22106669612290453,
+        "ci95": [
+          -0.29628710850051343,
+          -0.1542015820038952
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.036178715066439826,
+        "ci95": [
+          -0.014781450606841662,
+          0.09389097627049517
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.04303954518327732,
+        "ci95": [
+          -0.03894848209300068,
+          0.13106287333359734
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.08750000000000002,
+        "ci95": [
+          0.05208333333333326,
+          0.125
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-correct-s2__minus__intern-unadapted": {
+      "nll": {
+        "point": -0.16078868028053572,
+        "ci95": [
+          -0.23744306166888476,
+          -0.08679707944078555
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.02451988573064401,
+        "ci95": [
+          -0.0614062991663498,
+          0.041030035972989626
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.030052384891094575,
+        "ci95": [
+          -0.05077131120448201,
+          0.1302496825859814
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.0854166666666667,
+        "ci95": [
+          0.04999999999999993,
+          0.12083333333333335
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-human-s0__minus__within16h-lfm-correct-s0": {
+      "nll": {
+        "point": -0.035150876027575495,
+        "ci95": [
+          -0.061868542095138,
+          -0.007092237352760125
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.04001367243481779,
+        "ci95": [
+          -2.427573864891555e-05,
+          0.06336826144932751
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.011929481292177468,
+        "ci95": [
+          -0.06470269295633667,
+          0.08264948810996166
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.014583333333333282,
+        "ci95": [
+          -0.006250000000000089,
+          0.03541666666666665
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-human-s0__minus__lfm-unadapted": {
+      "nll": {
+        "point": -0.18554071147128237,
+        "ci95": [
+          -0.24537353851818708,
+          -0.12468251378551004
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.04698081489617212,
+        "ci95": [
+          -0.007203911654728151,
+          0.08459987995818546
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.05731093869895132,
+        "ci95": [
+          -0.04299465392081895,
+          0.16991772762121596
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.054166666666666585,
+        "ci95": [
+          0.018750000000000044,
+          0.08958333333333335
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-correct-s0__minus__lfm-unadapted": {
+      "nll": {
+        "point": -0.15038983544370688,
+        "ci95": [
+          -0.2114020279479451,
+          -0.09419341483020548
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.006967142461354325,
+        "ci95": [
+          -0.04384522534708094,
+          0.055153782079317454
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.04538145740677385,
+        "ci95": [
+          -0.06587369567184574,
+          0.16734901411625247
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.039583333333333304,
+        "ci95": [
+          0.006249999999999978,
+          0.07291666666666674
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-human-s1__minus__within16h-lfm-correct-s1": {
+      "nll": {
+        "point": -0.02599539294756814,
+        "ci95": [
+          -0.0488549336466959,
+          9.394659724095897e-05
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.014145647488543633,
+        "ci95": [
+          -0.027961331010131797,
+          0.04823671350398214
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.03535211267605634,
+        "ci95": [
+          -0.05088542984066544,
+          0.12136869642371048
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.01666666666666672,
+        "ci95": [
+          -0.008333333333333304,
+          0.04166666666666674
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-human-s1__minus__lfm-unadapted": {
+      "nll": {
+        "point": -0.18440865776591397,
+        "ci95": [
+          -0.25145988202776304,
+          -0.12130571229504918
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.010949968457895753,
+        "ci95": [
+          -0.038246685445335056,
+          0.060663820050469865
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.05237913970308336,
+        "ci95": [
+          -0.04827716718994092,
+          0.1579958495982967
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.06666666666666665,
+        "ci95": [
+          0.03125,
+          0.10416666666666674
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-correct-s1__minus__lfm-unadapted": {
+      "nll": {
+        "point": -0.15841326481834583,
+        "ci95": [
+          -0.22285022691800108,
+          -0.09799374138723471
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.00319567903064788,
+        "ci95": [
+          -0.04194499777317906,
+          0.0412971437158789
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.01702702702702702,
+        "ci95": [
+          -0.0688722272381911,
+          0.11337445942488657
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.04999999999999993,
+        "ci95": [
+          0.016666666666666715,
+          0.08333333333333326
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-human-s2__minus__within16h-lfm-correct-s2": {
+      "nll": {
+        "point": -0.024192231304471457,
+        "ci95": [
+          -0.047999855532960156,
+          0.0008098861560852517
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.033651437556688535,
+        "ci95": [
+          -0.009735485329207977,
+          0.06448112352639566
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.022602739726027388,
+        "ci95": [
+          -0.0835754626291757,
+          0.13893291063862262
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.002083333333333326,
+        "ci95": [
+          -0.025000000000000022,
+          0.029166666666666674
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-human-s2__minus__lfm-unadapted": {
+      "nll": {
+        "point": -0.1806105967128736,
+        "ci95": [
+          -0.2405746792324893,
+          -0.1191923128250312
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.02184764455930266,
+        "ci95": [
+          -0.028826499948157037,
+          0.06673936177272727
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.049629766753054416,
+        "ci95": [
+          -0.05318812921925463,
+          0.1726017967036145
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.06458333333333333,
+        "ci95": [
+          0.029166666666666674,
+          0.09791666666666665
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-lfm-correct-s2__minus__lfm-unadapted": {
+      "nll": {
+        "point": -0.15641836540840215,
+        "ci95": [
+          -0.22253007119587717,
+          -0.09506020185957838
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.011803792997385876,
+        "ci95": [
+          -0.054367360171059795,
+          0.03773365752113063
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.02702702702702703,
+        "ci95": [
+          -0.05413958452057316,
+          0.12878281411248707
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.0625,
+        "ci95": [
+          0.027083333333333348,
+          0.09796874999999981
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s0__minus__within16h-d1-correct-s0": {
+      "nll": {
+        "point": -0.051518697650800305,
+        "ci95": [
+          -0.07934761317754728,
+          -0.023370353547075444
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.024688914913818527,
+        "ci95": [
+          -0.009146907088636086,
+          0.051693463325011256
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.02619152092605362,
+        "ci95": [
+          -0.05506604321732474,
+          0.11661503290424162
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.0,
+        "ci95": [
+          -0.022916666666666696,
+          0.02083333333333337
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s0__minus__d1-unadapted": {
+      "nll": {
+        "point": -0.13329992931818502,
+        "ci95": [
+          -0.18722061738534834,
+          -0.08043138565185495
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.027556569994369617,
+        "ci95": [
+          -0.018705393125990507,
+          0.07934644747820443
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.047764963245347375,
+        "ci95": [
+          -0.04179433623024197,
+          0.14894448355890724
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.06874999999999998,
+        "ci95": [
+          0.03541666666666665,
+          0.10624999999999996
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-correct-s0__minus__d1-unadapted": {
+      "nll": {
+        "point": -0.08178123166738471,
+        "ci95": [
+          -0.13669584781698146,
+          -0.033922641488811266
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.0028676550805510903,
+        "ci95": [
+          -0.04351976916672387,
+          0.061293899187602946
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.021573442319293756,
+        "ci95": [
+          -0.07721254457801822,
+          0.11975635770794388
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.06874999999999998,
+        "ci95": [
+          0.03125,
+          0.10624999999999996
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s1__minus__within16h-d1-correct-s1": {
+      "nll": {
+        "point": -0.04038713916561498,
+        "ci95": [
+          -0.06567723249770978,
+          -0.013482799969729732
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.039904982011254364,
+        "ci95": [
+          0.001550536858373608,
+          0.06731522733316676
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.011751450622500131,
+        "ci95": [
+          -0.06056519552370174,
+          0.08462927676246348
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.008333333333333304,
+        "ci95": [
+          -0.014583333333333282,
+          0.029166666666666674
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s1__minus__d1-unadapted": {
+      "nll": {
+        "point": -0.13580999172423502,
+        "ci95": [
+          -0.1943235408874894,
+          -0.07929830868933135
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.03374784491927707,
+        "ci95": [
+          -0.021778288926142954,
+          0.08883874075834647
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.06136430338350593,
+        "ci95": [
+          -0.03883557399470449,
+          0.1651879609252944
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.07708333333333328,
+        "ci95": [
+          0.03541666666666665,
+          0.11875000000000002
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-correct-s1__minus__d1-unadapted": {
+      "nll": {
+        "point": -0.09542285255862004,
+        "ci95": [
+          -0.15202323274473425,
+          -0.04062938678182178
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.006157137091977294,
+        "ci95": [
+          -0.053414047964468976,
+          0.05329154506518386
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.0496128527610058,
+        "ci95": [
+          -0.0487960904568271,
+          0.1534662522171227
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.06874999999999998,
+        "ci95": [
+          0.03125,
+          0.10630208333333312
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s2__minus__within16h-d1-correct-s2": {
+      "nll": {
+        "point": -0.028412461947885714,
+        "ci95": [
+          -0.05314005970961583,
+          -0.0015699799474247393
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.017085737624690123,
+        "ci95": [
+          -0.018710196199917692,
+          0.04525923135508092
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.0021179849228191994,
+        "ci95": [
+          -0.07878482003274143,
+          0.07968896056680207
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.012500000000000067,
+        "ci95": [
+          -0.03541666666666665,
+          0.01041666666666663
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s2__minus__d1-unadapted": {
+      "nll": {
+        "point": -0.12577214898649325,
+        "ci95": [
+          -0.17809815537194398,
+          -0.07412257461959076
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.025186543641376846,
+        "ci95": [
+          -0.025903255860789887,
+          0.07649355521947229
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.04497086076055512,
+        "ci95": [
+          -0.047112379786513524,
+          0.14572968724487456
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.07499999999999996,
+        "ci95": [
+          0.039583333333333304,
+          0.11046874999999977
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-correct-s2__minus__d1-unadapted": {
+      "nll": {
+        "point": -0.09735968703860753,
+        "ci95": [
+          -0.15209510504414997,
+          -0.04788933696863673
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.008100806016686724,
+        "ci95": [
+          -0.040026474711718094,
+          0.06710881132422422
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.04285287583773592,
+        "ci95": [
+          -0.056070434163458235,
+          0.14798376616896072
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.08750000000000002,
+        "ci95": [
+          0.04999999999999993,
+          0.12708333333333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "intern-unadapted__minus__qwen-unadapted": {
+      "nll": {
+        "point": -0.03634648909664007,
+        "ci95": [
+          -0.06696381809178661,
+          -0.0042805212573834295
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.0164651848741888,
+        "ci95": [
+          -0.013439706660996352,
+          0.04217202116177696
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": -0.009514040734098228,
+        "ci95": [
+          -0.06763286132199064,
+          0.05313420349314544
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.01041666666666663,
+        "ci95": [
+          -0.008333333333333304,
+          0.029166666666666567
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s0__minus__within16h-qwen-human-s0": {
+      "nll": {
+        "point": 0.0009411321670720341,
+        "ci95": [
+          -0.010290553494946526,
+          0.012242957073284669
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.013916420308284105,
+        "ci95": [
+          -0.015339681062470864,
+          0.03510776039507201
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.03178010914167265,
+        "ci95": [
+          -0.01972555162315315,
+          0.09507492179666817
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.002083333333333326,
+        "ci95": [
+          -0.01041666666666674,
+          0.014635416666666439
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-correct-s0__minus__within16h-qwen-correct-s0": {
+      "nll": {
+        "point": 0.007192462025923496,
+        "ci95": [
+          -0.008261667706065779,
+          0.02296662427766906
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.004111471909808984,
+        "ci95": [
+          -0.027771754752966973,
+          0.018536284626153487
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": -0.03881664813651084,
+        "ci95": [
+          -0.1257915026949424,
+          0.04342455698152987
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.02083333333333337,
+        "ci95": [
+          -0.037552083333333416,
+          -0.006249999999999978
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s1__minus__within16h-qwen-human-s1": {
+      "nll": {
+        "point": 0.0025703189663650594,
+        "ci95": [
+          -0.007592260017854768,
+          0.012424712242224065
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.01859925403168272,
+        "ci95": [
+          -0.039240426568967694,
+          0.007437929107208755
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": -0.0032038834951456374,
+        "ci95": [
+          -0.060002411791613273,
+          0.045290958851989076
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.002083333333333326,
+        "ci95": [
+          -0.018750000000000044,
+          0.016666666666666607
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-correct-s1__minus__within16h-qwen-correct-s1": {
+      "nll": {
+        "point": 0.005444867284994159,
+        "ci95": [
+          -0.01833145968307452,
+          0.029197890108191148
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.029075702213195498,
+        "ci95": [
+          -0.0611889684429251,
+          0.013433023023908714
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": -0.07214380504282786,
+        "ci95": [
+          -0.1740350468238025,
+          0.007214820454257015
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.014583333333333282,
+        "ci95": [
+          -0.006302083333333416,
+          0.039583333333333304
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-human-s2__minus__within16h-qwen-human-s2": {
+      "nll": {
+        "point": 0.0005120289904519959,
+        "ci95": [
+          -0.008494865547937163,
+          0.009509429064047422
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.0026758267265312163,
+        "ci95": [
+          -0.014358105431748902,
+          0.009432952122332612
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.010092640658068142,
+        "ci95": [
+          -0.014160669826896888,
+          0.03958490079395378
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.0,
+        "ci95": [
+          -0.008333333333333304,
+          0.008333333333333304
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-intern-correct-s2__minus__within16h-qwen-correct-s2": {
+      "nll": {
+        "point": -0.0011261224787754154,
+        "ci95": [
+          -0.01456224033038768,
+          0.011231622018439328
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.002175577713964927,
+        "ci95": [
+          -0.020255173482742327,
+          0.021730226976768498
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.0010652430007268843,
+        "ci95": [
+          -0.03395834779361061,
+          0.03790329159628424
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.006249999999999978,
+        "ci95": [
+          -0.01041666666666663,
+          0.025000000000000022
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "d1-unadapted__minus__lfm-unadapted": {
+      "nll": {
+        "point": -0.0484926870128668,
+        "ci95": [
+          -0.08570363216410032,
+          -0.010937550537166028
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.01855345278745557,
+        "ci95": [
+          -0.05631311067913925,
+          0.01706388073174435
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.021400428561553858,
+        "ci95": [
+          -0.048019700581795347,
+          0.11105533751026787
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.025000000000000022,
+        "ci95": [
+          -0.04583333333333339,
+          -0.004166666666666652
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s0__minus__within16h-lfm-human-s0": {
+      "nll": {
+        "point": 0.0037480951402305562,
+        "ci95": [
+          -0.011287042594986288,
+          0.019374879413225132
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.03797769768925807,
+        "ci95": [
+          -0.055218943867555784,
+          0.0008105787773425619
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.011854453107949914,
+        "ci95": [
+          -0.041024929258092736,
+          0.06744534049176248
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.01041666666666663,
+        "ci95": [
+          -0.03125,
+          0.008333333333333415
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-correct-s0__minus__within16h-lfm-correct-s0": {
+      "nll": {
+        "point": 0.020115916763455366,
+        "ci95": [
+          0.00401711495418027,
+          0.03709243506639477
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.022652940168258806,
+        "ci95": [
+          -0.03902149987297386,
+          0.006154711196653286
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": -0.0024075865259262363,
+        "ci95": [
+          -0.06628335556342572,
+          0.05706370536437795
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.004166666666666652,
+        "ci95": [
+          -0.01041666666666674,
+          0.018750000000000044
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s1__minus__within16h-lfm-human-s1": {
+      "nll": {
+        "point": 0.00010597902881215315,
+        "ci95": [
+          -0.014960082089982254,
+          0.015964350167316958
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.004244423673925746,
+        "ci95": [
+          -0.016775186458835415,
+          0.02480370447966282
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.030385592241976428,
+        "ci95": [
+          -0.04391447528461612,
+          0.11741047651618784
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.014583333333333393,
+        "ci95": [
+          -0.03541666666666665,
+          0.002083333333333326
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-correct-s1__minus__within16h-lfm-correct-s1": {
+      "nll": {
+        "point": 0.014497725246858995,
+        "ci95": [
+          -0.003075354952328041,
+          0.03277896040186669
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.021514910848784985,
+        "ci95": [
+          -0.055718096263175906,
+          0.01791171740783048
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.05398625429553264,
+        "ci95": [
+          -0.045576111147969126,
+          0.181381043473363
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.006249999999999978,
+        "ci95": [
+          -0.033333333333333326,
+          0.02083333333333337
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-human-s2__minus__within16h-lfm-human-s2": {
+      "nll": {
+        "point": 0.00634576071351356,
+        "ci95": [
+          -0.008388536582222527,
+          0.021696503402223424
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": -0.015214553705381384,
+        "ci95": [
+          -0.0343619372876931,
+          0.007818370468498483
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.016741522569054562,
+        "ci95": [
+          -0.04166238057538346,
+          0.07736519739555363
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.014583333333333393,
+        "ci95": [
+          -0.029166666666666674,
+          0.0
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "within16h-d1-correct-s2__minus__within16h-lfm-correct-s2": {
+      "nll": {
+        "point": 0.010565991356927817,
+        "ci95": [
+          -0.00892956919194204,
+          0.030462153871085144
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.0013511462266170282,
+        "ci95": [
+          -0.03003589738946451,
+          0.035166951355822276
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.03722627737226275,
+        "ci95": [
+          -0.06678085275129658,
+          0.1743816950213436
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.0,
+        "ci95": [
+          -0.029166666666666674,
+          0.025000000000000022
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    }
+  },
+  "undefined_policy": "Undefined point or any undefined bootstrap draw gives null; no invalid draws are dropped"
+}

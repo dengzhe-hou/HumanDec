@@ -1,0 +1,16 @@
+{
+  "suite_version": "0.4.4",
+  "core_cases": 1506,
+  "core_protocols": 12,
+  "additional_within_dataset_training_fits": 24,
+  "additional_within_dataset_arms": 28,
+  "within_contrast_rows": 330,
+  "raw_kappa_preserved": true,
+  "within_kappa_reported": false,
+  "images_included": false,
+  "model_weights_included": false,
+  "behavior_trial_tables_included": false,
+  "human_vote_counts_included": false,
+  "upstream_import": "tools.restore_upstream",
+  "code_license": "MIT"
+}

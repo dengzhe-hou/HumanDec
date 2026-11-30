@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "additional_members": 16,
+  "all_seed0_members": 32,
+  "metrics": [
+    "nll",
+    "kappa",
+    "wrong_label",
+    "accuracy"
+  ],
+  "protocols": 3,
+  "paired_draws": 2000,
+  "seed_intervals_conditional_on_fits": true,
+  "row_count": 2112
+}

@@ -1,0 +1,28 @@
+{
+  "accepted": true,
+  "logical_members": 32,
+  "accepted_members": 24,
+  "pending_members": 8,
+  "protocols": 3,
+  "direct_reports": 6,
+  "target_calibration_reports": 4,
+  "metrics": [
+    "nll",
+    "kappa",
+    "wrong_label",
+    "accuracy"
+  ],
+  "nll_components": [
+    "nll",
+    "correctness_nll",
+    "wrong_content_nll",
+    "conditional_wrong_nll"
+  ],
+  "calibration_fit_count": 112,
+  "paired_draws": 2000,
+  "all_pending_contrasts_retained": true,
+  "target_split_unchanged": true,
+  "new_model_training": false,
+  "new_gpu": false,
+  "at_jst": "2026-11-14T03:22:45.479397+09:00"
+}

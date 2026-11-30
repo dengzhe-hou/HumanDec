@@ -1,0 +1,8 @@
+{
+  "datasets": {
+    "within16h": {
+      "items": "items/items.jsonl",
+      "trials": "trials/trials.jsonl"
+    }
+  }
+}

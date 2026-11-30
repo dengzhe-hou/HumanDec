@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "job_id": "39421",
+  "reports": 18,
+  "protocol_views": 54,
+  "exact_group_views": 396,
+  "all_common_rates_retained": true,
+  "all_models_and_seeds_retained": true,
+  "all_original_four_metrics": true,
+  "bootstrap_draws": 2000,
+  "max_partition_reconstruction_error": 1.1102230246251565e-16,
+  "max_original_scalar_scorer_error": 0.0,
+  "new_training": 0,
+  "new_gpu_allocations": 0,
+  "elapsed_seconds": 496.4140777895227,
+  "runtime": {
+    "python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:13:31) [GCC 14.3.0]",
+    "numpy": "2.4.3"
+  },
+  "arm_rows": 12672,
+  "contrast_rows": 20592,
+  "summary_rows": 208,
+  "interpretation": "Equal observed human accuracy, not latent difficulty or causal matching"
+}

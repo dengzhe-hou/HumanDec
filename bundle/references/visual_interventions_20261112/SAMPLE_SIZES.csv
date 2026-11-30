@@ -1,0 +1,10 @@
+protocol,scope,source_fold,images,trials,observers,resampling_groups
+internal/low-pass,internal,low-pass,1280,5096,4,1280
+internal/uniform-noise,internal,uniform-noise,1280,5082,4,1280
+internal/sketch,internal,sketch,800,5560,7,800
+external/low-pass/full,external/full,low-pass,4800,28997,145,1200
+external/uniform-noise/full,external/full,uniform-noise,4800,28997,145,1200
+external/sketch/full,external/full,sketch,4800,28997,145,1200
+external/low-pass/source_nonoverlap,external/source_nonoverlap,low-pass,3124,18883,145,781
+external/uniform-noise/source_nonoverlap,external/source_nonoverlap,uniform-noise,3160,19098,145,790
+external/sketch/source_nonoverlap,external/source_nonoverlap,sketch,2940,17771,145,735

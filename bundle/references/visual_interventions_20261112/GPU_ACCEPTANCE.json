@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "job_id": "40378",
+  "native_state": "COMPLETED",
+  "native_exit": "0:0",
+  "allocation_seconds": 288,
+  "whole_pro6000_hours": 0.08,
+  "weight_states": 76,
+  "models": [
+    {
+      "status": "COMPLETE",
+      "model": "qwen",
+      "weight_states": 19,
+      "seconds": 44.659419652074575,
+      "model_load_seconds": 22.995918940752745,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "max_allocated_gib": 9.042268753051758,
+      "host_process_max_rss_kib": 10098484,
+      "no_training": true,
+      "new_downloads": false,
+      "external_test_images_used": false
+    },
+    {
+      "status": "COMPLETE",
+      "model": "intern",
+      "weight_states": 19,
+      "seconds": 72.06680571846664,
+      "model_load_seconds": 56.51770639978349,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "max_allocated_gib": 9.042268753051758,
+      "host_process_max_rss_kib": 9468696,
+      "no_training": true,
+      "new_downloads": false,
+      "external_test_images_used": false
+    },
+    {
+      "status": "COMPLETE",
+      "model": "lfm",
+      "weight_states": 19,
+      "seconds": 46.116558365523815,
+      "model_load_seconds": 36.18279764801264,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "max_allocated_gib": 6.134753704071045,
+      "host_process_max_rss_kib": 7238016,
+      "no_training": true,
+      "new_downloads": false,
+      "external_test_images_used": false
+    },
+    {
+      "status": "COMPLETE",
+      "model": "d1",
+      "weight_states": 19,
+      "seconds": 48.15767034236342,
+      "model_load_seconds": 37.66563497669995,
+      "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "max_allocated_gib": 6.134753704071045,
+      "host_process_max_rss_kib": 7237544,
+      "no_training": true,
+      "new_downloads": false,
+      "external_test_images_used": false
+    }
+  ],
+  "maximum_image_invariance_error": 0.0,
+  "no_new_training": true,
+  "no_new_downloads": true,
+  "paid_points": 0,
+  "all_four_metrics_scored": true
+}

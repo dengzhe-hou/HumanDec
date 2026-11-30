@@ -1,0 +1,4 @@
+{
+  "model-vs-human": "/path/to/model-vs-human",
+  "imagenet16h": "/path/to/ImageNet16H"
+}

@@ -1,0 +1,827 @@
+{
+  "logical_configurations": 48,
+  "seed0_factorial_configurations": 32,
+  "seed1_2_replication_configurations": 16,
+  "accepted": 48,
+  "pending": 0,
+  "reused_training_configurations": 4,
+  "new_training_configurations_accepted": 44,
+  "members": [
+    {
+      "id": "frozen_3-qwen-human-low-pass-s0",
+      "regime": "frozen_3",
+      "model": "qwen",
+      "target": "human",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-qwen-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-qwen-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-qwen-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_3-qwen-correct-low-pass-s0",
+      "regime": "frozen_3",
+      "model": "qwen",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-qwen-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-qwen-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-qwen-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_3-intern-human-low-pass-s0",
+      "regime": "frozen_3",
+      "model": "intern",
+      "target": "human",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-intern-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-intern-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-intern-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_3-intern-correct-low-pass-s0",
+      "regime": "frozen_3",
+      "model": "intern",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-intern-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-intern-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-intern-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_3-lfm-human-low-pass-s0",
+      "regime": "frozen_3",
+      "model": "lfm",
+      "target": "human",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536\u590d\u7528",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "common-selection/internal/low-pass/lfm_human-seed0",
+        "external/low-pass/full": "common-selection/external/low-pass/full/lfm_human-seed0",
+        "external/low-pass/source_nonoverlap": "common-selection/external/low-pass/source_nonoverlap/lfm_human-seed0"
+      }
+    },
+    {
+      "id": "frozen_3-lfm-correct-low-pass-s0",
+      "regime": "frozen_3",
+      "model": "lfm",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536\u590d\u7528",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "common-selection/internal/low-pass/lfm_correct-seed0",
+        "external/low-pass/full": "common-selection/external/low-pass/full/lfm_correct-seed0",
+        "external/low-pass/source_nonoverlap": "common-selection/external/low-pass/source_nonoverlap/lfm_correct-seed0"
+      }
+    },
+    {
+      "id": "frozen_3-d1-human-low-pass-s0",
+      "regime": "frozen_3",
+      "model": "d1",
+      "target": "human",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536\u590d\u7528",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "common-selection/internal/low-pass/d1_human-seed0",
+        "external/low-pass/full": "common-selection/external/low-pass/full/d1_human-seed0",
+        "external/low-pass/source_nonoverlap": "common-selection/external/low-pass/source_nonoverlap/d1_human-seed0"
+      }
+    },
+    {
+      "id": "frozen_3-d1-correct-low-pass-s0",
+      "regime": "frozen_3",
+      "model": "d1",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536\u590d\u7528",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "common-selection/internal/low-pass/d1_correct-seed0",
+        "external/low-pass/full": "common-selection/external/low-pass/full/d1_correct-seed0",
+        "external/low-pass/source_nonoverlap": "common-selection/external/low-pass/source_nonoverlap/d1_correct-seed0"
+      }
+    },
+    {
+      "id": "frozen_10-qwen-human-low-pass-s0",
+      "regime": "frozen_10",
+      "model": "qwen",
+      "target": "human",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 4,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-qwen-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-qwen-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-qwen-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_10-qwen-correct-low-pass-s0",
+      "regime": "frozen_10",
+      "model": "qwen",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-qwen-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-qwen-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-qwen-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_10-intern-human-low-pass-s0",
+      "regime": "frozen_10",
+      "model": "intern",
+      "target": "human",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-intern-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-intern-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-intern-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_10-intern-correct-low-pass-s0",
+      "regime": "frozen_10",
+      "model": "intern",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-intern-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-intern-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-intern-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_10-lfm-human-low-pass-s0",
+      "regime": "frozen_10",
+      "model": "lfm",
+      "target": "human",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-lfm-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-lfm-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-lfm-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_10-lfm-correct-low-pass-s0",
+      "regime": "frozen_10",
+      "model": "lfm",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-lfm-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-lfm-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-lfm-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_10-d1-human-low-pass-s0",
+      "regime": "frozen_10",
+      "model": "d1",
+      "target": "human",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-d1-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-d1-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-d1-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_10-d1-correct-low-pass-s0",
+      "regime": "frozen_10",
+      "model": "d1",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-d1-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-d1-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-d1-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_3-qwen-human-low-pass-s0",
+      "regime": "unfrozen_3",
+      "model": "qwen",
+      "target": "human",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_3-qwen-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_3-qwen-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_3-qwen-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_3-qwen-correct-low-pass-s0",
+      "regime": "unfrozen_3",
+      "model": "qwen",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_3-qwen-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_3-qwen-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_3-qwen-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_3-intern-human-low-pass-s0",
+      "regime": "unfrozen_3",
+      "model": "intern",
+      "target": "human",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_3-intern-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_3-intern-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_3-intern-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_3-intern-correct-low-pass-s0",
+      "regime": "unfrozen_3",
+      "model": "intern",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 1,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_3-intern-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_3-intern-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_3-intern-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_3-lfm-human-low-pass-s0",
+      "regime": "unfrozen_3",
+      "model": "lfm",
+      "target": "human",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_3-lfm-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_3-lfm-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_3-lfm-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_3-lfm-correct-low-pass-s0",
+      "regime": "unfrozen_3",
+      "model": "lfm",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_3-lfm-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_3-lfm-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_3-lfm-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_3-d1-human-low-pass-s0",
+      "regime": "unfrozen_3",
+      "model": "d1",
+      "target": "human",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_3-d1-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_3-d1-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_3-d1-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_3-d1-correct-low-pass-s0",
+      "regime": "unfrozen_3",
+      "model": "d1",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 1,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_3-d1-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_3-d1-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_3-d1-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_10-qwen-human-low-pass-s0",
+      "regime": "unfrozen_10",
+      "model": "qwen",
+      "target": "human",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 6,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_10-qwen-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_10-qwen-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_10-qwen-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_10-qwen-correct-low-pass-s0",
+      "regime": "unfrozen_10",
+      "model": "qwen",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_10-qwen-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_10-qwen-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_10-qwen-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_10-intern-human-low-pass-s0",
+      "regime": "unfrozen_10",
+      "model": "intern",
+      "target": "human",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_10-intern-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_10-intern-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_10-intern-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_10-intern-correct-low-pass-s0",
+      "regime": "unfrozen_10",
+      "model": "intern",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 4,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_10-intern-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_10-intern-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_10-intern-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_10-lfm-human-low-pass-s0",
+      "regime": "unfrozen_10",
+      "model": "lfm",
+      "target": "human",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_10-lfm-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_10-lfm-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_10-lfm-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_10-lfm-correct-low-pass-s0",
+      "regime": "unfrozen_10",
+      "model": "lfm",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 1,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_10-lfm-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_10-lfm-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_10-lfm-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_10-d1-human-low-pass-s0",
+      "regime": "unfrozen_10",
+      "model": "d1",
+      "target": "human",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_10-d1-human-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_10-d1-human-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_10-d1-human-low-pass-s0"
+      }
+    },
+    {
+      "id": "unfrozen_10-d1-correct-low-pass-s0",
+      "regime": "unfrozen_10",
+      "model": "d1",
+      "target": "correct",
+      "seed": 0,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 1,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/unfrozen_10-d1-correct-low-pass-s0",
+        "external/low-pass/full": "training-checks/external/low-pass/full/unfrozen_10-d1-correct-low-pass-s0",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/unfrozen_10-d1-correct-low-pass-s0"
+      }
+    },
+    {
+      "id": "frozen_3-qwen-human-low-pass-s1",
+      "regime": "frozen_3",
+      "model": "qwen",
+      "target": "human",
+      "seed": 1,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-qwen-human-low-pass-s1",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-qwen-human-low-pass-s1",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-qwen-human-low-pass-s1"
+      }
+    },
+    {
+      "id": "frozen_3-qwen-correct-low-pass-s1",
+      "regime": "frozen_3",
+      "model": "qwen",
+      "target": "correct",
+      "seed": 1,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-qwen-correct-low-pass-s1",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-qwen-correct-low-pass-s1",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-qwen-correct-low-pass-s1"
+      }
+    },
+    {
+      "id": "frozen_10-qwen-human-low-pass-s1",
+      "regime": "frozen_10",
+      "model": "qwen",
+      "target": "human",
+      "seed": 1,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-qwen-human-low-pass-s1",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-qwen-human-low-pass-s1",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-qwen-human-low-pass-s1"
+      }
+    },
+    {
+      "id": "frozen_10-qwen-correct-low-pass-s1",
+      "regime": "frozen_10",
+      "model": "qwen",
+      "target": "correct",
+      "seed": 1,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-qwen-correct-low-pass-s1",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-qwen-correct-low-pass-s1",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-qwen-correct-low-pass-s1"
+      }
+    },
+    {
+      "id": "frozen_3-intern-human-low-pass-s1",
+      "regime": "frozen_3",
+      "model": "intern",
+      "target": "human",
+      "seed": 1,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-intern-human-low-pass-s1",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-intern-human-low-pass-s1",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-intern-human-low-pass-s1"
+      }
+    },
+    {
+      "id": "frozen_3-intern-correct-low-pass-s1",
+      "regime": "frozen_3",
+      "model": "intern",
+      "target": "correct",
+      "seed": 1,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-intern-correct-low-pass-s1",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-intern-correct-low-pass-s1",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-intern-correct-low-pass-s1"
+      }
+    },
+    {
+      "id": "frozen_10-intern-human-low-pass-s1",
+      "regime": "frozen_10",
+      "model": "intern",
+      "target": "human",
+      "seed": 1,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-intern-human-low-pass-s1",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-intern-human-low-pass-s1",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-intern-human-low-pass-s1"
+      }
+    },
+    {
+      "id": "frozen_10-intern-correct-low-pass-s1",
+      "regime": "frozen_10",
+      "model": "intern",
+      "target": "correct",
+      "seed": 1,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-intern-correct-low-pass-s1",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-intern-correct-low-pass-s1",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-intern-correct-low-pass-s1"
+      }
+    },
+    {
+      "id": "frozen_3-qwen-human-low-pass-s2",
+      "regime": "frozen_3",
+      "model": "qwen",
+      "target": "human",
+      "seed": 2,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-qwen-human-low-pass-s2",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-qwen-human-low-pass-s2",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-qwen-human-low-pass-s2"
+      }
+    },
+    {
+      "id": "frozen_3-qwen-correct-low-pass-s2",
+      "regime": "frozen_3",
+      "model": "qwen",
+      "target": "correct",
+      "seed": 2,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-qwen-correct-low-pass-s2",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-qwen-correct-low-pass-s2",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-qwen-correct-low-pass-s2"
+      }
+    },
+    {
+      "id": "frozen_10-qwen-human-low-pass-s2",
+      "regime": "frozen_10",
+      "model": "qwen",
+      "target": "human",
+      "seed": 2,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 3,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-qwen-human-low-pass-s2",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-qwen-human-low-pass-s2",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-qwen-human-low-pass-s2"
+      }
+    },
+    {
+      "id": "frozen_10-qwen-correct-low-pass-s2",
+      "regime": "frozen_10",
+      "model": "qwen",
+      "target": "correct",
+      "seed": 2,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-qwen-correct-low-pass-s2",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-qwen-correct-low-pass-s2",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-qwen-correct-low-pass-s2"
+      }
+    },
+    {
+      "id": "frozen_3-intern-human-low-pass-s2",
+      "regime": "frozen_3",
+      "model": "intern",
+      "target": "human",
+      "seed": 2,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-intern-human-low-pass-s2",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-intern-human-low-pass-s2",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-intern-human-low-pass-s2"
+      }
+    },
+    {
+      "id": "frozen_3-intern-correct-low-pass-s2",
+      "regime": "frozen_3",
+      "model": "intern",
+      "target": "correct",
+      "seed": 2,
+      "epochs": 3,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_3-intern-correct-low-pass-s2",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_3-intern-correct-low-pass-s2",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_3-intern-correct-low-pass-s2"
+      }
+    },
+    {
+      "id": "frozen_10-intern-human-low-pass-s2",
+      "regime": "frozen_10",
+      "model": "intern",
+      "target": "human",
+      "seed": 2,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-intern-human-low-pass-s2",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-intern-human-low-pass-s2",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-intern-human-low-pass-s2"
+      }
+    },
+    {
+      "id": "frozen_10-intern-correct-low-pass-s2",
+      "regime": "frozen_10",
+      "model": "intern",
+      "target": "correct",
+      "seed": 2,
+      "epochs": 10,
+      "status": "\u5df2\u9a8c\u6536",
+      "selected_epoch": 2,
+      "fold": "low-pass",
+      "accepted": true,
+      "case_by_protocol": {
+        "internal/low-pass": "training-checks/internal/low-pass/frozen_10-intern-correct-low-pass-s2",
+        "external/low-pass/full": "training-checks/external/low-pass/full/frozen_10-intern-correct-low-pass-s2",
+        "external/low-pass/source_nonoverlap": "training-checks/external/low-pass/source_nonoverlap/frozen_10-intern-correct-low-pass-s2"
+      }
+    }
+  ]
+}

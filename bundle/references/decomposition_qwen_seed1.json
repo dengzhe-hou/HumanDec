@@ -1,0 +1,785 @@
+{
+  "family": "qwen",
+  "seed": 1,
+  "bootstrap_draws": 2000,
+  "causal_mechanism_claim": false,
+  "folds": [
+    {
+      "fold": "low-pass",
+      "observed": {
+        "qwen_human": {
+          "nll": 1.4854617013743665,
+          "correctness_nll": 0.45530213662703767,
+          "wrong_content_nll": 1.0301595647473287,
+          "conditional_wrong_nll": 2.360473535050534,
+          "wrong_label": 0.23044524669073405,
+          "accuracy": 0.59765625,
+          "kappa": 0.34520560009065737
+        },
+        "qwen_correct": {
+          "nll": 1.6268300106003295,
+          "correctness_nll": 0.4677283886628929,
+          "wrong_content_nll": 1.1591016219374364,
+          "conditional_wrong_nll": 2.65592709774873,
+          "wrong_label": 0.14359637774902975,
+          "accuracy": 0.62578125,
+          "kappa": 0.21518500424582548
+        },
+        "qwen_untrained": {
+          "nll": 1.6898439878267433,
+          "correctness_nll": 0.5405545466545044,
+          "wrong_content_nll": 1.1492894411722392,
+          "conditional_wrong_nll": 2.6334437914630087,
+          "wrong_label": 0.1257378984651712,
+          "accuracy": 0.5734375,
+          "kappa": 0.25544996340461923
+        },
+        "intern_human": {
+          "nll": 1.4788680090517787,
+          "correctness_nll": 0.4493141440539265,
+          "wrong_content_nll": 1.0295538649978522,
+          "conditional_wrong_nll": 2.3590856546893235,
+          "wrong_label": 0.22936893203883496,
+          "accuracy": 0.60234375,
+          "kappa": 0.34589037250796234
+        },
+        "intern_correct": {
+          "nll": 1.6184571093091598,
+          "correctness_nll": 0.4686155985498888,
+          "wrong_content_nll": 1.149841510759271,
+          "conditional_wrong_nll": 2.6347087854448046,
+          "wrong_label": 0.15738963531669867,
+          "accuracy": 0.6234375,
+          "kappa": 0.21264225123255623
+        },
+        "intern_untrained": {
+          "nll": 1.6282935923073598,
+          "correctness_nll": 0.5285172091833429,
+          "wrong_content_nll": 1.099776383124017,
+          "conditional_wrong_nll": 2.5199912088129457,
+          "wrong_label": 0.1599756690997567,
+          "accuracy": 0.590625,
+          "kappa": 0.2678068591139324
+        }
+      },
+      "trajectories": {
+        "qwen_human": {
+          "untrained_human_validation_nll": 1.5133135318756104,
+          "epoch_validation_human_nll": [
+            1.160631537437439,
+            1.1277278661727905,
+            1.1304033994674683
+          ],
+          "selected_epoch": 2,
+          "validation_only": true
+        },
+        "qwen_correct": {
+          "untrained_human_validation_nll": 1.5133135318756104,
+          "epoch_validation_human_nll": [
+            1.3574519157409668,
+            1.3218969106674194,
+            1.3327538967132568
+          ],
+          "selected_epoch": 3,
+          "validation_only": true
+        },
+        "intern_human": {
+          "untrained_human_validation_nll": 1.504583477973938,
+          "epoch_validation_human_nll": [
+            1.157953143119812,
+            1.1229476928710938,
+            1.1299749612808228
+          ],
+          "selected_epoch": 2,
+          "validation_only": true
+        },
+        "intern_correct": {
+          "untrained_human_validation_nll": 1.504583477973938,
+          "epoch_validation_human_nll": [
+            1.34480619430542,
+            1.3247020244598389,
+            1.3354291915893555
+          ],
+          "selected_epoch": 3,
+          "validation_only": true
+        }
+      },
+      "identity_max_absolute_error": 0.0,
+      "contrasts": {
+        "nll": {
+          "qwen_human_vs_correct": [
+            -0.141368309225963,
+            -0.16855906363705875,
+            -0.11499709379752425
+          ],
+          "intern_human_vs_correct": [
+            -0.13958910025738103,
+            -0.16594408448142134,
+            -0.11268141564541082
+          ],
+          "start_difference": [
+            -0.006593692322587774,
+            -0.011963882774191543,
+            -0.0010835697736084372
+          ],
+          "decision_target_interaction": [
+            0.001779208968581969,
+            -0.008965112933512182,
+            0.012615287198678642
+          ]
+        },
+        "kappa": {
+          "qwen_human_vs_correct": [
+            0.1300205958448319,
+            0.04981687889404397,
+            0.20918236436243326
+          ],
+          "intern_human_vs_correct": [
+            0.1332481212754061,
+            0.058648927389960866,
+            0.20240017232586927
+          ],
+          "start_difference": [
+            0.0006847724173049685,
+            -0.025897456938514533,
+            0.029258567094220284
+          ],
+          "decision_target_interaction": [
+            0.003227525430574224,
+            -0.036499058622071215,
+            0.044467086336031414
+          ]
+        },
+        "wrong_label": {
+          "qwen_human_vs_correct": [
+            0.0868488689417043,
+            0.031678009825402885,
+            0.14959746993801987
+          ],
+          "intern_human_vs_correct": [
+            0.0719792967221363,
+            0.023298434525249816,
+            0.1288907066095599
+          ],
+          "start_difference": [
+            -0.0010763146518990852,
+            -0.01828822842491269,
+            0.016262473275163992
+          ],
+          "decision_target_interaction": [
+            -0.014869572219568,
+            -0.039346983097893924,
+            0.011557268394043795
+          ]
+        },
+        "accuracy": {
+          "qwen_human_vs_correct": [
+            -0.028124999999999956,
+            -0.04921874999999998,
+            -0.007792968750000108
+          ],
+          "intern_human_vs_correct": [
+            -0.021093750000000022,
+            -0.04062500000000002,
+            -0.0007812499999999556
+          ],
+          "start_difference": [
+            0.004687499999999956,
+            -0.004687500000000067,
+            0.014062499999999981
+          ],
+          "decision_target_interaction": [
+            0.007031249999999933,
+            -0.0078125,
+            0.022656250000000044
+          ]
+        },
+        "correctness_nll": {
+          "qwen_human_vs_correct": [
+            -0.012426252035855234,
+            -0.030264226477114766,
+            0.006183111191587605
+          ],
+          "intern_human_vs_correct": [
+            -0.019301454495962322,
+            -0.03530051521935922,
+            -0.0023058593252227003
+          ],
+          "start_difference": [
+            -0.005987992573111167,
+            -0.009895745614603057,
+            -0.0022565613710201185
+          ],
+          "decision_target_interaction": [
+            -0.006875202460107088,
+            -0.014253746521533172,
+            0.0012079016175356818
+          ]
+        },
+        "wrong_content_nll": {
+          "qwen_human_vs_correct": [
+            -0.12894205719010765,
+            -0.1508116735360539,
+            -0.10808700098543092
+          ],
+          "intern_human_vs_correct": [
+            -0.12028764576141882,
+            -0.14199472079841288,
+            -0.09987585832953483
+          ],
+          "start_difference": [
+            -0.0006056997494765515,
+            -0.0042329348712309865,
+            0.0029265065572337116
+          ],
+          "decision_target_interaction": [
+            0.008654411428688835,
+            -0.0014013501217788214,
+            0.018157525959615273
+          ]
+        },
+        "conditional_wrong_nll": {
+          "qwen_human_vs_correct": [
+            -0.2954535626981962,
+            -0.3508827927733602,
+            -0.24350031642441416
+          ],
+          "intern_human_vs_correct": [
+            -0.27562313075548106,
+            -0.3272839546258119,
+            -0.22771057041578302
+          ],
+          "start_difference": [
+            -0.001387880361210403,
+            -0.00981545636648723,
+            0.006539665163560891
+          ],
+          "decision_target_interaction": [
+            0.019830431942715165,
+            -0.0032894910714844627,
+            0.042512894760039284
+          ]
+        }
+      },
+      "reused_complete_seed0_draws": false
+    },
+    {
+      "fold": "uniform-noise",
+      "observed": {
+        "qwen_human": {
+          "nll": 1.5563398843696388,
+          "correctness_nll": 0.47696360772933566,
+          "wrong_content_nll": 1.079376276640303,
+          "conditional_wrong_nll": 2.4412061583827414,
+          "wrong_label": 0.15603248259860789,
+          "accuracy": 0.56171875,
+          "kappa": 0.29652173430220335
+        },
+        "qwen_correct": {
+          "nll": 1.627103235439164,
+          "correctness_nll": 0.4951109201107907,
+          "wrong_content_nll": 1.1319923153283735,
+          "conditional_wrong_nll": 2.5602069187800596,
+          "wrong_label": 0.12193548387096774,
+          "accuracy": 0.61640625,
+          "kappa": 0.18489860134946814
+        },
+        "qwen_untrained": {
+          "nll": 1.8360876656690484,
+          "correctness_nll": 0.5804672399870237,
+          "wrong_content_nll": 1.2556204256820247,
+          "conditional_wrong_nll": 2.8398144207014018,
+          "wrong_label": 0.06674272675413577,
+          "accuracy": 0.54609375,
+          "kappa": 0.23789530705362286
+        },
+        "intern_human": {
+          "nll": 1.5745855784707068,
+          "correctness_nll": 0.4768499958193514,
+          "wrong_content_nll": 1.0977355826513555,
+          "conditional_wrong_nll": 2.4827290747815702,
+          "wrong_label": 0.14991284137129576,
+          "accuracy": 0.565625,
+          "kappa": 0.29578577374571274
+        },
+        "intern_correct": {
+          "nll": 1.6533003732216072,
+          "correctness_nll": 0.5003160770536365,
+          "wrong_content_nll": 1.1529842961679706,
+          "conditional_wrong_nll": 2.607684109090177,
+          "wrong_label": 0.09691912708600771,
+          "accuracy": 0.6125,
+          "kappa": 0.18621016194267023
+        },
+        "intern_untrained": {
+          "nll": 1.7628157428989537,
+          "correctness_nll": 0.5676353805561484,
+          "wrong_content_nll": 1.1951803623428052,
+          "conditional_wrong_nll": 2.7031182026818588,
+          "wrong_label": 0.08352668213457076,
+          "accuracy": 0.55390625,
+          "kappa": 0.2295472809865687
+        }
+      },
+      "trajectories": {
+        "qwen_human": {
+          "untrained_human_validation_nll": 1.4808117151260376,
+          "epoch_validation_human_nll": [
+            1.133296012878418,
+            1.1034736633300781,
+            1.0896642208099365
+          ],
+          "selected_epoch": 3,
+          "validation_only": true
+        },
+        "qwen_correct": {
+          "untrained_human_validation_nll": 1.4808117151260376,
+          "epoch_validation_human_nll": [
+            1.3145488500595093,
+            1.305870771408081,
+            1.3232083320617676
+          ],
+          "selected_epoch": 2,
+          "validation_only": true
+        },
+        "intern_human": {
+          "untrained_human_validation_nll": 1.4795893430709839,
+          "epoch_validation_human_nll": [
+            1.129214882850647,
+            1.1026731729507446,
+            1.0943596363067627
+          ],
+          "selected_epoch": 3,
+          "validation_only": true
+        },
+        "intern_correct": {
+          "untrained_human_validation_nll": 1.4795893430709839,
+          "epoch_validation_human_nll": [
+            1.311822533607483,
+            1.3099569082260132,
+            1.3237390518188477
+          ],
+          "selected_epoch": 2,
+          "validation_only": true
+        }
+      },
+      "identity_max_absolute_error": 0.0,
+      "contrasts": {
+        "nll": {
+          "qwen_human_vs_correct": [
+            -0.07076335106952514,
+            -0.11758949261584652,
+            -0.03158005484675638
+          ],
+          "intern_human_vs_correct": [
+            -0.07871479475090037,
+            -0.12993081668831544,
+            -0.0357121766417271
+          ],
+          "start_difference": [
+            0.018245694101068022,
+            0.005705401560820655,
+            0.03235876489452583
+          ],
+          "decision_target_interaction": [
+            -0.007951443681375236,
+            -0.01883208834586434,
+            0.0031768082380202382
+          ]
+        },
+        "kappa": {
+          "qwen_human_vs_correct": [
+            0.11162313295273521,
+            0.050269069863124134,
+            0.1754814619817193
+          ],
+          "intern_human_vs_correct": [
+            0.10957561180304251,
+            0.047921641754981974,
+            0.17236779748165293
+          ],
+          "start_difference": [
+            -0.0007359605564906113,
+            -0.02649642240330033,
+            0.02711209114582381
+          ],
+          "decision_target_interaction": [
+            -0.0020475211496926993,
+            -0.03217566315399781,
+            0.03039844552291666
+          ]
+        },
+        "wrong_label": {
+          "qwen_human_vs_correct": [
+            0.034096998727640146,
+            -0.010802784963694705,
+            0.08590858598715605
+          ],
+          "intern_human_vs_correct": [
+            0.052993714285288054,
+            0.0016018286782551855,
+            0.117322538641807
+          ],
+          "start_difference": [
+            -0.006119641227312123,
+            -0.02349229110486419,
+            0.01135398135169582
+          ],
+          "decision_target_interaction": [
+            0.01889671555764791,
+            -0.00755623454992854,
+            0.046648256821032096
+          ]
+        },
+        "accuracy": {
+          "qwen_human_vs_correct": [
+            -0.0546875,
+            -0.07265625000000009,
+            -0.035937499999999956
+          ],
+          "intern_human_vs_correct": [
+            -0.046875,
+            -0.06640625,
+            -0.02734375
+          ],
+          "start_difference": [
+            0.00390625,
+            -0.005468750000000022,
+            0.013281250000000022
+          ],
+          "decision_target_interaction": [
+            0.0078125,
+            -0.005488281250000126,
+            0.021874999999999978
+          ]
+        },
+        "correctness_nll": {
+          "qwen_human_vs_correct": [
+            -0.01814731238145506,
+            -0.039216600791938776,
+            0.0028350393788297307
+          ],
+          "intern_human_vs_correct": [
+            -0.023466081234285063,
+            -0.04474810166106864,
+            -0.0023378385847799923
+          ],
+          "start_difference": [
+            -0.00011361190998426807,
+            -0.006507940257049573,
+            0.005583992000814502
+          ],
+          "decision_target_interaction": [
+            -0.0053187688528300026,
+            -0.012536795074115821,
+            0.0017589850906941172
+          ]
+        },
+        "wrong_content_nll": {
+          "qwen_human_vs_correct": [
+            -0.05261603868807052,
+            -0.08703781919476179,
+            -0.02277241488350922
+          ],
+          "intern_human_vs_correct": [
+            -0.05524871351661509,
+            -0.09517542513520809,
+            -0.020019756468266665
+          ],
+          "start_difference": [
+            0.018359306011052512,
+            0.007234930140905737,
+            0.03129196672017616
+          ],
+          "decision_target_interaction": [
+            -0.002632674828544568,
+            -0.01252245795883682,
+            0.006888255387469664
+          ]
+        },
+        "conditional_wrong_nll": {
+          "qwen_human_vs_correct": [
+            -0.11900076039731822,
+            -0.19709035188202068,
+            -0.05157513878523828
+          ],
+          "intern_human_vs_correct": [
+            -0.12495503430860655,
+            -0.2156487532403174,
+            -0.045251361621308946
+          ],
+          "start_difference": [
+            0.04152291639882888,
+            0.016531116053370976,
+            0.07134290963529227
+          ],
+          "decision_target_interaction": [
+            -0.0059542739112883325,
+            -0.028116788113206382,
+            0.016054070834131882
+          ]
+        }
+      },
+      "reused_complete_seed0_draws": false
+    },
+    {
+      "fold": "sketch",
+      "observed": {
+        "qwen_human": {
+          "nll": 0.33674081051521165,
+          "correctness_nll": 0.23040309972422507,
+          "wrong_content_nll": 0.10633771079098654,
+          "conditional_wrong_nll": 1.378176391603462,
+          "wrong_label": 0.7083333333333334,
+          "accuracy": 0.95125,
+          "kappa": 0.39233204653326675
+        },
+        "qwen_correct": {
+          "nll": 0.428268429626235,
+          "correctness_nll": 0.28653780576237736,
+          "wrong_content_nll": 0.1417306238638576,
+          "conditional_wrong_nll": 1.8368817451819308,
+          "wrong_label": 0.6170212765957447,
+          "accuracy": 0.95,
+          "kappa": 0.3836044005773337
+        },
+        "qwen_untrained": {
+          "nll": 0.615102879172392,
+          "correctness_nll": 0.4637434987809695,
+          "wrong_content_nll": 0.1513593803914225,
+          "conditional_wrong_nll": 1.9616740209237975,
+          "wrong_label": 0.5506329113924051,
+          "accuracy": 0.8875,
+          "kappa": 0.22561446673160052
+        },
+        "intern_human": {
+          "nll": 0.3375061594003396,
+          "correctness_nll": 0.23093865255338247,
+          "wrong_content_nll": 0.10656750684695719,
+          "conditional_wrong_nll": 1.3811546341936642,
+          "wrong_label": 0.7105263157894737,
+          "accuracy": 0.95,
+          "kappa": 0.4124219877791228
+        },
+        "intern_correct": {
+          "nll": 0.4196224577617731,
+          "correctness_nll": 0.2792805051971126,
+          "wrong_content_nll": 0.1403419525646605,
+          "conditional_wrong_nll": 1.8188840472249705,
+          "wrong_label": 0.640625,
+          "accuracy": 0.9525,
+          "kappa": 0.3517467371099229
+        },
+        "intern_untrained": {
+          "nll": 0.6142086590204736,
+          "correctness_nll": 0.47843282860266023,
+          "wrong_content_nll": 0.13577583041781338,
+          "conditional_wrong_nll": 1.759705401219213,
+          "wrong_label": 0.5483870967741935,
+          "accuracy": 0.88875,
+          "kappa": 0.2244044344058891
+        }
+      },
+      "trajectories": {
+        "qwen_human": {
+          "untrained_human_validation_nll": 1.5626943111419678,
+          "epoch_validation_human_nll": [
+            1.243742823600769,
+            1.2089908123016357,
+            1.191013216972351
+          ],
+          "selected_epoch": 3,
+          "validation_only": true
+        },
+        "qwen_correct": {
+          "untrained_human_validation_nll": 1.5626943111419678,
+          "epoch_validation_human_nll": [
+            1.4403694868087769,
+            1.4104212522506714,
+            1.4001120328903198
+          ],
+          "selected_epoch": 3,
+          "validation_only": true
+        },
+        "intern_human": {
+          "untrained_human_validation_nll": 1.5455571413040161,
+          "epoch_validation_human_nll": [
+            1.2387340068817139,
+            1.2038841247558594,
+            1.1885381937026978
+          ],
+          "selected_epoch": 3,
+          "validation_only": true
+        },
+        "intern_correct": {
+          "untrained_human_validation_nll": 1.5455571413040161,
+          "epoch_validation_human_nll": [
+            1.4271517992019653,
+            1.3901270627975464,
+            1.3853384256362915
+          ],
+          "selected_epoch": 3,
+          "validation_only": true
+        }
+      },
+      "identity_max_absolute_error": 0.0,
+      "contrasts": {
+        "nll": {
+          "qwen_human_vs_correct": [
+            -0.09152761911102336,
+            -0.11546687165045069,
+            -0.06441989010737545
+          ],
+          "intern_human_vs_correct": [
+            -0.08211629836143347,
+            -0.10851561281716057,
+            -0.05055824975121713
+          ],
+          "start_difference": [
+            0.00076534888512797,
+            -0.005931734366529859,
+            0.0076528179427091106
+          ],
+          "decision_target_interaction": [
+            0.009411320749589891,
+            -0.0015230385948049833,
+            0.02059965389876561
+          ]
+        },
+        "kappa": {
+          "qwen_human_vs_correct": [
+            0.008727645955933061,
+            -0.06637686594810012,
+            0.07731666898010155
+          ],
+          "intern_human_vs_correct": [
+            0.06067525066919993,
+            -0.011841454855286027,
+            0.13323539011242233
+          ],
+          "start_difference": [
+            0.020089941245856058,
+            -0.010818115995895647,
+            0.05833862497978876
+          ],
+          "decision_target_interaction": [
+            0.05194760471326687,
+            0.0006314859882133738,
+            0.11799251655453083
+          ]
+        },
+        "wrong_label": {
+          "qwen_human_vs_correct": [
+            0.09131205673758869,
+            -0.03402990272534204,
+            0.22142741101175625
+          ],
+          "intern_human_vs_correct": [
+            0.06990131578947367,
+            -0.04345576371834628,
+            0.19811180343817697
+          ],
+          "start_difference": [
+            0.002192982456140302,
+            -0.03719405127617602,
+            0.043991586280189746
+          ],
+          "decision_target_interaction": [
+            -0.021410740948115015,
+            -0.12366658064617332,
+            0.0709993535660559
+          ]
+        },
+        "accuracy": {
+          "qwen_human_vs_correct": [
+            0.0012500000000000844,
+            -0.011249999999999982,
+            0.01375000000000004
+          ],
+          "intern_human_vs_correct": [
+            -0.0025000000000000577,
+            -0.01375000000000004,
+            0.008750000000000036
+          ],
+          "start_difference": [
+            -0.0012500000000000844,
+            -0.008750000000000036,
+            0.006249999999999978
+          ],
+          "decision_target_interaction": [
+            -0.003750000000000142,
+            -0.015000000000000013,
+            0.006250000000000089
+          ]
+        },
+        "correctness_nll": {
+          "qwen_human_vs_correct": [
+            -0.05613470603815229,
+            -0.08829862820495396,
+            -0.014545527904752067
+          ],
+          "intern_human_vs_correct": [
+            -0.04834185264373014,
+            -0.08146954793827571,
+            -0.006555488200508084
+          ],
+          "start_difference": [
+            0.0005355528291574041,
+            -0.005955297767468937,
+            0.0070713379156631
+          ],
+          "decision_target_interaction": [
+            0.00779285339442215,
+            -0.001151569737327797,
+            0.016329167561323497
+          ]
+        },
+        "wrong_content_nll": {
+          "qwen_human_vs_correct": [
+            -0.035392913072871054,
+            -0.05705609596385748,
+            -0.018317576004932813
+          ],
+          "intern_human_vs_correct": [
+            -0.033774445717703314,
+            -0.05180730370296868,
+            -0.01757993772507862
+          ],
+          "start_difference": [
+            0.00022979605597064912,
+            -0.0020153414688522417,
+            0.002318985908231992
+          ],
+          "decision_target_interaction": [
+            0.0016184673551677409,
+            -0.003183301768835882,
+            0.00800623040555956
+          ]
+        },
+        "conditional_wrong_nll": {
+          "qwen_human_vs_correct": [
+            -0.45870535357846887,
+            -0.5868707369164231,
+            -0.31200776087468085
+          ],
+          "intern_human_vs_correct": [
+            -0.4377294130313063,
+            -0.5770103274142871,
+            -0.30053299672559486
+          ],
+          "start_difference": [
+            0.0029782425902022958,
+            -0.024394117184943873,
+            0.032933817794239484
+          ],
+          "decision_target_interaction": [
+            0.020975940547162564,
+            -0.04775939944032202,
+            0.08267484096434567
+          ]
+        }
+      },
+      "reused_complete_seed0_draws": false
+    }
+  ]
+}

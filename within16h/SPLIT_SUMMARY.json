@@ -1,0 +1,20 @@
+{
+  "train": {
+    "images": 3840,
+    "sources": 960,
+    "trials": 23194,
+    "observers": 145
+  },
+  "val": {
+    "images": 480,
+    "sources": 120,
+    "trials": 2899,
+    "observers": 145
+  },
+  "test": {
+    "images": 480,
+    "sources": 120,
+    "trials": 2904,
+    "observers": 145
+  }
+}

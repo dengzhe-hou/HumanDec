@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "job_id": "39042",
+  "reports": 18,
+  "protocol_views": 36,
+  "unique_predictors": 180,
+  "calibration_fits": 360,
+  "modes": [
+    "source_only",
+    "target_temperature",
+    "target_temperature_bias"
+  ],
+  "bootstrap_draws": 2000,
+  "all_original_four_metrics": true,
+  "max_original_scalar_scorer_error": 6.217248937900877e-15,
+  "max_primary_vs_decomposition_nll_error": 1.354472090042691e-14,
+  "bootstrap_uncertainty": "Conditional on the fixed calibration sources and fitted parameters; source-cluster and observer resampling of test data",
+  "undefined_policy": "Null interval if any draw is undefined; no draw discarded",
+  "new_model_training": 0,
+  "new_gpu_allocations": 0,
+  "elapsed_seconds": 884.4723782045767
+}

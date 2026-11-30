@@ -1,0 +1,493 @@
+{
+  "protocol": "history/low-pass",
+  "prediction_unit": "trial",
+  "trials": 5078,
+  "stimuli": 1280,
+  "observers": 4,
+  "bootstrap": {
+    "draws": 2000,
+    "seed": 20261102
+  },
+  "accuracy_aggregation": "Mean of available observer-trial correctness within each image, then equal image mean; approved2026-11-08",
+  "coverage": {
+    "own_history": {
+      "metadata": {
+        "arm": "own_history",
+        "model": "qwen",
+        "fold": "low-pass",
+        "seed": 0,
+        "temperature": 1.0,
+        "selected_epoch": 2,
+        "calibration_source": "Source human validation",
+        "test_fitting": false,
+        "source_predictions": "human_train/results_history_formal_20261108/low-pass/qwen/own_history/seed0/test_predictions.pt"
+      },
+      "supplied_rows": 5078,
+      "scored_rows": 5078,
+      "unused_rows": 0
+    },
+    "no_history": {
+      "metadata": {
+        "arm": "no_history",
+        "model": "qwen",
+        "fold": "low-pass",
+        "seed": 0,
+        "temperature": 1.0,
+        "selected_epoch": 2,
+        "calibration_source": "Source human validation",
+        "test_fitting": false,
+        "source_predictions": "human_train/results_history_formal_20261108/low-pass/qwen/no_history/seed0/test_predictions.pt"
+      },
+      "supplied_rows": 5078,
+      "scored_rows": 5078,
+      "unused_rows": 0
+    },
+    "other_history": {
+      "metadata": {
+        "arm": "other_history",
+        "model": "qwen",
+        "fold": "low-pass",
+        "seed": 0,
+        "temperature": 1.0,
+        "selected_epoch": 2,
+        "calibration_source": "Source human validation",
+        "test_fitting": false,
+        "source_predictions": "human_train/results_history_formal_20261108/low-pass/qwen/other_history/seed0/test_predictions.pt"
+      },
+      "supplied_rows": 5078,
+      "scored_rows": 5078,
+      "unused_rows": 0
+    }
+  },
+  "arms": {
+    "own_history": {
+      "nll": {
+        "point": 1.467205910249083,
+        "ci95": [
+          1.4080635994075235,
+          1.5257845221072335
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.34483164688452433,
+        "ci95": [
+          0.2733849603280878,
+          0.4049625665479275
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.2211362248014661,
+        "ci95": [
+          0.18334649019107646,
+          0.26304027630032983
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.6031901041666666,
+        "ci95": [
+          0.5842431640625,
+          0.6232421875
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "no_history": {
+      "nll": {
+        "point": 1.4773224283856359,
+        "ci95": [
+          1.4154278651154468,
+          1.5390213429928785
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.32393247343048504,
+        "ci95": [
+          0.2513090063625253,
+          0.38486346422203543
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.2030211480362538,
+        "ci95": [
+          0.1723502649385987,
+          0.23518853911162685
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.59765625,
+        "ci95": [
+          0.5789010957077133,
+          0.61796875
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "other_history": {
+      "nll": {
+        "point": 1.481529756048243,
+        "ci95": [
+          1.4220818406585056,
+          1.540693786173508
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.3356611088286121,
+        "ci95": [
+          0.26636613519908825,
+          0.39329306949739395
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.21104294478527608,
+        "ci95": [
+          0.1773580258388326,
+          0.24871150541897966
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.6059895833333333,
+        "ci95": [
+          0.5863264973958333,
+          0.6259114583333333
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    }
+  },
+  "contrasts": {
+    "own_history__minus__no_history": {
+      "nll": {
+        "point": -0.010116518136552788,
+        "ci95": [
+          -0.01947465742188374,
+          -0.0009058872597241368
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.0208991734540393,
+        "ci95": [
+          -0.009497176938366861,
+          0.05632309986630676
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.018115076765212318,
+        "ci95": [
+          -0.009682776941267993,
+          0.046822637886786846
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": 0.00553385416666663,
+        "ci95": [
+          -0.005273643816021212,
+          0.01647460937499999
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    },
+    "own_history__minus__other_history": {
+      "nll": {
+        "point": -0.014323845799159907,
+        "ci95": [
+          -0.02124669422695083,
+          -0.007248409273446129
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "kappa": {
+        "point": 0.009170538055912225,
+        "ci95": [
+          -0.02013627261140112,
+          0.039547968694035526
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "wrong_label": {
+        "point": 0.010093280016190032,
+        "ci95": [
+          -0.011920816479191921,
+          0.03441018209296002
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      },
+      "accuracy": {
+        "point": -0.002799479166666674,
+        "ci95": [
+          -0.011345852895148667,
+          0.006249999999999978
+        ],
+        "bootstrap_draws": 2000,
+        "undefined_draws": 0
+      }
+    }
+  },
+  "undefined_policy": "Undefined point or any undefined bootstrap draw gives null; no invalid draws are dropped",
+  "analyzed_at_jst": "2026-11-11T10:22:03.042465+09:00",
+  "model": "qwen",
+  "fold": "low-pass",
+  "seed": 0,
+  "sources": {
+    "own_history": {
+      "run_root": "human_train/runs_history_formal_20261108",
+      "selected_epoch": 2,
+      "temperature": 1.0,
+      "accepted_test_nll": 1.4672058820724487,
+      "point_nll_reconstruction": 1.4672058820724487,
+      "completed_jst": "2026-11-10T09:54:50.766315",
+      "gpu_jobs": [
+        "35162",
+        "35199",
+        "35240",
+        "35242",
+        "35248",
+        "35250",
+        "35252",
+        "35254",
+        "35256",
+        "35258",
+        "35260",
+        "35262",
+        "35265",
+        "35270",
+        "35284",
+        "35303",
+        "35348",
+        "35418",
+        "35510",
+        "35594",
+        "35627",
+        "35665",
+        "35995",
+        "36291",
+        "36299",
+        "36312",
+        "36320",
+        "36479",
+        "36714",
+        "36753",
+        "36767",
+        "36784",
+        "36808",
+        "36907",
+        "37213",
+        "37255",
+        "37274",
+        "37290",
+        "37345",
+        "37358",
+        "37385",
+        "37409",
+        "37423",
+        "37446",
+        "37465",
+        "37481",
+        "37497",
+        "37513",
+        "37528",
+        "37544",
+        "37560",
+        "37577",
+        "37597",
+        "37634",
+        "37651",
+        "37661",
+        "37667",
+        "37775"
+      ],
+      "native_profile": {
+        "label": "3g.40gb",
+        "gres": "gpu:nvidia_a100_80gb_pcie_3g.40gb:1",
+        "constraint": "ampere"
+      },
+      "total_updates": 26301,
+      "native_allocation_seconds": 102984
+    },
+    "no_history": {
+      "run_root": "human_train/runs_history_parallel_20261108/no_history",
+      "selected_epoch": 2,
+      "temperature": 1.0,
+      "accepted_test_nll": 1.4773223400115967,
+      "point_nll_reconstruction": 1.4773224592208862,
+      "completed_jst": "2026-11-09T23:13:13.967025",
+      "gpu_jobs": [
+        "35645",
+        "35983",
+        "35991",
+        "36287",
+        "36293",
+        "36295",
+        "36301",
+        "36307",
+        "36314",
+        "36316",
+        "36322",
+        "36468",
+        "36544",
+        "36705",
+        "36732",
+        "36751",
+        "36762",
+        "36768",
+        "36775",
+        "36778",
+        "36786",
+        "36794",
+        "36819",
+        "36904",
+        "36933",
+        "37211",
+        "37230",
+        "37258",
+        "37267",
+        "37278",
+        "37295",
+        "37314",
+        "37335",
+        "37348",
+        "37355",
+        "37360",
+        "37377",
+        "37388",
+        "37391",
+        "37407",
+        "37413",
+        "37421",
+        "37425",
+        "37448",
+        "37460",
+        "37467",
+        "37471",
+        "37483",
+        "37493",
+        "37504",
+        "37511",
+        "37520",
+        "37526",
+        "37540",
+        "37547",
+        "37555",
+        "37558",
+        "37566"
+      ],
+      "native_profile": {
+        "label": "3g.40gb",
+        "gres": "gpu:nvidia_a100_80gb_pcie_3g.40gb:1",
+        "constraint": "ampere"
+      },
+      "total_updates": 26301,
+      "native_allocation_seconds": 50647
+    },
+    "other_history": {
+      "run_root": "human_train/runs_history_parallel_20261108/other_history",
+      "selected_epoch": 2,
+      "temperature": 1.0,
+      "accepted_test_nll": 1.4815295934677124,
+      "point_nll_reconstruction": 1.481529712677002,
+      "completed_jst": "2026-11-11T07:58:22.454878",
+      "gpu_jobs": [
+        "35647",
+        "35993",
+        "36289",
+        "36297",
+        "36309",
+        "36318",
+        "36472",
+        "36707",
+        "36747",
+        "36765",
+        "36781",
+        "36797",
+        "36896",
+        "37203",
+        "37243",
+        "37269",
+        "37293",
+        "37329",
+        "37342",
+        "37372",
+        "37399",
+        "37418",
+        "37427",
+        "37457",
+        "37469",
+        "37485",
+        "37506",
+        "37518",
+        "37538",
+        "37550",
+        "37570",
+        "37581",
+        "37617",
+        "37635",
+        "37649",
+        "37663",
+        "37671",
+        "37673",
+        "37777",
+        "37783",
+        "37794",
+        "37833",
+        "38548",
+        "38575",
+        "38595",
+        "38598",
+        "38602",
+        "38606",
+        "38609",
+        "38613",
+        "38625",
+        "38636",
+        "38648",
+        "38654",
+        "38656",
+        "38658",
+        "38660",
+        "38662"
+      ],
+      "native_profile": {
+        "label": "3g.40gb",
+        "gres": "gpu:nvidia_a100_80gb_pcie_3g.40gb:1",
+        "constraint": "ampere"
+      },
+      "total_updates": 26301,
+      "native_allocation_seconds": 102180
+    }
+  },
+  "new_gpu_used": false,
+  "new_training_fits": 0,
+  "total_training_allocation_slice_hours": 71.0586111111111,
+  "comparison_direction": "left minus right",
+  "scope": "One Qwen checkpoint, low-pass held-out fold, seed0. Does not estimate decision-posttraining effects or across-seed variation."
+}

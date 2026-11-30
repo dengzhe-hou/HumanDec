@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "version": "0.3.0",
+  "original_catalog_cases": 846,
+  "new_cases": 504,
+  "catalog_cases": 1350,
+  "protocols": 12,
+  "visual_protocols": 9,
+  "visual_configurations": 54,
+  "weight_states": 76,
+  "visual_cases": 756,
+  "four_metric_point_fields": 3024,
+  "arm_rows": 3024,
+  "contrast_rows": 14976,
+  "original_paired_fields_checked": 44928,
+  "max_original_draw_error": 0.0,
+  "full_interval_api_checks": [
+    {
+      "protocol": "internal/low-pass",
+      "pair": "qwen/intern",
+      "seed": 0,
+      "bootstrap_draws": 2000
+    },
+    {
+      "protocol": "external/low-pass/full",
+      "pair": "qwen/intern",
+      "seed": 0,
+      "bootstrap_draws": 2000
+    },
+    {
+      "protocol": "external/low-pass/source_nonoverlap",
+      "pair": "lfm/d1",
+      "seed": 0,
+      "bootstrap_draws": 2000
+    }
+  ],
+  "semantic_requests_checked": 161904,
+  "production_hook_source_equal": true,
+  "no_new_training": true,
+  "no_new_gpu": true,
+  "no_downloads": true,
+  "paid_points": 0,
+  "public_release": false,
+  "seconds": 88.72409200668335
+}
