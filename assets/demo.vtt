@@ -1,10 +1,16 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:07.000
-HumanDec matches visual inputs and model readouts.
+00:00:00.000 --> 00:00:05.000
+HumanDec compares matched checkpoints and training targets on human visual choices.
 
-00:00:07.000 --> 00:00:14.000
-Compare training targets in one fixed experiment.
+00:00:05.000 --> 00:00:10.400
+Read the leaderboard on one fixed protocol and seed.
 
-00:00:14.000 --> 00:00:21.000
-Follow the same scoring protocol for your own predictions.
+00:00:10.400 --> 00:00:17.000
+Switch to correct-label training and compare overall NLL on the same test images.
+
+00:00:17.000 --> 00:00:25.000
+Overall NLL and matching the exact wrong choice measure different outcomes.
+
+00:00:25.000 --> 00:00:36.000
+Replay the matched source comparison from saved predictions. The report keeps all four metrics.

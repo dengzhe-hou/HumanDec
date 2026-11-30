@@ -88,9 +88,9 @@ function renderCommunity() {
     addCell(row, entry.seed == null ? "Shared" : String(entry.seed));
     for (const key of metricKeys) addCell(row, metric(entry.metrics[key], key), "num");
     const link = document.createElement("a");
-    link.href = entry.report_path?.startsWith("community/")
+    link.href = entry.report_path?.startsWith("docs/community/")
       ? repoUrl + "/blob/main/" + entry.report_path.split("/").map(encodeURIComponent).join("/")
-      : repoUrl + "/tree/main/community";
+      : repoUrl + "/tree/main/docs/community";
     link.textContent = "Submission";
     addCell(row, "").append(link);
     body.append(row);
@@ -189,14 +189,14 @@ function downloadCsv() {
 
 async function loadCommunity() {
   try {
-    const response = await fetch("https://raw.githubusercontent.com/dengzhe-hou/HumanDec/main/community/results.json");
+    const response = await fetch("https://raw.githubusercontent.com/dengzhe-hou/HumanDec/main/docs/community/results.json");
     if (!response.ok) throw new Error("HTTP " + response.status);
     community = (await response.json()).entries;
     renderCommunity();
   } catch (error) {
     byId("community-status").textContent = "Browse the community index on GitHub.";
     const link = document.createElement("a");
-    link.href = repoUrl + "/tree/main/community";
+    link.href = repoUrl + "/tree/main/docs/community";
     link.textContent = " Community index";
     byId("community-status").append(link);
     console.warn("Could not load community contributions", error);
