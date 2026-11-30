@@ -1,27 +1,44 @@
 <div align="center">
 
-<h1>HumanDec</h1>
-
-<h3>Are System One Decision Models Better Predictors of Human Visual Choices?</h3>
-
-<p>Dengzhe Hou · Tohoku University</p>
+<h1>
+  <img src="https://dengzhe-hou.github.io/HumanDec/assets/readme-title.png" width="56%" alt="HumanDec"><br>
+  <sub>Predicting human visual choices</sub>
+</h1>
 
 <p>
-  <a href="https://dengzhe-hou.github.io/HumanDec/#demo">Demo</a> ·
-  <a href="https://dengzhe-hou.github.io/HumanDec/#results">Leaderboard</a> ·
-  <a href="website/assets/HumanDec.pdf">Paper</a> ·
-  <a href="https://dengzhe-hou.github.io/HumanDec/"><img src="website/assets/icons/homepage.svg" width="16" alt=""> Project page</a> ·
-  <a href="https://huggingface.co/datasets/dengzhe-hou/HumanDec"><img src="website/assets/icons/huggingface.svg" width="16" alt=""> Dataset</a> ·
-  <a href="LICENSE">MIT code</a>
+  <a href="LICENSE"><img alt="MIT software license" src="https://img.shields.io/badge/License-MIT-335a91"></a>
+  <a href="https://dengzhe-hou.github.io/HumanDec/assets/HumanDec.pdf"><img alt="Read the paper PDF" src="https://img.shields.io/badge/Paper-PDF-a4414d"></a>
+  <a href="https://dengzhe-hou.github.io/HumanDec/"><img alt="HumanDec project homepage" src="https://img.shields.io/badge/HumanDec-Project_page-335a91"></a>
+  <a href="https://dengzhe-hou.github.io/HumanDec/#results"><img alt="HumanDec Leaderboard" src="https://img.shields.io/badge/Leaderboard-Results-377251"></a>
+  <a href="https://huggingface.co/datasets/dengzhe-hou/HumanDec"><img alt="Hugging Face dataset" src="https://img.shields.io/badge/Hugging_Face-Dataset-ffd21e?logo=huggingface"></a>
 </p>
 
-<p><strong>Evaluate how well decision models predict the choices and misidentifications people make when images are degraded.</strong></p>
+<p><strong>Compare which models predict people's choices and mistakes on the same degraded images.</strong></p>
 
-<a href="https://dengzhe-hou.github.io/HumanDec/#demo">
-  <img src="website/assets/framework_overview.png" width="870" alt="HumanDec evaluation: source holdouts, matched adaptation and independent visual-choice testing">
-</a>
+<table>
+<tr><td width="720">
+  <a href="https://dengzhe-hou.github.io/HumanDec/#demo">
+    <img src="https://dengzhe-hou.github.io/HumanDec/assets/demo-poster.png" width="720" alt="Play the 36-second HumanDec walkthrough">
+  </a>
+</td></tr>
+</table>
+
+<p><a href="https://dengzhe-hou.github.io/HumanDec/#demo">Watch the 36-second walkthrough</a></p>
 
 </div>
+
+> **HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?**<br>
+> Dengzhe Hou<br>
+> Tohoku University
+
+---
+
+## Updates
+
+- **December 1, 2026** · Added the live leaderboard walkthrough and organized the public repository.
+- **November 30, 2026** · Released the evaluation suite, source-linked dataset and project homepage.
+
+---
 
 ## Highlights
 
@@ -29,9 +46,30 @@
 - **After adaptation.** Training both checkpoints on human choices reduces or reverses the relative advantage in 16 of 18 paired contrasts. One change goes the other way and one interval contains zero.
 - **Transfer depends on what is measured.** On source-nonoverlapping ImageNet16H, 29 of 36 intervals for overall NLL favor correct-label training and seven contain zero. When observers choose a wrong category, human-choice training matches that specific choice 2.15–2.71 percentage points more often across the three source holdouts.
 
-## Contents
+---
 
-[Benchmark](#benchmark) · [Quick start](#quick-start) · [Model integration](#model-integration) · [Results](#results) · [Contributing](#contributing) · [Citation](#citation)
+## Table of contents
+
+- [Introduction](#introduction)
+- [Benchmark](#benchmark)
+- [Quick start](#quick-start)
+- [Model integration](#model-integration)
+- [Results](#results)
+- [Repository layout](#repository-layout)
+- [Contributing](#contributing)
+- [Citation](#citation)
+
+---
+
+## Introduction
+
+HumanDec asks which checkpoints most closely predict human visual choices before and after fine-tuning. The same scoring protocol compares human-choice and correct-label training on source holdouts and on ImageNet16H. The [project homepage](https://dengzhe-hou.github.io/HumanDec/) lets you switch the training target and inspect scores for one fixed evaluation at a time.
+
+<div align="center">
+  <img src="https://dengzhe-hou.github.io/HumanDec/assets/framework_overview.png" width="92%" alt="Source-separated holdouts, matched fine-tuning and external transfer evaluation">
+</div>
+
+---
 
 ## Benchmark
 
@@ -87,7 +125,21 @@ python -m hudec --bundle bundle score \
 
 [Browse the leaderboard and full results](https://dengzhe-hou.github.io/HumanDec/#results) by protocol, model and seed. Sort reference point estimates within a selected evaluation. The [paired comparison reports](bundle/references/) retain the formal intervals.
 
-The [additional within-ImageNet16H control](within16h/) supports lower NLL with human supervision in 10 of 12 paired intervals. The other two include zero. Its reported outcomes are NLL, accuracy and wrong-category agreement.
+The [additional within-ImageNet16H control](bundle/within16h/) supports lower NLL with human supervision in 10 of 12 paired intervals. The other two include zero. Its reported outcomes are NLL, accuracy and wrong-category agreement.
+
+## Repository layout
+
+| Folder | What it contains |
+| --- | --- |
+| [bundle](bundle/) | Fixed splits, reference predictions, full results and the [within-ImageNet16H control](bundle/within16h/) |
+| [hudec](hudec/) | Evaluator and scoring commands |
+| [examples](examples/) | Model adapters, prediction formats and replay commands |
+| [tools](tools/) | Upstream data import and contribution packaging |
+| [docs](docs/) | Source notices and the reviewed community results index |
+
+The [website branch](https://github.com/dengzhe-hou/HumanDec/tree/gh-pages) serves the project homepage and hosts the paper and demo assets.
+
+---
 
 ## Contributing
 

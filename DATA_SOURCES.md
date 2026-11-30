@@ -25,7 +25,7 @@ python -m hudec --bundle bundle baseline \
   --case common-selection/external/low-pass/source_nonoverlap/qwen_correct-seed0 \
   --output results/replay_external.json
 
-python examples/replay_within16h.py --root within16h --output results/replay_within16h.json
+python examples/replay_within16h.py --root bundle/within16h --output results/replay_within16h.json
 ~~~
 
-The baseline commands retain all four metrics. The within-ImageNet16H reporting command displays the three measures reported for that control in the paper. The original four-metric numerical records are preserved in `within16h/`. Add `--point-only` for a quick check with no intervals.
+The baseline commands retain all four metrics. The within-ImageNet16H reporting command displays the three measures reported for that control in the paper. The original four-metric numerical records are preserved in `bundle/within16h/`. Add `--point-only` for a quick check with no intervals.

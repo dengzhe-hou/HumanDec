@@ -103,7 +103,9 @@ def main():
         if len(trials) != 28997 or len(observers) != 145:
             raise ValueError(f"Expected 28,997 ImageNet16H responses and 145 observers, got {len(trials)} and {len(observers)}")
         core_items = write_dataset(core, "imagenet16h", items, trials, categories)
-        within = root / "within16h/scoring_bundle"
+        within = core / "within16h/scoring_bundle"
+        if not within.is_dir():
+            within = root / "within16h/scoring_bundle"
         within_items = read_jsonl(within / "indices/items.jsonl")
         within_trials = []
         for row in trials:

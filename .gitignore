@@ -3,3 +3,8 @@ __pycache__/
 .cache/
 build/
 results/replay*.json
+
+/bundle/items/
+/bundle/trials/
+/bundle/within16h/scoring_bundle/items/
+/bundle/within16h/scoring_bundle/trials/
