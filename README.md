@@ -1,37 +1,52 @@
-# HumanDec
+<div align="center">
 
-### HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?
+<h1>HumanDec</h1>
 
-Dengzhe Hou · Tohoku University
+<h3>Are System One Decision Models Better Predictors of Human Visual Choices?</h3>
 
-[Paper PDF](website/assets/HumanDec.pdf) · <a href="https://dengzhe-hou.github.io/HumanDec/"><img src="website/assets/icons/homepage.svg" width="15" alt=""> Project homepage</a> · <a href="https://huggingface.co/datasets/dengzhe-hou/HumanDec"><img src="website/assets/icons/huggingface.svg" width="15" alt=""> Hugging Face</a> · [Protocol](PROTOCOL.md)
+<p>Dengzhe Hou · Tohoku University</p>
 
-HumanDec separates the starting performance of a decision checkpoint, the benefit of human-choice supervision and transfer to another visual experiment. It provides matched checkpoint comparisons, fixed source-separated splits, reference predictions and scoring.
+<p>
+  <a href="https://dengzhe-hou.github.io/HumanDec/#demo">Demo</a> ·
+  <a href="https://dengzhe-hou.github.io/HumanDec/#results">Leaderboard</a> ·
+  <a href="website/assets/HumanDec.pdf">Paper</a> ·
+  <a href="https://dengzhe-hou.github.io/HumanDec/"><img src="website/assets/icons/homepage.svg" width="16" alt=""> Project page</a> ·
+  <a href="https://huggingface.co/datasets/dengzhe-hou/HumanDec"><img src="website/assets/icons/huggingface.svg" width="16" alt=""> Dataset</a> ·
+  <a href="LICENSE">MIT code</a>
+</p>
 
-HumanDec provides a source-linked release of the evaluation suite and its reference results.
+<p><strong>Evaluate how well decision models predict the choices and misidentifications people make when images are degraded.</strong></p>
 
-## What the experiments ask
+<a href="https://dengzhe-hou.github.io/HumanDec/#demo">
+  <img src="website/assets/framework_overview.png" width="870" alt="HumanDec evaluation: source holdouts, matched adaptation and independent visual-choice testing">
+</a>
 
-| Question | Matched comparison | Evidence |
+</div>
+
+## Highlights
+
+- **Starting advantage.** The calibrated decision checkpoints have lower external human-choice NLL in all six starting settings.
+- **After adaptation.** Training both checkpoints on human choices reduces or reverses the relative advantage in 16 of 18 paired contrasts. One change goes the other way and one interval contains zero.
+- **Transfer depends on what is measured.** On source-nonoverlapping ImageNet16H, 29 of 36 intervals for overall NLL favor correct-label training and seven contain zero. When observers choose a wrong category, human-choice training matches that specific choice 2.15–2.71 percentage points more often across the three source holdouts.
+
+## Contents
+
+[Benchmark](#benchmark) · [Quick start](#quick-start) · [Model integration](#model-integration) · [Results](#results) · [Contributing](#contributing) · [Citation](#citation)
+
+## Benchmark
+
+| Evaluation | Source | What it tests |
 | --- | --- | --- |
-| Which checkpoint starts closer to human choices? | Qwen3.5-4B / Intern-Decision-4B and LFM2.5-VL-3B / d1-3B | Before adaptation, with source-validation temperature calibration |
-| Does human supervision add information? | Human choices against correct labels, class averages, teacher targets and shuffled human targets | Source-separated low-pass, uniform-noise and sketch holdouts |
-| Does the benefit transfer? | Source-selected models and temperatures on ImageNet16H | Full and source-nonoverlapping external views |
+| Source holdouts | model-vs-human | Generalization to held-out low-pass, uniform-noise and sketch images, with original image sources separated |
+| External transfer | ImageNet16H | Source-selected checkpoints and temperatures on the full and source-nonoverlapping external views |
+| Within-experiment comparison | ImageNet16H | Human versus correct-label supervision with 3,840 training, 480 validation and 480 test images |
+| Observer history | model-vs-human | Own, other and no-history predictions on matched target trials |
 
-## Main findings
-
-- Under source-validation temperature calibration, decision checkpoints have lower external human-choice NLL in all six starting-gap settings.
-- Human-choice adaptation reduces or reverses this relative advantage in 16 of 18 directly paired contrasts. One shift is opposite and one contains zero.
-- Human labels carry image-specific information beyond the tested alternatives. Under common selection, 31 of 36 source-test NLL intervals favor human supervision and five contain zero.
-- This supervision benefit transfers incompletely. On source-nonoverlapping external data, 29 of 36 NLL intervals favor correct-label training and seven contain zero.
-
-These are related configurations, not independent experiments. Calibration can change starting rankings. A smaller decision-minus-base gap does not necessarily mean the decision checkpoint itself deteriorated.
-
-![Paired starting gaps, adapted gaps and changes](website/assets/decision_before_after.png)
+The core suite contains 12 protocols and 1,506 cached reference cases. The separate ImageNet16H control contains 24 fits and four unadapted references. The two model pairs are Qwen3.5-4B with Intern-Decision-4B and LFM2.5-VL-3B with d1-3B. Each model outputs probabilities for the same 16 object categories. [Protocol and metrics](PROTOCOL.md) · [Data sources](DATA_SOURCES.md)
 
 ## Quick start
 
-Saved-prediction scoring needs Python 3.10 or newer and NumPy. It uses the original study responses. See [data access and reproduction](DATA_ACCESS.md) for the import step before calculating scores.
+Install Python 3.10+ and list the fixed protocols. Listing works with the source-linked release alone.
 
 ~~~sh
 git clone https://github.com/dengzhe-hou/HumanDec.git
@@ -40,7 +55,7 @@ python -m pip install .
 python -m hudec --bundle bundle list
 ~~~
 
-After importing the study responses, run
+To replay scores, follow [the upstream data import steps](DATA_ACCESS.md) and run one matched comparison on CPU.
 
 ~~~sh
 python -m hudec --bundle bundle baseline \
@@ -49,66 +64,46 @@ python -m hudec --bundle bundle baseline \
   --output results/replay.json
 ~~~
 
-The full command reports human-choice NLL, error consistency κ, wrong-category agreement and image-equal accuracy with the fixed 2,000 paired resampling draws. For a fast point-estimate check, add --point-only. This fast check does not replace the formal intervals.
+Open `results/replay.json` to inspect NLL, error consistency, wrong-category agreement, accuracy and the paired intervals. `--point-only` gives a fast check of the point estimates. Run the full command for the fixed 2,000 draws.
 
-## Use your own model
+## Model integration
 
-[The integration example](examples/NEW_MODEL.md) takes a function returning 16-category raw scores, calibrates on source validation and saves order-averaged probabilities. [Prediction format](examples/PREDICTIONS.md) documents normalized log probabilities and category order.
+| Start from | Entry point |
+| --- | --- |
+| Saved 16-class probabilities | [Validate the prediction format](examples/PREDICTIONS.md) and run `score` |
+| Two option orders of raw scores | [Replay a working adapter example](examples/NEW_MODEL.md) and fit temperature on source validation |
+| Qwen3.5 or Intern-Decision weights already available locally | [Use the native adapter](examples/qwen_adapter.py) with the same prompt and option readout |
+| An existing lmms-eval log | [Convert the option log-likelihoods](INTEGRATION.md#lmms-eval-日志转换) |
+| Base and decision checkpoints before and after fine-tuning | [Run the matched checkpoint workflow](examples/DECISION_WORKFLOW.md) |
 
 ~~~sh
 python -m hudec --bundle bundle score \
-  --protocol external/low-pass/source_nonoverlap \
-  --prediction my_model=predictions.npz \
-  --output results/my_model.json
+  --protocol internal/low-pass \
+  --prediction my-model=predictions.npz \
+  --output results/my-model.json
 ~~~
 
-[The decision workflow](examples/DECISION_WORKFLOW.md) compares four saved predictions from the base and decision checkpoints before and after adaptation. [Visual-input controls](examples/VISUAL_INPUTS.md), [training checks](examples/TRAINING_CHECKS.md) and [connector checks](examples/CONNECTOR_CHECKS.md) provide the additional matched comparisons.
+## Results
 
-## What is included
+[Browse the leaderboard and full results](https://dengzhe-hou.github.io/HumanDec/#results) by protocol, model and seed. Sort reference point estimates within a selected evaluation. The [paired comparison reports](bundle/references/) retain the formal intervals.
 
-| Material | Scope |
-| --- | --- |
-| Core suite 0.4.4 | 12 protocols and 1,506 cached scoring cases |
-| Main group-level training | 126 fits, with all tested supervision targets and three seeds |
-| Training-setting checks | 32 factorial configurations and 16 repetitions |
-| Connector control | Eight fits and 24 reference scoring cases |
-| Trained observer history | Three complete fits on the same 5,078 target trials |
-| New within-ImageNet16H control | 24 fits, four unadapted references and a separate source split |
+The [additional within-ImageNet16H control](within16h/) supports lower NLL with human supervision in 10 of 12 paired intervals. The other two include zero. Its reported outcomes are NLL, accuracy and wrong-category agreement.
 
-Cached cases, training fits and evaluation protocols are different counts. The original core catalog remains unchanged.
+## Contributing
 
-## New within-ImageNet16H control
-
-The arXiv preparation adds four checkpoints × two targets × three seeds, trained for three complete epochs. The split contains 3,840 training, 480 validation and 480 test images, with each original source and its four phase variants kept together.
-
-Human supervision has lower NLL in 10 of 12 paired intervals and two contain zero. The directly paired change in the decision-minus-base NLL gap is positive in 11 of 12 intervals and one contains zero. After human-choice adaptation all six final NLL-gap intervals contain zero, which does not establish equivalence.
-
-All 12 human-minus-correct-label accuracy intervals and all 12 wrong-category-agreement intervals contain zero. This control reports NLL, accuracy and wrong-category agreement. Per-observer-condition groups have a median of five test trials, and source resampling shifts the per-group κ distribution away from its point estimate. Its κ records are retained unchanged in the raw numerical files but are not reported.
-
-[All within-experiment numerical records](within16h/) and [the paper](website/assets/HumanDec.pdf) retain every model, target and seed. The new control is separate from the 12-protocol, 1,506-case core catalog.
-
-## Project page and Hugging Face
-
-The [project homepage](https://dengzhe-hou.github.io/HumanDec/) provides the paper and a filterable results table. The [Hugging Face dataset](https://huggingface.co/datasets/dengzhe-hou/HumanDec) hosts the source-linked release and dataset card.
-
-## Data sources
-
-The suite uses model-vs-human and ImageNet16H. It is not a newly collected human dataset. Source identifiers, protocols and notices remain attributed to their original studies. Stimulus images and model weights are not distributed in this package. See [data sources](DATA_SOURCES.md) and [source notices](source_notices/).
+Use the [contribution guide](CONTRIBUTING.md) to add a model result, share an adapter, report a problem or propose a protocol. The guide includes a CPU replay, a result packaging command and the review requirements. [Open an issue](https://github.com/dengzhe-hou/HumanDec/issues/new/choose)
 
 ## Citation
 
 ~~~bibtex
-@unpublished{hou2026hudec,
-  title = {HumanDec: Are System One Decision Models Better Predictors of Human Visual Choices?},
+@unpublished{hou2026humandec,
+  title = {{HumanDec}: Are System One Decision Models Better Predictors of Human Visual Choices?},
   author = {Hou, Dengzhe},
-  year = {2026}
+  year = {2026},
+  url = {https://dengzhe-hou.github.io/HumanDec/}
 }
 ~~~
 
-[CITATION.cff](CITATION.cff) provides repository metadata.
+[Download BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [MIT software license](LICENSE)
 
-## License
-
-The [MIT License](LICENSE) applies to HumanDec's original software. The paper and third-party materials retain their respective terms.
-
-The [upstream data access notes](DATA_ACCESS.md) identify the original study sources.
+Cite the [original behavioral studies](DATA_SOURCES.md) when using their data.

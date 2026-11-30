@@ -1,0 +1,24 @@
+name: Propose an evaluation protocol
+description: Suggest a new behavioral comparison or a fixed evaluation fold.
+title: "[Protocol] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question and matched comparison
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data source, access terms and split
+      description: Link to the upstream study or dataset and explain how shared original images are handled.
+    validations:
+      required: true
+  - type: textarea
+    id: evaluation
+    attributes:
+      label: Prediction unit and evaluation recipe
+      description: Specify the model output, desired comparisons and the expected report.
+    validations:
+      required: true

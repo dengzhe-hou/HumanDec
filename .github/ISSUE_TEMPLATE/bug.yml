@@ -1,0 +1,25 @@
+name: Report a problem
+description: Report a reproducible problem with the HumanDec evaluator, data access, or published results.
+title: "[Bug] "
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Affected component and version
+      placeholder: "Example: HumanDec 0.4.4, internal/low-pass scoring"
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Include the command and public inputs.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed result
+    validations:
+      required: true

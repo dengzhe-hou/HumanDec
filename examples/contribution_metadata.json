@@ -1,0 +1,14 @@
+{
+  "model": "Qwen3.5-4B",
+  "revision": "HumanDec-0.4.4-reference",
+  "protocol": "internal/low-pass",
+  "supervision": "human",
+  "seed": 0,
+  "arm": "human",
+  "metrics": {
+    "nll": 1.4807264371489992,
+    "kappa": 0.33690015223038183,
+    "wrong_label": 0.20815581253804016,
+    "accuracy": 0.5984375
+  }
+}
