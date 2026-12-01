@@ -7,7 +7,7 @@
 
 <p>
   <a href="LICENSE"><img alt="MIT software license" src="https://img.shields.io/badge/License-MIT-335a91"></a>
-  <a href="https://dengzhe-hou.github.io/HumanDec/assets/HumanDec.pdf"><img alt="Read the paper PDF" src="https://img.shields.io/badge/Paper-PDF-a4414d"></a>
+  <a href="https://arxiv.org/abs/2611.41675"><img alt="HumanDec preprint on arXiv" src="https://img.shields.io/badge/arXiv-2611.41675-a4414d?logo=arxiv"></a>
   <a href="https://dengzhe-hou.github.io/HumanDec/"><img alt="HumanDec project homepage" src="https://img.shields.io/badge/HumanDec-Project_page-335a91"></a>
   <a href="https://dengzhe-hou.github.io/HumanDec/#results"><img alt="HumanDec Leaderboard" src="https://img.shields.io/badge/Leaderboard-Results-377251"></a>
   <a href="https://huggingface.co/datasets/dengzhe-hou/HumanDec"><img alt="Hugging Face dataset" src="https://img.shields.io/badge/Hugging_Face-Dataset-ffd21e?logo=huggingface"></a>
@@ -35,7 +35,7 @@
 
 ## Updates
 
-- **December 1, 2026** · Added the live leaderboard walkthrough and organized the public repository.
+- **December 1, 2026** · Published the [arXiv preprint](https://arxiv.org/abs/2611.41675). Added the live leaderboard walkthrough and organized the public repository.
 - **November 30, 2026** · Released the evaluation suite, source-linked dataset and project homepage.
 
 ---
@@ -148,11 +148,14 @@ Use the [contribution guide](CONTRIBUTING.md) to add a model result, share an ad
 ## Citation
 
 ~~~bibtex
-@unpublished{hou2026humandec,
+@misc{hou2026humandec,
   title = {{HumanDec}: Are System One Decision Models Better Predictors of Human Visual Choices?},
   author = {Hou, Dengzhe},
   year = {2026},
-  url = {https://dengzhe-hou.github.io/HumanDec/}
+  eprint = {2611.41675},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2611.41675}
 }
 ~~~
 

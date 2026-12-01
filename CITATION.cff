@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the HumanDec manuscript when using this evaluation suite."
+message: "Please cite the HumanDec arXiv preprint when using this evaluation suite."
 type: software
 title: "HumanDec human visual-choice evaluation suite"
 version: 0.4.4
@@ -13,3 +13,4 @@ preferred-citation:
     - family-names: Hou
       given-names: Dengzhe
   year: 2026
+  url: "https://arxiv.org/abs/2611.41675"
