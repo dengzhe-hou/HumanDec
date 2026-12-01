@@ -2,7 +2,7 @@
 
 > HumanDec evaluates human visual-choice prediction for matched base and decision checkpoints before and after adaptation.
 
-- [Paper PDF](https://dengzhe-hou.github.io/HumanDec/assets/HumanDec.pdf): Preprint with methods, findings, and appendix.
+- [arXiv preprint](https://arxiv.org/abs/2611.41675) · [Paper PDF](https://arxiv.org/pdf/2611.41675): Preprint with methods, findings, and appendix.
 - [Benchmark and evaluation](https://github.com/dengzhe-hou/HumanDec/blob/main/PROTOCOL.md): Fixed evaluation protocols and metric definitions.
 - [Reference results](https://dengzhe-hou.github.io/HumanDec/#results): Filterable scores with a CSV export.
 - [Data access](https://github.com/dengzhe-hou/HumanDec/blob/main/DATA_ACCESS.md): Source-linked reconstruction from the original studies.
