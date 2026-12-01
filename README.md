@@ -18,12 +18,12 @@
 <table>
 <tr><td width="720">
   <a href="https://dengzhe-hou.github.io/HumanDec/#demo">
-    <img src="https://dengzhe-hou.github.io/HumanDec/assets/demo-poster.png" width="720" alt="Play the 36-second HumanDec walkthrough">
+    <img src="https://dengzhe-hou.github.io/HumanDec/assets/demo-poster.png" width="720" alt="Play the 42-second HumanDec walkthrough">
   </a>
 </td></tr>
 </table>
 
-<p><a href="https://dengzhe-hou.github.io/HumanDec/#demo">Watch the 36-second walkthrough</a></p>
+<p><a href="https://dengzhe-hou.github.io/HumanDec/#demo">Watch the 42-second walkthrough</a></p>
 
 </div>
 
@@ -143,7 +143,7 @@ The [website branch](https://github.com/dengzhe-hou/HumanDec/tree/gh-pages) serv
 
 ## Contributing
 
-Use the [contribution guide](CONTRIBUTING.md) to add a model result, share an adapter, report a problem or propose a protocol. The guide includes a CPU replay, a result packaging command and the review requirements. [Open an issue](https://github.com/dengzhe-hou/HumanDec/issues/new/choose)
+Use the [contribution guide](CONTRIBUTING.md) to add a model result, share an adapter, report a problem or propose a protocol. The guide includes a CPU replay, result packaging and review requirements. Use the [new task template](examples/NEW_PROTOCOL.md) to prepare and score your own visual-choice protocol. [Open an issue](https://github.com/dengzhe-hou/HumanDec/issues/new/choose)
 
 ## Citation
 

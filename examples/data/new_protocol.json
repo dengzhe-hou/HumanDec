@@ -1,0 +1,129 @@
+{
+  "resampling_seed": 4,
+  "items": [
+    {
+      "id": "train-airplane",
+      "source_id": "train-a",
+      "category": "airplane",
+      "split": "train",
+      "condition": "clear",
+      "image_path": "train-airplane.png"
+    },
+    {
+      "id": "validation-bottle",
+      "source_id": "validation-b",
+      "category": "bottle",
+      "split": "validation",
+      "condition": "clear",
+      "image_path": "validation-bottle.png"
+    },
+    {
+      "id": "test-bear-noise",
+      "source_id": "test-a",
+      "category": "bear",
+      "split": "test",
+      "condition": "noise",
+      "image_path": "test-bear-noise.png"
+    },
+    {
+      "id": "test-bear-sketch",
+      "source_id": "test-a",
+      "category": "bear",
+      "split": "test",
+      "condition": "sketch",
+      "image_path": "test-bear-sketch.png"
+    },
+    {
+      "id": "test-car-noise",
+      "source_id": "test-b",
+      "category": "car",
+      "split": "test",
+      "condition": "noise",
+      "image_path": "test-car-noise.png"
+    },
+    {
+      "id": "test-bird-noise",
+      "source_id": "test-c",
+      "category": "bird",
+      "split": "test",
+      "condition": "noise",
+      "image_path": "test-bird-noise.png"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "synthetic-1",
+      "stimulus": "train-airplane",
+      "subj": "demo-a",
+      "response": "airplane"
+    },
+    {
+      "trial_id": "synthetic-2",
+      "stimulus": "validation-bottle",
+      "subj": "demo-a",
+      "response": "bottle"
+    },
+    {
+      "trial_id": "synthetic-3",
+      "stimulus": "test-bear-noise",
+      "subj": "demo-a",
+      "response": "dog"
+    },
+    {
+      "trial_id": "synthetic-4",
+      "stimulus": "test-bear-noise",
+      "subj": "demo-b",
+      "response": "dog"
+    },
+    {
+      "trial_id": "synthetic-5",
+      "stimulus": "test-bear-sketch",
+      "subj": "demo-a",
+      "response": "bear"
+    },
+    {
+      "trial_id": "synthetic-6",
+      "stimulus": "test-bear-sketch",
+      "subj": "demo-b",
+      "response": "cat"
+    },
+    {
+      "trial_id": "synthetic-7",
+      "stimulus": "test-car-noise",
+      "subj": "demo-a",
+      "response": "truck"
+    },
+    {
+      "trial_id": "synthetic-8",
+      "stimulus": "test-car-noise",
+      "subj": "demo-b",
+      "response": "car"
+    },
+    {
+      "trial_id": "synthetic-9",
+      "stimulus": "test-bird-noise",
+      "subj": "demo-a",
+      "response": "airplane"
+    },
+    {
+      "trial_id": "synthetic-10",
+      "stimulus": "test-bird-noise",
+      "subj": "demo-b",
+      "response": "bird"
+    }
+  ],
+  "synthetic_predictions": {
+    "human_like": {
+      "test-bear-noise": "dog",
+      "test-bear-sketch": "cat",
+      "test-car-noise": "truck",
+      "test-bird-noise": "bird"
+    },
+    "label_like": {
+      "test-bear-noise": "cat",
+      "test-bear-sketch": "bear",
+      "test-car-noise": "truck",
+      "test-bird-noise": "airplane"
+    }
+  }
+}

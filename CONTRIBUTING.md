@@ -8,7 +8,7 @@ Choose the entry that matches what you have. Use the published protocol and repo
 | A model or inference adapter | [New-model walkthrough](examples/NEW_MODEL.md) and [prediction format](examples/PREDICTIONS.md) |
 | An integration with an existing scoring log | [lmms-eval conversion](INTEGRATION.md) |
 | A problem with the evaluator or published result | [Report a problem](https://github.com/dengzhe-hou/HumanDec/issues/new?template=bug.yml) |
-| A new experimental protocol | [Propose a protocol](https://github.com/dengzhe-hou/HumanDec/issues/new?template=protocol.yml) |
+| A new experimental protocol | [Runnable task template](examples/NEW_PROTOCOL.md) and [propose a protocol](https://github.com/dengzhe-hou/HumanDec/issues/new?template=protocol.yml) |
 
 ## Evaluate and package results
 
