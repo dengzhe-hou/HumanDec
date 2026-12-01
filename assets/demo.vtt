@@ -1,16 +1,16 @@
 WEBVTT
 
-00:00:00.000 --> 00:00:05.000
-HumanDec compares matched checkpoints and training targets on human visual choices.
+00:00:00.000 --> 00:00:06.000
+HumanDec tests whether models can predict the choices people make on degraded images.
 
-00:00:05.000 --> 00:00:10.400
-Read the leaderboard on one fixed protocol and seed.
+00:00:06.000 --> 00:00:12.000
+Select one fixed ImageNet16H evaluation setup in the leaderboard.
 
-00:00:10.400 --> 00:00:17.000
-Switch to correct-label training and compare overall NLL on the same test images.
+00:00:12.000 --> 00:00:19.000
+Switch the training target to compare overall human-choice likelihood.
 
-00:00:17.000 --> 00:00:25.000
-Overall NLL and matching the exact wrong choice measure different outcomes.
+00:00:19.000 --> 00:00:30.000
+Overall NLL and matching the exact human error give complementary results.
 
-00:00:25.000 --> 00:00:36.000
-Replay the matched source comparison from saved predictions. The report keeps all four metrics.
+00:00:30.000 --> 00:00:42.000
+Use the saved predictions to replay the four-metric evaluation on CPU.
