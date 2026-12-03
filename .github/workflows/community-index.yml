@@ -1,0 +1,69 @@
+name: Update community leaderboard
+
+on:
+  pull_request:
+    paths:
+      - 'docs/community/**'
+      - 'tools/build_community_index.py'
+      - '.github/workflows/community-index.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'docs/community/**'
+      - 'tools/build_community_index.py'
+      - '.github/workflows/community-index.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            docs/community
+            tools
+      - run: python3 tools/build_community_index.py
+
+  publish:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    concurrency:
+      group: community-index-main
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          sparse-checkout: |
+            docs/community
+            tools
+      - name: Publish the index if it changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2; do
+            python3 tools/build_community_index.py
+            if git diff --quiet -- docs/community/results.json; then
+              exit 0
+            fi
+            git add docs/community/results.json
+            git commit -m 'Update community leaderboard index'
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            if [ "$attempt" = 1 ]; then
+              git fetch origin main
+              git reset --hard FETCH_HEAD
+            fi
+          done
+          exit 1
