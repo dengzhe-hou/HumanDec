@@ -6,7 +6,7 @@
 </h1>
 
 <p>
-  <a href="LICENSE"><img alt="MIT software license" src="https://img.shields.io/badge/License-MIT-335a91"></a>
+  <a href="LICENSE"><img alt="MITNC-1.0 software license" src="https://img.shields.io/badge/License-MITNC--1.0-335a91"></a>
   <a href="https://arxiv.org/abs/2611.41675"><img alt="HumanDec preprint on arXiv" src="https://img.shields.io/badge/arXiv-2611.41675-a4414d?logo=arxiv"></a>
   <a href="https://dengzhe-hou.github.io/HumanDec/"><img alt="HumanDec project homepage" src="https://img.shields.io/badge/HumanDec-Project_page-335a91"></a>
   <a href="https://dengzhe-hou.github.io/HumanDec/#results"><img alt="HumanDec Leaderboard" src="https://img.shields.io/badge/Leaderboard-Results-377251"></a>
@@ -159,6 +159,10 @@ Use the [contribution guide](CONTRIBUTING.md) to add a model result, share an ad
 }
 ~~~
 
-[Download BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [MIT software license](LICENSE)
+[Download BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [MITNC-1.0 software license](LICENSE)
 
 Cite the [original behavioral studies](DATA_SOURCES.md) when using their data.
+
+## License scope
+
+The [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) applies only to Dengzhe Hou’s original software in this revision and subsequent revisions carrying this notice. Earlier releases and snapshots retain their original terms. This notice excludes joint works, third-party material and separately licensed files.
